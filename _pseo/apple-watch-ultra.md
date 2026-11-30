@@ -4,6 +4,7 @@ description: "You bought the most capable Apple Watch. Harvee turns Ultra HRV an
 canonical_url: "https://harvee.app/apple-watch-ultra/"
 permalink: /apple-watch-ultra/
 axis: device
+device_rank: 120
 deep_dive_headline: "Original Ultra: capability your apps should match"
 
 problem_headline: "You bought the most capable Apple Watch ever made. Make sure your apps match it."

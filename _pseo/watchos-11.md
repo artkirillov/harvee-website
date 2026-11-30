@@ -4,11 +4,17 @@ description: "watchOS 11 changed Apple Watch health data. Harvee was updated to 
 canonical_url: "https://harvee.app/watchos-11/"
 permalink: /watchos-11/
 axis: device
+device_rank: 80
 deep_dive_headline: "watchOS 11, Vitals, and reading HRV longitudinally"
 
 problem_headline: "watchOS 11 changed how Apple Watch collects health data. Harvee was updated to match."
 problem_subheadline: "New training load, Vitals, and sleep APIs mean richer HealthKit data — if your app knows how to read it."
 problem_body: |
+  watchOS 11 is still worth understanding, and this page stays up. Apple has shipped two major
+  releases since. watchOS 26, in September 2025, added sleep score. [watchOS 27](/watchos-27/),
+  released September 14, 2026, is the current version. Recovery HRV and the readiness score in that
+  release need Apple Watch Series 12 or Ultra 4. They are not part of watchOS 11.
+
   watchOS 11 brought Training Load, refined sleep metrics, and Vitals summaries that surface overnight
   heart rate and HRV deviations. Apple is pushing the watch toward longitudinal health — not single readings
   but whether this week looks different from your recent baseline.
@@ -81,6 +87,8 @@ related_posts:
 ---
 
 ## watchOS 11: more health tiles, same interpretation gap
+
+Looking for the current release? Go to [watchOS 27](/watchos-27/). It is the software Apple shipped on September 14, 2026. This page covers the watchOS 11 generation: Vitals, Training Load, and the HealthKit model Harvee still reads.
 
 watchOS 11 pushed Apple Watch health toward patterns — Training Load summarising physical exertion, Vitals surfacing when overnight heart rate or HRV deviates from your recent norm, sleep metrics refined. Apple is saying what Harvee was built on: single readings matter less than whether this week looks different from your baseline.
 

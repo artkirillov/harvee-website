@@ -4,6 +4,7 @@ description: "Your Series 10 collects HRV every night. Harvee turns Apple Watch 
 canonical_url: "https://harvee.app/apple-watch-series-10/"
 permalink: /apple-watch-series-10/
 axis: device
+device_rank: 70
 deep_dive_headline: "Series 10 HRV: thinner watch, same overnight signal"
 
 problem_headline: "Your Apple Watch Series 10 is collecting HRV data every night. Here's what to do with it."

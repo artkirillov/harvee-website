@@ -4,6 +4,7 @@ description: "Ultra 2 is built for extremes. Harvee turns its HRV and sleep data
 canonical_url: "https://harvee.app/apple-watch-ultra-2/"
 permalink: /apple-watch-ultra-2/
 axis: device
+device_rank: 100
 deep_dive_headline: "Ultra 2 HRV for people who push hard and recover rarely"
 
 problem_headline: "Apple Watch Ultra 2 is built for extremes. So is the stress that comes with performing at that level."

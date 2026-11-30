@@ -373,6 +373,22 @@
         <section class="pseo-related pseo-related-guides" aria-labelledby="pseo-related-guides-headline">
             <h2 id="pseo-related-guides-headline">Related guides</h2>
             <ul>
+                {% if page.axis == 'device' %}
+                {% comment %}device_rank: lower numbers are newer{% endcomment %}
+                {% assign device_pages = site.pseo | where: "axis", "device" | sort: "device_rank" %}
+                {% for guide in device_pages %}
+                {% if guide.url != page.url %}
+                <li><a href="{{ guide.url | relative_url }}">{{ guide.problem_headline | default: guide.title | escape }}</a></li>
+                {% endif %}
+                {% endfor %}
+                {% assign usecase_link_count = 0 %}
+                {% for guide in site.pseo %}
+                {% if guide.axis == 'usecase' and usecase_link_count < 2 %}
+                <li><a href="{{ guide.url | relative_url }}">{{ guide.problem_headline | default: guide.title | escape }}</a></li>
+                {% assign usecase_link_count = usecase_link_count | plus: 1 %}
+                {% endif %}
+                {% endfor %}
+                {% else %}
                 {% assign guide_link_count = 0 %}
                 {% for guide in site.pseo %}
                 {% if guide.axis != 'index' and guide.url != page.url and guide.axis == page.axis and guide_link_count < 4 %}
@@ -380,7 +396,8 @@
                 {% assign guide_link_count = guide_link_count | plus: 1 %}
                 {% endif %}
                 {% endfor %}
-                {% if page.axis == 'device' or page.axis == 'competitor' %}
+                {% endif %}
+                {% if page.axis == 'competitor' %}
                 {% for guide in site.pseo %}
                 {% if guide.axis == 'usecase' and guide_link_count < 6 %}
                 <li><a href="{{ guide.url | relative_url }}">{{ guide.problem_headline | default: guide.title | escape }}</a></li>

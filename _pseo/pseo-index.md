@@ -40,14 +40,20 @@ related_posts: []
 
 ## Apple Watch models
 
+- [Apple Watch Series 12](/apple-watch-series-12/) — Higher-frequency HRV and a readiness score. Harvee keeps the multi-week pattern.
+- [Apple Watch Ultra 4](/apple-watch-ultra-4/) — The same new HRV sensing, with up to 50 hours of battery for long efforts.
+- [watchOS 27](/watchos-27/) — Current watch software. Recovery HRV and readiness need Series 12 or Ultra 4.
+- [Apple Watch Series 11](/apple-watch-series-11/) — Up to 24 hours of battery and sleep score, without the 2026 HRV sensor.
+- [Apple Watch Ultra 3](/apple-watch-ultra-3/) — Up to 42 hours on the wrist. HRV reaches Harvee after the watch syncs.
+- [Apple Watch SE 3](/apple-watch-se-3/) — Fast charging, sleep score, and wrist temperature. HRV from Apple Health, no ECG required.
 - [Apple Watch Series 10](/apple-watch-series-10/) — Thinner case, same overnight HRV pipeline — how to use Series 10 sleep data.
+- [watchOS 11](/watchos-11/) — Vitals, Training Load, and how Harvee reads that HealthKit model. Still live.
 - [Apple Watch Series 9](/apple-watch-series-9/) — Double Tap and overnight HRV: what Series 9 owners should track.
-- [Apple Watch Series 8](/apple-watch-series-8/) — Crash detection got the headlines; sleep HRV got more consistent.
 - [Apple Watch Ultra 2](/apple-watch-ultra-2/) — Multi-day battery means cleaner HRV trends for high performers.
 - [Apple Watch Ultra](/apple-watch-ultra/) — Original Ultra owners: full sensor use without upgrading hardware.
-- [Apple Watch SE](/apple-watch-se/) — HRV works on SE without ECG — here's what that means.
+- [Apple Watch Series 8](/apple-watch-series-8/) — Crash detection got the headlines; sleep HRV got more consistent.
 - [Apple Watch SE (2nd gen)](/apple-watch-se-2/) — Best-value entry point for Apple Watch HRV monitoring.
-- [watchOS 11](/watchos-11/) — Vitals, Training Load, and how Harvee reads the new HealthKit model.
+- [Apple Watch SE](/apple-watch-se/) — HRV works on SE without ECG — here's what that means.
 
 ## Use cases
 
