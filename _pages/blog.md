@@ -1,7 +1,7 @@
 ---
 layout: blog
-title: "Read Between the Beats"
-description: "Evidence-based insights on stress, recovery, HRV, and body awareness."
+title: "HRV, Stress, and Recovery with Apple Watch"
+description: "How HRV, stress, and recovery show up on Apple Watch, and how to read the patterns."
 permalink: /blog/
 ---
 

@@ -1,0 +1,10 @@
+{% comment %}
+  Document title shared by the <title> tag, og:title, and twitter:title.
+  Google usually shows about 60 characters. " | Harvee" is 9 characters,
+  so append it only when the page title is 51 characters or shorter
+  (51 + 9 = 60). Longer headlines already fill the snippet; cutting them
+  to make room for a brand suffix that would be truncated does not help.
+  The brand still appears in the harvee.app URL and og:site_name.
+{% endcomment %}
+{% assign title_base = page.title | default: site.title %}
+{% if title_base.size > 51 %}{{ title_base }}{% else %}{{ title_base | append: " | Harvee" }}{% endif %}
