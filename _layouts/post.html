@@ -13,6 +13,7 @@
     
     <!-- Schema.org structured data -->
     {% include schema.html %}
+    {% include faq-schema.html %}
     
     <!-- Stylesheets -->
     <link rel="stylesheet" type="text/css" href="{{ '/files/navbar.css' | relative_url }}">
@@ -120,26 +121,7 @@
         </article>
     </main>
     
-    <footer id="globalfooter" class="js" lang="en-US" dir="ltr" role="contentinfo" aria-labelledby="gf-label">
-        <div class="gf-content">
-            <section class="gf-footer">
-                <div class="gf-footer-legal">
-                    <div class="gf-footer-legal-copyright">Copyright © 2026 Peak Labs Ltd.</div>
-                    <ul class="gf-footer-legal-links" role="list">
-                        <li class="gf-footer-legal-links-item" role="listitem">
-                            <a class="gf-footer-legal-link" href="{{ '/guides/' | relative_url }}">Guides</a>
-                        </li>
-                        <li class="gf-footer-legal-links-item" role="listitem">
-                            <a class="gf-footer-legal-link" href="{{ '/privacy-policy.html' | relative_url }}">Privacy Policy</a>
-                        </li>
-                        <li class="gf-footer-legal-links-item" role="listitem">
-                            <a class="gf-footer-legal-link" href="{{ '/terms.html' | relative_url }}">Terms of Use</a>
-                        </li>
-                    </ul>
-                </div>
-            </section>
-        </div>
-    </footer>
+    {% include footer.html %}
 </body>
 
 </html>

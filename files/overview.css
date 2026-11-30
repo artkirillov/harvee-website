@@ -2665,6 +2665,121 @@ html.ie .section-hero .wrapper {
     margin-bottom: 50px;
 }
 
+.home-explore {
+    padding-bottom: 96px;
+}
+
+.home-explore .typography-headline {
+    max-width: 16em;
+}
+
+.home-explore .intro {
+    max-width: 36em;
+    margin-top: 12px;
+}
+
+.home-awards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+    margin: 28px 0 8px;
+    padding: 0;
+}
+
+.home-awards li {
+    background: #fff;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 980px;
+    padding: 8px 14px;
+    font-size: 14px;
+    line-height: 1.3;
+    color: #6e6e73;
+}
+
+.home-explore-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 28px 32px;
+    margin-top: 36px;
+}
+
+.home-explore-grid h3 {
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    margin-bottom: 10px;
+}
+
+.home-explore-grid ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.home-explore-grid li {
+    margin: 0 0 8px;
+    font-size: 15px;
+    line-height: 1.35;
+}
+
+.not-found {
+    padding: 72px 0 96px;
+}
+
+.not-found-code {
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    color: #6e6e73;
+    margin-bottom: 8px;
+}
+
+.not-found .typography-headline {
+    max-width: 12em;
+    margin-top: 0;
+}
+
+.not-found .intro {
+    max-width: 28em;
+    margin-top: 12px;
+}
+
+.not-found-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 20px;
+    list-style: none;
+    margin: 28px 0 0;
+    padding: 0;
+}
+
+.not-found-links a {
+    font-size: 17px;
+    font-weight: 600;
+}
+
+@media only screen and (max-width: 735px) {
+    .home-explore {
+        padding-bottom: 64px;
+    }
+
+    .home-explore-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 24px 20px;
+    }
+
+    .not-found {
+        padding: 48px 0 72px;
+    }
+}
+
+@media only screen and (max-width: 480px) {
+    .home-explore-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
 .section-hero .wrapper picture {
     max-width: 100%;
     overflow: hidden;

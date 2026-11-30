@@ -1600,3 +1600,13 @@ h3 #globalfooter sup {
 #globalfooter .gf-buystrip {
     text-align: center
 }
+
+#globalfooter .gf-medical-disclaimer {
+    font-size: 12px;
+    line-height: 1.33337;
+    font-weight: 400;
+    letter-spacing: -.01em;
+    color: var(--footer-text-color);
+    max-width: 640px;
+    margin: 0 0 14px;
+}

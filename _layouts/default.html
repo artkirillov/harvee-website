@@ -9,12 +9,15 @@
     {% endif %}
     <!-- SEO Meta Tags -->
     {% include seo.html %}
+    {% if page.url == '/' %}
+    {% include homepage-schema.html %}
+    {% endif %}
     <link rel="stylesheet" type="text/css" href="{{ '/files/navbar.css' | relative_url }}">
     <link rel="stylesheet" type="text/css" href="{{ '/files/footer.css' | relative_url }}">
     <link rel="stylesheet" href="{{ '/files/main.css' | relative_url }}" type="text/css">
     <link rel="stylesheet" href="{{ '/files/overview.css' | relative_url }}" type="text/css">
     <link rel="icon" type="image/x-icon" href="{{ '/images/favicon.webp' | relative_url }}">
-    <title>{{ page.title | default: site.title }}</title>
+    <title>{{ page.title | default: site.title | escape }}</title>
 </head>
 
 <body class="page-overview" data-new-gr-c-s-check-loaded="14.1143.0" data-gr-ext-installed="">
@@ -22,30 +25,7 @@
     <main id="main" class="main" role="main" data-page-type="overview">
             {{ content }}
         </main>
-        <footer id="globalfooter" class="js" lang="en-US" dir="ltr" role="contentinfo" aria-labelledby="gf-label">
-            <div class="gf-content">
-                <section class="gf-footer">
-                    <div class="gf-footer-legal">
-                        <div class="gf-footer-legal-copyright">Copyright © 2026 Peak Labs Ltd.
-                        </div>
-                        <ul class="gf-footer-legal-links" role="list">
-                            <li class="gf-footer-legal-links-item" role="listitem">
-                                <a class="gf-footer-legal-link" href="{{ '/guides/' | relative_url }}">Guides</a>
-                            </li>
-                            <li class="gf-footer-legal-links-item" role="listitem">
-                                <a class="gf-footer-legal-link" href="{{ '/privacy-policy.html' | relative_url }}">Privacy Policy</a>
-                            </li>
-                            <li class="gf-footer-legal-links-item" role="listitem">
-                                <a class="gf-footer-legal-link" href="{{ '/terms.html' | relative_url }}">Terms of Use</a>
-                            </li>
-                            <li class="gf-footer-legal-links-item" role="listitem">
-                                <a class="gf-footer-legal-link" href="{{ '/blog/' | relative_url }}">Blog</a>
-                            </li>
-                        </ul>
-                    </div>
-                </section>
-            </div>
-        </footer>
+        {% include footer.html show_blog=true %}
 </body>
 
 </html>

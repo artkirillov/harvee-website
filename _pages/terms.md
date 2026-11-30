@@ -8,7 +8,7 @@ permalink: /terms.html
 <section class="section section-info">
     <div class="section-content">
         <h1 class="typography-info-headline">Harvee Terms of Use</h1>
-        <p class="large-12 medium-12">Last updated: February 1, 2026</p>
+        <p class="large-12 medium-12">Last updated: November 30, 2026</p>
         <p class="large-12 medium-12">Thank you for using Harvee ("the App"). By downloading or using the App, you agree to comply with and be bound by these Terms of Use. If you do not agree with these terms, please do not use the App.</p>
         
         
@@ -53,22 +53,26 @@ permalink: /terms.html
         <p class="large-12 medium-12">You may stop using the App at any time. The license granted to you will automatically terminate upon any violation of these Terms.</p>
         
         
-        <h2 class="medium-8">7. Disclaimer of Warranties</h2>
+        <h2 class="medium-8">7. Not a Medical Device</h2>
+        <p class="large-12 medium-12">Harvee is a wellness app, not a medical device; it doesn't diagnose or treat any condition. Talk to a doctor about health concerns. Harvee is not a substitute for professional medical advice, diagnosis, or treatment, and you should not ignore or delay professional care because of something you see in the App.</p>
+
+
+        <h2 class="medium-8">8. Disclaimer of Warranties</h2>
         <p class="large-12 medium-12">The App is provided "as is" and "as available", without any warranties of any kind.</p>
         <p class="large-12 medium-12">We do not guarantee that the App will be error-free, secure, or uninterrupted.</p>
         
         
-        <h2 class="medium-8">8. Limitation of Liability</h2>
+        <h2 class="medium-8">9. Limitation of Liability</h2>
         <p class="large-12 medium-12">To the maximum extent permitted by law, Harvee shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits or data arising from your use of the App.</p>
         
         
-        <h2 class="medium-8">9. Contact Us</h2>
+        <h2 class="medium-8">10. Contact Us</h2>
         <p class="large-12 medium-12">If you have any questions about these Terms, please contact us at:</p>
         <p class="large-12 medium-12">📧 <a href="mailto:feedback@harvee.app">feedback@harvee.app</a></p>
         
         
         
-        <h2 class="medium-8">10. Acceptance</h2>
+        <h2 class="medium-8">11. Acceptance</h2>
         <p class="large-12 medium-12">By using the App, you acknowledge that you have read, understood, and agree to be bound by these Terms of Use.</p>
     </div>
 </section>

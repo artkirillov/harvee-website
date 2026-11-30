@@ -1,0 +1,19 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "{{ site.url }}/#organization",
+      "name": {{ site.organization_name | jsonify }},
+      "url": {{ site.url | jsonify }},
+      "email": {{ site.organization_email | jsonify }},
+      "logo": {
+        "@type": "ImageObject",
+        "url": {{ "/images/icon.webp" | absolute_url | jsonify }}
+      }
+    },
+    {% include software-application.html %}
+  ]
+}
+</script>
