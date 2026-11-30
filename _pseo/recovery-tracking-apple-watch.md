@@ -79,6 +79,7 @@ related_posts:
   - "the-problem-with-recovery-scores"
   - "how-alcohol-affects-your-hrv"
   - "why-summer-heat-quietly-strains-your-hrv-even-at-rest"
+short_answer: "Harvee shows whether overnight HRV moves back toward your own baseline after hard days. It is not a daily readiness score, and it does not tell you that you have recovered. It is not a medical device."
 last_modified_at: 2026-11-30
 ---
 

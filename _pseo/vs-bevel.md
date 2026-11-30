@@ -80,31 +80,38 @@ risk_reversal_body: |
   have bought a second device either way.
 
 comparison_table:
-  - label: "What it is for"
-    harvee: "Stress and recovery patterns"
-    other: "Health coach: recovery, food, training"
-  - label: "Price to start"
-    harvee: "Free Today tab and Playbook"
-    other: "Free core tracking; Pro is optional"
+  - label: "Price"
+    harvee: "Free to download. Harvee+ on the US App Store is listed at $2.99/week, $4.99 or $6.99/month, $27.99, $29.99, or $39.99/year, and $119.99 lifetime."
+    other: "Free to download. Bevel Pro is $14.99/month or $99.99/year in the US. Bevel also lists $10.99/month for a 12-month commitment, and says that option is not available for US users."
+  - label: "Platforms"
+    harvee: "iPhone and Apple Watch. Requires iOS 18 or later and watchOS 10 or later."
+    other: "iPhone and Apple Watch. Requires iOS 18 or later and watchOS 10.6 or later."
   - label: "Apple Watch"
-    harvee: "Series 4 or later, via Health"
-    other: "watchOS 10.6 or later, via Health"
-  - label: "US list price"
-    harvee: "Free to start; Harvee+ for Patterns"
-    other: "$14.99/mo or $99.99/yr on 30 Nov 2026"
+    harvee: "Yes. Apple Watch with watchOS 10 or later. No extra wearable."
+    other: "Yes. The Apple Watch app, widgets, and complications are included on Free and Pro. Bevel describes full Apple Health integration for Apple Watch."
+  - label: "How HRV is measured"
+    harvee: "Reads Apple Health. Calculates RMSSD from Apple Watch heartbeat data. On Series 12 and Ultra 4, uses Apple's Recovery HRV instead."
+    other: "Default is RMSSD from measurements recorded during sleep. A mindfulness session is not required for that default. On Series 12 and Ultra 4, Bevel says it can use Apple's native Recovery HRV."
+  - label: "Subscription"
+    harvee: "Optional. The free download includes the daily stress view. Harvee+ adds deeper analytics and long-term history, including 7-day and 28-day stress maps."
+    other: "Free includes recovery, sleep, strain, stress, nutrition, strength, and the Apple Watch app. Pro adds fuller Bevel Intelligence history, health records, biological age, and training plans. Billing is through the App Store."
+  - label: "Key feature"
+    harvee: "Stress and recovery against your own 30-day HRV average. Not a medical device."
+    other: "A daily health view across recovery, food, and training, with a stress score on the free plan."
 
 final_cta_line: "One watch. Stress and recovery. Free to start."
 
 related_posts:
   - "the-problem-with-recovery-scores"
   - "when-health-tracking-becomes-health-anxiety"
+short_answer: "Harvee is a free, narrower alternative to Bevel: stress and recovery from Apple Watch HRV, without Bevel's food log or training plans. Bevel Pro is $14.99 a month or $99.99 a year. Harvee does not diagnose or treat anything."
 last_modified_at: 2026-11-30
 choose_harvee_if:
   - "You want stress and recovery over days, not a wider coach for food, training, and records."
   - "A narrower view would change how you pace the week."
 stay_with_if:
   - "Bevel's nutrition log, strength plans, or AI coach are part of your day."
-table_source: "Bevel help centre and the US App Store listing, checked 30 November 2026."
+table_source: "Bevel membership (https://help.bevel.health/en/articles/11583937), Bevel common questions (https://help.bevel.health/en/articles/11257601), Bevel device connections (https://help.bevel.health/en/articles/10400449), and the Bevel US App Store listing (https://apps.apple.com/us/app/bevel-ai-health-coach/id6456176249). Harvee column: https://apps.apple.com/us/app/id6746194884. Checked November 30, 2026."
 ---
 
 ## Bevel vs Harvee: width versus one question

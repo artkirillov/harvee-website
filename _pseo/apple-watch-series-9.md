@@ -83,18 +83,29 @@ final_cta_line: "Your Series 9 already knows. Harvee translates."
 related_posts:
   - "what-your-wearable-s-hrv-number-actually-means"
   - "why-your-hrv-drops-before-you-feel-stressed"
+short_answer: "Apple Watch Series 9 records HRV in the background while you are still and stores SDNN in Apple Health. Harvee reads that history for stress and recovery. Recovery HRV and readiness are not on Series 9."
+fact_box:
+  heading: "On this watch"
+  source: "HRV method: Apple Developer Documentation, heartRateVariabilitySDNN (https://developer.apple.com/documentation/healthkit/hkquantitytypeidentifier/heartratevariabilitysdnn) and Apple, Using Apple Watch to measure heart rate, calorimetry, and activity, November 2024 (https://www.apple.com/health/pdf/Heart_Rate_Calorimetry_Activity_on_Apple_Watch_November_2024.pdf). Series 12 and Ultra 4 limits: Apple Support (https://support.apple.com/en-us/120277 and https://support.apple.com/en-us/120142) and Apple Newsroom, September 9, 2026 (https://www.apple.com/newsroom/2026/09/apple-advances-health-and-fitness-capabilities-using-apple-intelligence/). watchOS: https://support.apple.com/en-us/118490 and https://support.apple.com/en-us/108926. Harvee features: https://apps.apple.com/us/app/id6746194884. Checked November 30, 2026."
+  items:
+    - label: "HRV measurement"
+      text: "Apple records heart rate variability as SDNN and saves it automatically while you are still, including background readings and a Mindfulness Breathe session. Apple has not stated how often this model samples HRV. Higher-frequency HRV, as often as every five minutes, Recovery HRV, and readiness are Series 12 and Ultra 4 only."
+    - label: "Harvee features"
+      text: "With watchOS 10 or later, Harvee's daily stress view, HRV trend, sleep view, and Apple Watch breathing sessions work on this model. Harvee+ adds 7-day and 28-day stress maps. Harvee calculates RMSSD from heartbeat data here. It uses Apple's Recovery HRV only on Series 12 and Ultra 4."
+    - label: "watchOS"
+      text: "This model requires watchOS 10 or later, with iPhone XS or later on iOS 17 or later. Updating to watchOS 11 needs iPhone XS or later with iOS 18 or later. It can run watchOS 27, which does not add Ultra 4 HRV features."
 last_modified_at: 2026-11-30
 ---
 
 ## How Series 9 records HRV — and why most owners miss it
 
-Apple Watch Series 9 didn't change the fundamental health sensor story. It made the watch faster, brighter, and easier to use one-handed with Double Tap. Underneath those headline features, the optical heart sensor still does the quiet work: sampling beat-to-beat variation during sleep and low-activity periods, writing RMSSD values into Apple Health whether you open the app or not.
+Apple Watch Series 9 did not add a new HRV sensor. It made the watch faster, brighter, and easier to use one-handed with Double Tap. Underneath those headline features, the optical heart sensor still samples beat-to-beat variation while you are still, including sleep. Apple stores that in Health as SDNN, not RMSSD.
 
 That consistency is the foundation Harvee builds on. A single Series 9 HRV reading — say, 41ms on a Tuesday morning — is almost meaningless in isolation. The same reading after a hard workout is normal. The same reading on the tenth day of a stressful quarter is a warning. Context comes from your personal baseline, not from comparing yourself to population charts online.
 
 ### What makes Series 9 sleep HRV reliable
 
-Series 9 benefits from refinements Apple introduced across recent generations: faster heart rate sampling, better motion rejection during sleep, and tighter integration with sleep focus modes. When you wear Series 9 overnight, HealthKit typically receives one or more HRV samples from the sleep window — the cleanest autonomic snapshot of your day.
+Apple has not published a Series 9 claim of faster HRV sampling or better motion rejection than the prior Series. When you wear Series 9 overnight, Health can receive HRV samples from periods when you are still. Sleep is the still window you can actually keep.
 
 Harvee weights those overnight readings because they're less contaminated by caffeine, meetings, and movement than daytime samples. Over 30 days, a baseline emerges: your normal range, your typical weekly rhythm, and the direction you're trending. That's when HRV stops being a curiosity and starts being a decision tool.
 

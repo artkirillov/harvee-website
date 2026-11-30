@@ -8,7 +8,7 @@ device_rank: 70
 deep_dive_headline: "Series 10 HRV: thinner watch, same overnight signal"
 
 problem_headline: "Your Apple Watch Series 10 is collecting HRV data every night. Here's what to do with it."
-problem_subheadline: "The thinnest Apple Watch yet still logs heart rate variability while you sleep. Most owners never turn that data into decisions."
+problem_subheadline: "Series 10 logs heart rate variability while you are still, including sleep. Harvee reads those samples from Apple Health."
 problem_body: |
   Apple Watch Series 10 didn't reinvent health sensing — it refined the package. Thinner case, brighter
   always-on display, faster charging. Underneath, the same optical heart sensor that records HRV during
@@ -41,7 +41,7 @@ screenshots:
 
 features:
   - name: "Optimised for Apple Watch sleep HRV"
-    description: "Series 10 samples HRV most reliably overnight. Harvee weights those readings and shows direction over time — the signal that predicts burnout better than a single morning number."
+    description: "Apple records Series 10 HRV while you are still, which includes sleep. Harvee uses those samples to show direction over time. A trend is not a prediction of burnout."
   - name: "Always-on friendly daily checks"
     description: "Glance at stress context on iPhone without hunting through Health. Built for the same quick interactions Series 10 encourages on the wrist."
   - name: "Personal baseline calibration"
@@ -61,10 +61,10 @@ objections:
   - question: "Does the larger Series 10 screen mean more battery drain for HRV?"
     answer: "Harvee doesn't run additional sensing on the watch. It reads HRV Apple Health already stores. Series 10 battery behaviour is unchanged by installing Harvee on iPhone."
   - question: "Is Series 10 HRV better than Ultra for stress tracking?"
-    answer: "Both write to the same HealthKit model. Ultra's advantage is often battery continuity, not sensor class. Harvee works on Series 10 and Ultra with the same baseline logic."
+    answer: "Series 10 and Ultra models before Ultra 4 write SDNN to Health while you are still. Ultra 4 measures HRV more often and adds Recovery HRV. Harvee reads whichever samples Health has. Battery still changes how many nights you keep."
 
 uniqueness_body: |
-  Series 10 buyers often optimise for form — the thinnest case, the brightest screen. Harvee optimises
+  Series 10 buyers often optimise for form — a thin case, a bright screen. Harvee optimises
   for what that form factor still collects every night: HRV samples waiting for a baseline.
 
   You paid for the display upgrade. The health upgrade is learning what your Series 10 has been recording
@@ -82,6 +82,17 @@ final_cta_line: "Series 10 is already collecting the data. Harvee helps you read
 related_posts:
   - "how-to-interpret-apple-watch-heart-rate-variability"
   - "how-to-track-stress-with-apple-watch"
+short_answer: "Apple Watch Series 10 records HRV while you are still and writes SDNN to Apple Health. Apple has not stated a sampling interval for this model, and it does not have Recovery HRV or readiness. Harvee uses the samples Health already has."
+fact_box:
+  heading: "On this watch"
+  source: "HRV method: Apple Developer Documentation, heartRateVariabilitySDNN (https://developer.apple.com/documentation/healthkit/hkquantitytypeidentifier/heartratevariabilitysdnn) and Apple, Using Apple Watch to measure heart rate, calorimetry, and activity, November 2024 (https://www.apple.com/health/pdf/Heart_Rate_Calorimetry_Activity_on_Apple_Watch_November_2024.pdf). Series 12 and Ultra 4 limits: Apple Support (https://support.apple.com/en-us/120277 and https://support.apple.com/en-us/120142) and Apple Newsroom, September 9, 2026 (https://www.apple.com/newsroom/2026/09/apple-advances-health-and-fitness-capabilities-using-apple-intelligence/). watchOS: https://support.apple.com/en-us/118490 and https://support.apple.com/en-us/108926. Harvee features: https://apps.apple.com/us/app/id6746194884. Checked November 30, 2026."
+  items:
+    - label: "HRV measurement"
+      text: "Apple records heart rate variability as SDNN and saves it automatically while you are still, including background readings and a Mindfulness Breathe session. Apple has not stated how often this model samples HRV. Higher-frequency HRV, as often as every five minutes, Recovery HRV, and readiness are Series 12 and Ultra 4 only."
+    - label: "Harvee features"
+      text: "With watchOS 10 or later, Harvee's daily stress view, HRV trend, sleep view, and Apple Watch breathing sessions work on this model. Harvee+ adds 7-day and 28-day stress maps. Harvee calculates RMSSD from heartbeat data here. It uses Apple's Recovery HRV only on Series 12 and Ultra 4."
+    - label: "watchOS"
+      text: "This model requires watchOS 11 or later, with iPhone XS or later on iOS 18 or later. It is on the watchOS 27 list. watchOS 27 does not add Series 12 HRV features."
 last_modified_at: 2026-11-30
 ---
 

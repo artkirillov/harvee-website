@@ -24,6 +24,7 @@ trigger: ""
 objections: []
 final_cta_line: "Download Harvee on the App Store."
 related_posts: []
+short_answer: "These guides answer specific questions about Apple Watch stress, HRV, and recovery with Harvee. Harvee is free to download for iPhone and Apple Watch, with an optional Harvee+ subscription. It is not a medical device and does not diagnose or treat anything."
 last_modified_at: 2026-11-30
 ---
 
@@ -53,7 +54,7 @@ last_modified_at: 2026-11-30
 - [Apple Watch Ultra 2](/apple-watch-ultra-2/) — Multi-day battery means cleaner HRV trends for high performers.
 - [Apple Watch Ultra](/apple-watch-ultra/) — Original Ultra owners: full sensor use without upgrading hardware.
 - [Apple Watch Series 8](/apple-watch-series-8/) — Crash detection got the headlines; sleep HRV got more consistent.
-- [Apple Watch SE (2nd gen)](/apple-watch-se-2/) — Best-value entry point for Apple Watch HRV monitoring.
+- [Apple Watch SE (2nd gen)](/apple-watch-se-2/) — HRV from the optical sensor, without ECG, Recovery HRV, or readiness.
 - [Apple Watch SE](/apple-watch-se/) — HRV works on SE without ECG — here's what that means.
 
 ## Use cases

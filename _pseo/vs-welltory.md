@@ -44,7 +44,7 @@ screenshots:
 
 features:
   - name: "Pattern recognition, not daily scores"
-    description: "A single HRV reading tells you almost nothing. Your HRV the morning after two glasses of wine looks identical to your HRV during early-stage burnout. Harvee tracks the direction and duration of change — the pattern — which is what actually predicts how your body is coping."
+    description: "A single HRV reading tells you almost nothing. The same number can follow a short night or a long hard month. Harvee tracks the direction of the change. That pattern is context, not a prediction."
   - name: "Your baseline, not someone else's"
     description: "An HRV of 42ms might be healthy for you and worrying for someone else. Harvee establishes your personal baseline over time and measures everything relative to that. The number matters less than what it means for you."
   - name: "Always-on, no ritual required"
@@ -75,9 +75,9 @@ uniqueness_body: |
   wall or climbing out of one. The pattern does. The context does. The ability to look
   back at a hard week and see that your body knew it was coming — that does.
 
-  Harvee is the only Apple Watch stress app built specifically around pattern recognition
-  over time, using your personal baseline, read from the data your Apple Watch is already
-  collecting. Not a score. Not a snapshot. A story your body is telling, made readable.
+  Harvee is an Apple Watch stress app built around pattern recognition over time, using
+  your personal baseline and the HRV your Apple Watch already collects. It is not the only
+  app that looks at trends. It stays with the pattern instead of a single score.
 
   Apple recognised Harvee as a Design Awards Finalist for Social Impact. Not for how it
   looks. For what it does to people's lives.
@@ -90,21 +90,32 @@ risk_reversal_body: |
   Walk away if patterns don't add clarity. No hardware lock-in either way.
 
 comparison_table:
-  - label: "Measurement method"
-    harvee: "Passive Apple Watch background HRV"
-    other: "Camera fingertip protocol (optional Health import)"
-  - label: "Data continuity"
-    harvee: "Continuous daily readings without user action"
-    other: "Episodic; gaps when you skip a session"
-  - label: "Apple Watch integration"
-    harvee: "Native HealthKit-first design"
-    other: "Cross-platform; Apple Watch is one input among many"
+  - label: "Price"
+    harvee: "Free to download. Harvee+ on the US App Store is listed at $2.99/week, $4.99 or $6.99/month, $27.99, $29.99, or $39.99/year, and $119.99 lifetime."
+    other: "Free to download. The US App Store lists 1-Year Premium at $99.99, Welltory Premium (1 year) at $119.99, and Lifetime Premium at $299.99, plus other measurement products. welltory.com/plans lists annual at $99 and lifetime at $599."
+  - label: "Platforms"
+    harvee: "iPhone and Apple Watch. Requires iOS 18 or later and watchOS 10 or later."
+    other: "iPhone and Apple Watch on the US App Store. Requires iOS 16 or later and watchOS 9 or later. Android: Not stated on that listing."
+  - label: "Apple Watch"
+    harvee: "Yes. Apple Watch with watchOS 10 or later. No extra wearable."
+    other: "Yes. The current App Store requirement is watchOS 9 or later. Welltory's Help Center also describes automatic HRV on Apple Watch Series 1 or later with watchOS 6 or later, paired with iPhone 6s or later on iOS 13 or later."
+  - label: "How HRV is measured"
+    harvee: "Reads Apple Health. Calculates RMSSD from Apple Watch heartbeat data. On Series 12 and Ultra 4, uses Apple's Recovery HRV instead."
+    other: "From Apple Watch beat-to-beat data when the watch records HRV while you are calm, from a manual Breathe session of at least 3 minutes, from the phone camera, or from a heart rate monitor. Welltory says this is not an ECG. Its Today health indicator uses lnRMSSD, compared with your own 60-day average."
+  - label: "Subscription"
+    harvee: "Optional. The free download includes the daily stress view. Harvee+ adds deeper analytics and long-term history, including 7-day and 28-day stress maps."
+    other: "After a 3-day premium trial, the free version allows one HRV measurement a day with limited analysis. Premium removes that daily measurement limit. Which of the listed prices a new US buyer is charged: Not stated, because the App Store and the plans page disagree."
+  - label: "Key feature"
+    harvee: "Stress and recovery against your own 30-day HRV average. Not a medical device."
+    other: "HRV-based stress, energy, and recovery readings from a measurement you take or from Apple Watch beat-to-beat data, not a medical diagnosis."
 
 final_cta_line: "Your Apple Watch already has the data. Harvee helps you read it."
 
 related_posts:
   - "what-your-wearable-s-hrv-number-actually-means"
   - "how-to-interpret-apple-watch-heart-rate-variability"
+short_answer: "Harvee can be a Welltory alternative if you want stress and recovery from the HRV your Apple Watch already records, without a camera measurement. Harvee is free to download, with an optional Harvee+ subscription. It is not a medical device and does not diagnose or treat anything."
+table_source: "Welltory US App Store listing (https://apps.apple.com/us/app/welltory-stress-heart-rate/id1074367771), Welltory Help Center on Apple Watch measurements (https://help.welltory.com/en/articles/4241383-taking-measurements-with-your-apple-watch) and subscriptions (https://help.welltory.com/en/articles/11659476-welltory-subscription-which-one-to-choose-how-to-cancel-or-get-a-refund-and-how-to-delete-your-data), welltory.com/plans (https://welltory.com/plans/), and Welltory on Apple Watch metrics (https://welltory.com/blog/what-apple-watch-measures). Harvee column: https://apps.apple.com/us/app/id6746194884. Checked November 30, 2026."
 last_modified_at: 2026-11-30
 choose_harvee_if:
   - "The camera ritual stopped fitting, and you still want HRV to mean something."

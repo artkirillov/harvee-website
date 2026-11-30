@@ -118,6 +118,10 @@
         </section>
         {% endif %}
 
+        {% if page.axis == "device" %}
+        {% include pseo-fact-box.html %}
+        {% endif %}
+
         {% if page.axis == "index" %}
         <div class="pseo-block pseo-index-content">
             {{ content }}

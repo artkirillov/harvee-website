@@ -51,11 +51,11 @@ features:
   - name: "HealthKit-native"
     description: "No second sensor. Ultra 2 already writes the data Harvee needs."
 
-trigger: "You finished a century ride on Saturday and flew to a client on Sunday. Ultra 2 logged everything. Harvee showed HRV suppression starting Thursday — you weren't recovered going in, even though you felt ready."
+trigger: "You finished a century ride on Saturday and flew to a client on Sunday. Ultra 2 kept logging. Harvee showed HRV under your baseline from Thursday. Feeling ready and sitting under your baseline can both be true."
 
 objections:
   - question: "I stack double workouts on Ultra 2 — how does Harvee separate training from life stress?"
-    answer: "Harvee reads total autonomic load via HRV trends. It doesn't isolate gym stress from work stress — your nervous system doesn't either. The trend still predicts recovery capacity."
+    answer: "Harvee reads the combined HRV trend. It does not separate a workout from a workday, and it does not predict how much capacity you have left. You still decide the next session."
   - question: "Ultra 2 battery lasts through multi-day events — does Harvee use that data differently?"
     answer: "More continuous nights improve trend quality. Harvee doesn't treat Ultra 2 differently by model — but Ultra 2 wearers often have fewer gaps, which sharpens baselines."
   - question: "I use Training Load in watchOS 11 — how does Harvee relate?"
@@ -83,6 +83,17 @@ final_cta_line: "Ultra 2 measures the effort. Harvee measures whether you're rec
 related_posts:
   - "how-to-improve-your-recovery-using-hrv"
   - "the-problem-with-recovery-scores"
+short_answer: "Apple Watch Ultra 2 records HRV while you are still. Apple has not stated a faster HRV rate for it, and it does not have Ultra 4's higher-frequency HRV, Recovery HRV, or readiness. Harvee reads the HRV already in Apple Health."
+fact_box:
+  heading: "On this watch"
+  source: "HRV method: Apple Developer Documentation, heartRateVariabilitySDNN (https://developer.apple.com/documentation/healthkit/hkquantitytypeidentifier/heartratevariabilitysdnn) and Apple, Using Apple Watch to measure heart rate, calorimetry, and activity, November 2024 (https://www.apple.com/health/pdf/Heart_Rate_Calorimetry_Activity_on_Apple_Watch_November_2024.pdf). Series 12 and Ultra 4 limits: Apple Support (https://support.apple.com/en-us/120277 and https://support.apple.com/en-us/120142) and Apple Newsroom, September 9, 2026 (https://www.apple.com/newsroom/2026/09/apple-advances-health-and-fitness-capabilities-using-apple-intelligence/). watchOS: https://support.apple.com/en-us/118490 and https://support.apple.com/en-us/108926. Harvee features: https://apps.apple.com/us/app/id6746194884. Checked November 30, 2026."
+  items:
+    - label: "HRV measurement"
+      text: "Apple records heart rate variability as SDNN and saves it automatically while you are still, including background readings and a Mindfulness Breathe session. Apple has not stated how often this model samples HRV. Higher-frequency HRV, as often as every five minutes, Recovery HRV, and readiness are Series 12 and Ultra 4 only."
+    - label: "Harvee features"
+      text: "With watchOS 10 or later, Harvee's daily stress view, HRV trend, sleep view, and Apple Watch breathing sessions work on this model. Harvee+ adds 7-day and 28-day stress maps. Harvee calculates RMSSD from heartbeat data here. It uses Apple's Recovery HRV only on Series 12 and Ultra 4."
+    - label: "watchOS"
+      text: "This model requires watchOS 10 or later, with iPhone XS or later on iOS 17 or later. Updating to watchOS 11 needs iPhone XS or later with iOS 18 or later. It can run watchOS 27, which does not add Ultra 4 HRV features."
 last_modified_at: 2026-11-30
 ---
 

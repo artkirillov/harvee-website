@@ -48,13 +48,13 @@ features:
   - name: "Stress patterns, not only a recovery percentage"
     description: "WHOOP's recovery score is familiar. Harvee emphasises how stress and HRV trend across weeks — the shape of overload before the score turns red."
 
-trigger: "You forgot to charge the WHOOP strap. Your Apple Watch still logged overnight HRV. Harvee showed the same downward trend WHOOP would have — from the device you never took off."
+trigger: "You forgot to charge the WHOOP strap. Your Apple Watch still logged HRV while you were still. Harvee can show that Apple Health trend. It is not a copy of the WHOOP score."
 
 objections:
   - question: "I've been using WHOOP for a while. Is it worth switching?"
-    answer: "WHOOP is strong if you love the strap form factor, strain score, and community features and you're happy paying monthly. Harvee fits when you want to consolidate on Apple Watch, reduce subscriptions, and still see HRV-based stress and recovery trends. Many ex-WHOOP users miss the single recovery number at first; they stay for the pattern view and one-device simplicity."
+    answer: "WHOOP fits if you want the strap, the Strain score, and the membership. Harvee fits if you want to stay on Apple Watch and read HRV stress and recovery there. The recovery percentage is a different screen. Try Harvee before you cancel anything."
   - question: "Is Apple Watch as accurate as WHOOP?"
-    answer: "WHOOP optimises for continuous wrist/bicep HRV. Apple Watch optimises for sleep-window HRV and integration with the rest of your health data. For trend detection and lifestyle stress monitoring, watch data is widely considered sufficient — not identical, but actionable."
+    answer: "WHOOP calculates RMSSD from its own strap during sleep. Apple Watch stores SDNN while you are still, and Series 12 and Ultra 4 add Recovery HRV. Harvee can read the Apple Health samples. It cannot read WHOOP HRV, because WHOOP does not send HRV to Apple Health. The two numbers are not the same measurement, and neither one is a medical result."
   - question: "What about WHOOP's sleep tracking?"
     answer: "Harvee uses Apple Watch sleep data via HealthKit. If you already trust Apple sleep stages for your decisions, Harvee layers stress and HRV interpretation on top. If WHOOP's sleep model is your reference standard, compare both during a trial week."
   - question: "Will I lose the recovery score?"
@@ -82,19 +82,30 @@ risk_reversal_body: |
 final_cta_line: "One watch. Your data. No second subscription required to start."
 
 comparison_table:
-  - label: "Measurement method"
-    harvee: "Apple Watch via HealthKit"
-    other: "WHOOP strap (second device)"
-  - label: "Data continuity"
-    harvee: "Nightly HRV from watch you already wear"
-    other: "Strap-dependent; separate charge cycle"
-  - label: "Apple Watch integration"
-    harvee: "Native; single-device workflow"
-    other: "Parallel ecosystem; partial Health sync"
+  - label: "Price"
+    harvee: "Free to download. Harvee+ on the US App Store is listed at $2.99/week, $4.99 or $6.99/month, $27.99, $29.99, or $39.99/year, and $119.99 lifetime."
+    other: "WHOOP One is $199/year in the US, including a 12-month membership and WHOOP 5.0 hardware. The US pages also showed a limited-time $189 on November 30, 2026."
+  - label: "Platforms"
+    harvee: "iPhone and Apple Watch. Requires iOS 18 or later and watchOS 10 or later."
+    other: "WHOOP 5.0 strap plus the WHOOP app. The US App Store listing is for iPhone and says the app requires a WHOOP wearable. Android is supported: WHOOP documents Health Connect sync."
+  - label: "Apple Watch"
+    harvee: "Yes. Apple Watch with watchOS 10 or later. No extra wearable."
+    other: "No. WHOOP does not use Apple Watch as its sensor. WHOOP's own data guide says Apple Health sync does not include WHOOP HRV."
+  - label: "How HRV is measured"
+    harvee: "Reads Apple Health. Calculates RMSSD from Apple Watch heartbeat data. On Series 12 and Ultra 4, uses Apple's Recovery HRV instead."
+    other: "Optical PPG on the WHOOP strap. WHOOP calculates RMSSD during sleep and uses HRV as an input to Recovery, with resting heart rate, respiratory rate, and sleep."
+  - label: "Subscription"
+    harvee: "Optional. The free download includes the daily stress view. Harvee+ adds deeper analytics and long-term history, including 7-day and 28-day stress maps."
+    other: "WHOOP One is a 12-month membership sold with the hardware, not a free app plus an optional upgrade. The renewal price after that year is Not stated on the pages checked. Real-time Stress Monitor is listed on Peak, not on One."
+  - label: "Key feature"
+    harvee: "Stress and recovery against your own 30-day HRV average. Not a medical device."
+    other: "Sleep, Strain, and Recovery scores from the WHOOP strap. Recovery is a 1 to 99% daily score on the WHOOP app listing."
 
 related_posts:
   - "the-best-hrv-trackers-for-apple-watch"
   - "apple-watch-stress-monitoring-apps-what-actually-helps-and-what-just-adds-noise"
+short_answer: "Harvee is a free alternative to a WHOOP membership if you already wear Apple Watch and do not want a second band. It reads HRV from Apple Health and shows stress and recovery over days. It is not a medical device, and it does not include WHOOP's Strain score."
+table_source: "WHOOP One (https://www.whoop.com/us/en/one/), WHOOP US homepage (https://www.whoop.com/us/en/), WHOOP US App Store listing (https://apps.apple.com/us/app/whoop/id933944389), WHOOP on HRV (https://www.whoop.com/us/en/thelocker/heart-rate-variability-how-to-read-and-improve-your-hrv/), WHOOP on heart rate (https://www.whoop.com/us/en/thelocker/a-look-behind-the-data-how-whoop-measures-heart-rate/), and WHOOP data export (https://www.whoop.com/us/en/thelocker/access-your-whoop-data-with-new-integrations-data-export-options/). Harvee column: https://apps.apple.com/us/app/id6746194884. Checked November 30, 2026."
 last_modified_at: 2026-11-30
 choose_harvee_if:
   - "You forgot to charge the strap again."

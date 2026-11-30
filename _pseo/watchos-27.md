@@ -72,6 +72,17 @@ final_cta_line: "watchOS 27 is current. Harvee reads the HRV your watch actually
 related_posts:
   - "hrv-alerts-helpful-nudge-or-false-alarm"
   - "the-problem-with-recovery-scores"
+short_answer: "watchOS 27 is current Apple Watch software for SE 3, Series 9 and later, and Ultra 2 and later. Higher-frequency HRV, Recovery HRV, and readiness run only on Series 12 and Ultra 4. On the other watches, Harvee still reads the HRV Apple Health already stores."
+fact_box:
+  heading: "On watchOS 27"
+  source: "Apple Newsroom, September 9, 2026 (https://www.apple.com/newsroom/2026/09/apple-advances-health-and-fitness-capabilities-using-apple-intelligence/), Apple Support heart rate (https://support.apple.com/en-us/120277) and Vitals (https://support.apple.com/en-us/120142), and what's new in watchOS 27 (https://support.apple.com/guide/watch/whats-new-in-watchos-27-apdb93ea3872/watchos). watchOS requirement: https://support.apple.com/en-us/118490. Harvee features: https://apps.apple.com/us/app/id6746194884. Checked November 30, 2026."
+  items:
+    - label: "HRV measurement"
+      text: "watchOS 27 adds higher-frequency HRV, Recovery HRV in the Heart Rate app, HRV in Vitals, and the Readiness app only on Apple Watch Series 12 and Ultra 4. Other models that can install watchOS 27 do not gain that sensor system. On those watches Apple has not stated a new HRV sampling interval."
+    - label: "Harvee features"
+      text: "On a watch running watchOS 27 and watchOS 10 or later, Harvee's daily stress view, HRV trend, sleep view, and breathing sessions work. Harvee+ adds 7-day and 28-day stress maps. Harvee uses Apple's Recovery HRV only on Series 12 and Ultra 4."
+    - label: "watchOS"
+      text: "watchOS 27 runs on Apple Watch SE 3, Series 9 and later, and Ultra 2 and later. Installing it requires iPhone 11 or later, or iPhone SE (2nd generation) or later, with iOS 27."
 last_modified_at: 2026-11-30
 ---
 

@@ -80,6 +80,17 @@ final_cta_line: "SE tracks it. Harvee reads it."
 related_posts:
   - "how-to-interpret-apple-watch-heart-rate-variability"
   - "when-health-tracking-becomes-health-anxiety"
+short_answer: "The first Apple Watch SE records HRV with the optical heart sensor while you are still, and it has no ECG app. Harvee can read that HRV when the watch is on watchOS 10. This model cannot update past watchOS 10.6.1."
+fact_box:
+  heading: "On this watch"
+  source: "HRV method: Apple Developer Documentation, heartRateVariabilitySDNN (https://developer.apple.com/documentation/healthkit/hkquantitytypeidentifier/heartratevariabilitysdnn) and Apple, Using Apple Watch to measure heart rate, calorimetry, and activity, November 2024 (https://www.apple.com/health/pdf/Heart_Rate_Calorimetry_Activity_on_Apple_Watch_November_2024.pdf). Series 12 and Ultra 4 limits: Apple Support (https://support.apple.com/en-us/120277 and https://support.apple.com/en-us/120142) and Apple Newsroom, September 9, 2026 (https://www.apple.com/newsroom/2026/09/apple-advances-health-and-fitness-capabilities-using-apple-intelligence/). watchOS: https://support.apple.com/en-us/118490 and https://support.apple.com/en-us/108926. Harvee features: https://apps.apple.com/us/app/id6746194884. Checked November 30, 2026."
+  items:
+    - label: "HRV measurement"
+      text: "Apple records heart rate variability as SDNN and saves it automatically while you are still, including background readings and a Mindfulness Breathe session. Apple has not stated how often this model samples HRV. Higher-frequency HRV, as often as every five minutes, Recovery HRV, and readiness are Series 12 and Ultra 4 only."
+    - label: "Harvee features"
+      text: "With watchOS 10 or later, Harvee's daily stress view, HRV trend, sleep view, and Apple Watch breathing sessions work on this model. Harvee+ adds 7-day and 28-day stress maps. Harvee calculates RMSSD from heartbeat data here. It uses Apple's Recovery HRV only on Series 12 and Ultra 4."
+    - label: "watchOS"
+      text: "Apple lists this model from watchOS 7 through watchOS 10.6.1. It cannot install watchOS 11 or later. Harvee's listing requires watchOS 10 or later, so the watch has to be on watchOS 10 to 10.6.1."
 last_modified_at: 2026-11-30
 ---
 
@@ -87,7 +98,7 @@ last_modified_at: 2026-11-30
 
 Apple Watch SE occupies an awkward spot in health marketing. Without ECG and blood oxygen on older models, buyers assume SE is a "fitness watch" that skips serious health tracking. That's wrong for HRV. The optical heart sensor on SE records beat-to-beat variation during sleep — the same category of autonomic data Harvee uses for stress and recovery baselines.
 
-ECG and HRV measure different things. ECG captures electrical rhythm for arrhythmia screening. HRV captures how much your heart rate changes from beat to beat — a window into nervous system flexibility. SE does the latter without the former, and for everyday stress monitoring, overnight optical HRV is widely considered sufficient.
+ECG and HRV measure different things. ECG captures electrical rhythm for arrhythmia screening. HRV captures how much your heart rate changes from beat to beat — a window into nervous system flexibility. SE records the HRV variation without the ECG. Apple has not called that sufficient for stress monitoring. It is the signal Harvee can read.
 
 ### Who SE + Harvee is built for
 

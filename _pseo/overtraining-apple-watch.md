@@ -76,6 +76,7 @@ related_posts:
   - "how-to-improve-your-recovery-using-hrv"
   - "the-problem-with-recovery-scores"
   - "why-your-hrv-drops-before-you-feel-stressed"
+short_answer: "Harvee does not detect overtraining. It shows when Apple Watch HRV stays below your baseline across a training block, next to sleep. That pattern is information, not a diagnosis."
 last_modified_at: 2026-11-30
 ---
 

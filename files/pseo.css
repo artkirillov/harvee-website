@@ -407,6 +407,39 @@ body.page-pseo {
     max-width: 68ch;
 }
 
+.pseo-facts {
+    max-width: 68ch;
+}
+
+.pseo-facts dl {
+    display: grid;
+    gap: 10px;
+    margin: 0;
+}
+
+.pseo-fact {
+    background: #fff;
+    border: 1px solid var(--pseo-line);
+    border-radius: 16px;
+    padding: 14px 16px;
+}
+
+.pseo-fact dt {
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    color: var(--pseo-ink);
+    margin: 0 0 0.3rem;
+}
+
+.pseo-fact dd {
+    margin: 0;
+    font-size: 0.98rem;
+    line-height: 1.5;
+    color: var(--pseo-body);
+}
+
 .pseo-choices {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));

@@ -84,6 +84,17 @@ final_cta_line: "watchOS 11 collects more. Harvee connects it."
 related_posts:
   - "hrv-alerts-helpful-nudge-or-false-alarm"
   - "how-to-read-between-the-beats-understanding-hrv-patterns"
+short_answer: "watchOS 11 did not add Recovery HRV or a readiness score. Those came later, and only on Series 12 and Ultra 4. Harvee reads the HRV a watch on watchOS 11 already writes to Apple Health, and it is not a medical device."
+fact_box:
+  heading: "On watchOS 11"
+  source: "HRV method: Apple Developer Documentation, heartRateVariabilitySDNN (https://developer.apple.com/documentation/healthkit/hkquantitytypeidentifier/heartratevariabilitysdnn) and Apple, Using Apple Watch to measure heart rate, calorimetry, and activity, November 2024 (https://www.apple.com/health/pdf/Heart_Rate_Calorimetry_Activity_on_Apple_Watch_November_2024.pdf). Series 12 and Ultra 4 limits: Apple Support (https://support.apple.com/en-us/120277 and https://support.apple.com/en-us/120142) and Apple Newsroom, September 9, 2026 (https://www.apple.com/newsroom/2026/09/apple-advances-health-and-fitness-capabilities-using-apple-intelligence/). watchOS: https://support.apple.com/en-us/118490 and https://support.apple.com/en-us/108926. Harvee features: https://apps.apple.com/us/app/id6746194884. Checked November 30, 2026."
+  items:
+    - label: "HRV measurement"
+      text: "watchOS 11 did not add Recovery HRV, higher-frequency HRV, or readiness. Apple's HRV samples in Health remain SDNN, recorded while you are still. Apple has not stated a watchOS 11 change to how often HRV is sampled. Recovery HRV and readiness are documented for Series 12 and Ultra 4."
+    - label: "Harvee features"
+      text: "Harvee requires watchOS 10 or later. On a watch running watchOS 11, the daily stress view, HRV trend, sleep view, and breathing sessions work. Harvee+ adds 7-day and 28-day stress maps. Recovery HRV is not an input on watchOS 11."
+    - label: "watchOS"
+      text: "Installing watchOS 11 requires iPhone XS or later with iOS 18 or later. Apple Watch SE (1st generation), Series 4, and Series 5 stop at watchOS 10.6.1 and cannot install watchOS 11."
 last_modified_at: 2026-11-30
 ---
 

@@ -79,6 +79,7 @@ related_posts:
   - "apple-watch-stress-monitoring-apps-what-actually-helps-and-what-just-adds-noise"
   - "why-your-stress-level-doesn-t-match-how-you-feel"
   - "i-tracked-my-stress-for-90-days"
+short_answer: "Apple Watch has no stress sensor. Harvee estimates stress from HRV, heart rate, and sleep the watch already records, compared with your own baseline. It is a wellness app, not a diagnosis, and it does not detect or treat a condition."
 last_modified_at: 2026-11-30
 ---
 
