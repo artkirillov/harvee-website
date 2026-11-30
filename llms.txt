@@ -20,6 +20,8 @@ Most stress apps show you a number. Harvee shows you the story behind it. Your A
 **App Store:** https://apps.apple.com/us/app/id6746194884
 **Contact:** feedback@harvee.app
 
+**Recognition:** 2026 Apple Design Award finalist (Social Impact). Apple Editors' Choice.
+
 **Important:** Harvee is not a medical device and should not replace professional medical advice. It is a supplement to medical care, not a replacement for it.
 
 **Privacy:** Harvee does not collect your personal data. There are no external servers and no account required. All data is pulled from Apple Health, processed locally on your device, and never leaves your phone.
@@ -33,8 +35,6 @@ Everything you need to know about Harvee and how it works.
 ---
 
 ### FAQ
-
-URL: /getting-started/faq
 
 Short answers to the questions we hear most.
 
@@ -159,8 +159,6 @@ Something we didn't cover? Write to feedback@harvee.app. A screenshot of what yo
 
 ### Harvee on Apple Watch
 
-URL: /getting-started/harvee-on-apple-watch
-
 The Harvee app can only be installed on Apple Watch Series 4 and newer (running watchOS 10+).
 
 #### How to install Harvee on Apple Watch
@@ -199,8 +197,6 @@ Wear your watch snugly and slightly above the wrist bone so the sensors can read
 ---
 
 ### Harvee User Guide
-
-URL: /getting-started/harvee-user-guide
 
 Harvee is an app for daily tracking of stress, recovery, and the healthy habits that directly impact your well-being and resilience. It helps you better understand your body's signals and make more conscious decisions about balancing activity and rest. The app consists of three tabs: Today, Patterns, and Playbook.
 
@@ -250,8 +246,6 @@ The Playbook tab is dedicated to education and understanding the mechanics of st
 
 ### Harvee+ Subscription
 
-URL: /getting-started/harvee-subscription
-
 Harvee+ unlocks the Patterns tab - a section for deep analytics and long-term trends. With a Harvee+ subscription, you get:
 
 - data analysis for 7 and 28 days
@@ -284,8 +278,6 @@ If you didn't intend to subscribe, forgot to cancel a trial, or want to request 
 
 ### Data and Privacy
 
-URL: /getting-started/data-and-privacy
-
 Apple Watch is constantly gathering data, but raw numbers can often feel like a secret code. Harvee translates these changes into plain English.
 
 To truly understand your rhythm, Harvee needs history: roughly 30 days. The more data Apple Watch records, the more accurate your Heart Rate Variability (HRV) baseline becomes, making the app's insights more useful.
@@ -311,8 +303,6 @@ Learn the specifics of your body to feel better and stay healthy.
 ---
 
 ### Your Heart Keeps Score
-
-URL: /know-your-body/your-heart-keeps-score
 
 Your heart registers everything. A night of bad sleep, a stressful week, a hard training session, two glasses of wine, none of it goes unnoticed. Long before you consciously feel the effects, your heart has already adjusted: faster here, slower there, rhythm tightening or loosening in response to what your nervous system is experiencing.
 Heart Rate Variability is how we read that record. It's the most sensitive window we have into what your body is actually going through and what it needs next.
@@ -360,8 +350,6 @@ Sources: [1](https://pubmed.ncbi.nlm.nih.gov/29209423/), [2](https://pubmed.ncbi
 
 ### HRV 101
 
-URL: /know-your-body/hrv-101
-
 At first glance, the heart seems to work like a metronome: if your heart rate is 60 bpm, a beat should happen every second. But that's not how it actually works. One interval might be 0.9 seconds, the next 1.1 seconds, then 0.95. These tiny fluctuations measured in milliseconds are called Heart Rate Variability, or HRV.
 Here's the counterintuitive part: a heart that varies more is healthier, not less. A perfectly rigid rhythm is actually a sign that your system is under strain.
 
@@ -395,8 +383,6 @@ Sources: [1](https://pubmed.ncbi.nlm.nih.gov/3970172/), [2](https://pubmed.ncbi.
 
 ### Breathing: The Dial You Can Turn
 
-URL: /know-your-body/breathing-the-dial-you-can-turn
-
 Sit still and feel your pulse and you'll notice it isn't steady. It quickens a little as you breathe in and eases as you breathe out. Physiologists have been noticing this for nearly three centuries. It's called respiratory sinus arrhythmia, and it's one of the biggest contributors to the beat-to-beat variation that HRV picks up at rest.
 
 #### Why Your Heart Follows Your Breath
@@ -421,8 +407,6 @@ Sources: [1](https://doi.org/10.1378/chest.125.2.683), [2](https://doi.org/10.33
 ---
 
 ### Your Body Clock
-
-URL: /know-your-body/your-body-clock
 
 Nearly everything in your body runs on a roughly 24-hour schedule: temperature, hormone release, alertness, digestion, immune activity, and the way your heart and nervous system behave. Your HRV is no exception. It follows the clock, which is why understanding the clock helps you read the number.
 
@@ -459,8 +443,6 @@ Sources: [1](https://doi.org/10.1073/pnas.95.1.340), [2](https://doi.org/10.1126
 ---
 
 ### HRV in Practice
-
-URL: /know-your-body/hrv-in-practice
 
 Understanding HRV is one thing. Using it well is another. The key is learning to read your own patterns, not react to every single number.
 
@@ -516,8 +498,6 @@ What we know about stress and how to use that knowledge.
 
 ### What is Stress?
 
-URL: /decoding-stress/what-is-stress
-
 The word "stress" began life in engineering, where it describes how a material copes with pressure. In the 1930s, the endocrinologist Hans Selye borrowed it for living things after noticing that very different strains, from cold to injury to exhaustion, set off the same pattern of changes in the body. The word stuck, and today it covers everything from a looming deadline to a bad night's sleep.
 
 #### One Response for Many Triggers
@@ -544,8 +524,6 @@ Sources: [1](https://doi.org/10.1038/138032a0), [2](https://doi.org/10.1152/phys
 
 ### Stress is Personal
 
-URL: /decoding-stress/stress-is-personal
-
 Two people can go through the exact same event and react totally differently. One might let it go easily, while the other loses several nights of sleep.
 
 Why? Because stress is rooted in personal experience. What energizes one person can exhaust another, which is why it's vital to know your own triggers and limits.
@@ -570,8 +548,6 @@ Sources: [1](https://doi.org/10.1037/a0026871)
 ---
 
 ### You Can't Think Your Way Out of Stress
-
-URL: /decoding-stress/you-can-t-think-your-way-out-of-stress
 
 When you're stressed, "just calm down" is rarely helpful advice, and it's not because you're doing it wrong. Stress is a physical event first and a thought second. By the time you notice you're wound up, adrenaline is already circulating, your heart is already faster, and the part of your brain that handles flexible reasoning is working at a disadvantage.
 
@@ -602,8 +578,6 @@ Sources: [1](https://doi.org/10.1038/nrn2648), [2](https://doi.org/10.1111/j.146
 
 ### The Mystery of Exertion
 
-URL: /decoding-stress/the-mystery-of-exertion
-
 We're used to separating "stress" from "physical load" - one as mental/emotional, the other as physical. But the boundary is thinner than you think. The same biological mechanism helps you meet a deadline and run up a hill.
 
 In both cases, the brain registers a request for effort and triggers a shared response: adrenaline, noradrenaline, and cortisol. Your heart beats faster, muscles get energy, and your body is ready for action.
@@ -619,8 +593,6 @@ Sources: [1](https://doi.org/10.1016/j.arr.2007.08.007)
 ---
 
 ### Stress and Work
-
-URL: /decoding-stress/stress-and-work
 
 Work is one of the most common and complex sources of stress. It's not just about the schedule or the emails; it's the feeling that your value and safety depend on the result.
 
@@ -643,8 +615,6 @@ Sources: [1](https://doi.org/10.2307/2392498)
 ---
 
 ### The True Nature of Burnout
-
-URL: /decoding-stress/the-true-nature-of-burnout
 
 Burnout isn't just being tired. The World Health Organization describes it as the result of chronic stress that hasn't been successfully managed, with three hallmarks: deep exhaustion, growing detachment or cynicism, and a drop in effectiveness. The WHO frames it as an occupational phenomenon rather than a medical condition, but the same pattern can build up in caregiving, studying, or any long stretch where demands outrun recovery.
 
@@ -694,8 +664,6 @@ How different habits and activities affect us and our well-being.
 
 ### The Simple Magic of Movement
 
-URL: /unlocking-resilience/the-simple-magic-of-movement
-
 A simple walk does much more than just move your body, it clears your mind. In a world that constantly demands more attention and effort, walking remains one of the most accessible and effective ways to restore balance, calm down, and reconnect with yourself.
 
 The best part is you don't need special equipment or a gym membership. All it takes is a few minutes and some comfortable shoes. Walking is available to almost everyone, almost anywhere.
@@ -721,8 +689,6 @@ Walking isn't just movement. It's a gentle medicine, a way to reclaim calm and c
 ---
 
 ### Sleep 101
-
-URL: /unlocking-resilience/sleep-101
 
 The duration and quality of your sleep affect everything in your body, from your energy levels to your emotional stability. It is one of the most vital pillars of health. Let's look at why.
 
@@ -773,8 +739,6 @@ Sources: [1](https://doi.org/10.5665/sleep.4716), [2](https://doi.org/10.1093/sl
 
 ### The Power of Restorative Sleep
 
-URL: /unlocking-resilience/the-power-of-restorative-sleep
-
 Restorative sleep is your best defense against accumulated stress. It involves two key stages: Deep and REM sleep. During these times, your body and brain recover from physical and emotional exertion.
 
 When you live in a state of constant tension, your nervous system stays on high alert. Restorative sleep helps bring it back into balance.
@@ -804,8 +768,6 @@ Sources: [1](https://doi.org/10.1037/xge0000374)
 
 ### Light: Your Daily Reset
 
-URL: /unlocking-resilience/light-your-daily-reset
-
 Light is the strongest signal your body clock listens to. You can't feel it working, but the timing of your light exposure shapes when you feel alert, when you feel sleepy, and how well you sleep. It's also free, and you can start today.
 
 #### Morning: Switch On the Day
@@ -832,8 +794,6 @@ Sources: [1](https://doi.org/10.1210/jc.2010-2098), [2](https://doi.org/10.1126/
 ---
 
 ### Breathe to Reset
-
-URL: /unlocking-resilience/breathe-to-reset
 
 Breathing is one of the fastest ways to change how your body feels. You can do it anywhere, in under a minute, and it works on the physical side of stress rather than arguing with it. Here are two simple tools and a way to make them a habit.
 
@@ -867,8 +827,6 @@ Sources: [1](https://doi.org/10.1016/j.xcrm.2022.100895), [2](https://doi.org/10
 
 ### Rest on Purpose
 
-URL: /unlocking-resilience/rest-on-purpose
-
 Rest isn't what's left over when everything else is done. It's the half of the cycle where your body adapts to what you've put it through. Most of us are good at effort and poor at deliberate recovery, so it helps to have a few simple ways to switch down on purpose.
 
 #### The Short Nap
@@ -892,8 +850,6 @@ Sources: [1](https://doi.org/10.1093/sleep/29.6.831), [2](https://doi.org/10.137
 ---
 
 ### Caffeine, Alcohol, and Recovery
-
-URL: /unlocking-resilience/caffeine-alcohol-and-recovery
 
 Two of the most common daily habits have an outsized influence on your night, and both show up in your data.
 

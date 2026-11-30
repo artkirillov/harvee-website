@@ -3,27 +3,27 @@
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "{{ page.title | escape }}",
-  "description": "{{ page.description | default: page.excerpt | strip_html | normalize_whitespace | truncate: 160 | escape }}",
-  "image": "{% if page.image %}{{ page.image | absolute_url }}{% else %}{{ '/images/main-large.webp' | absolute_url }}{% endif %}",
+  "headline": {{ page.title | jsonify }},
+  "description": {{ page.description | default: page.excerpt | strip_html | normalize_whitespace | truncate: 160 | jsonify }},
+  "image": {% if page.image %}{{ page.image | absolute_url | jsonify }}{% else %}{{ "/images/main-large.webp" | absolute_url | jsonify }}{% endif %},
   "author": {
     "@type": "Person",
-    "name": "{{ page.author | default: site.author.name | escape }}",
-    "url": "{{ site.url }}"
+    "name": {{ page.author | default: site.author.name | jsonify }},
+    "url": {{ site.url | jsonify }}
   },
   "publisher": {
     "@type": "Organization",
-    "name": "{{ site.title | escape }}",
+    "name": {{ site.organization_name | jsonify }},
     "logo": {
       "@type": "ImageObject",
-      "url": "{{ '/images/icon.webp' | absolute_url }}"
+      "url": {{ "/images/icon.webp" | absolute_url | jsonify }}
     }
   },
-  "datePublished": "{{ page.date | date_to_xmlschema }}",
-  "dateModified": "{{ page.last_modified_at | default: page.date | date_to_xmlschema }}",
+  "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+  "dateModified": {{ page.last_modified_at | default: page.date | date_to_xmlschema | jsonify }},
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": "{{ page.url | absolute_url }}"
+    "@id": {{ page.url | absolute_url | jsonify }}
   }
 }
 </script>
@@ -32,15 +32,15 @@
 {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  "name": "{{ site.title | escape }}",
-  "description": "{{ site.description | escape }}",
-  "url": "{{ site.url }}",
+  "name": {{ site.title | jsonify }},
+  "description": {{ site.description | jsonify }},
+  "url": {{ site.url | jsonify }},
   "publisher": {
     "@type": "Organization",
-    "name": "{{ site.title | escape }}",
+    "name": {{ site.organization_name | jsonify }},
     "logo": {
       "@type": "ImageObject",
-      "url": "{{ '/images/icon.webp' | absolute_url }}"
+      "url": {{ "/images/icon.webp" | absolute_url | jsonify }}
     }
   }
 }

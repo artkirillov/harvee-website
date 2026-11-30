@@ -15,10 +15,22 @@ author:
   twitter: "@harveeapp"
 
 # App Store (pSEO structured data, Smart App Banners)
+# Rating, price, and awards are the only source of truth for those facts on the site.
 app_store_id: "6746194884"
 app_store_url: "https://apps.apple.com/us/app/id6746194884"
 app_store_rating_value: "4.7"
 app_store_rating_count: "649"
+# Free download. Harvee+ is a paid subscription, and this site does not store a
+# public price for it, so structured data offers only the free app.
+app_price: "0"
+app_price_currency: "USD"
+app_awards:
+  - "2026 Apple Design Award finalist, Social Impact"
+  - "Apple Editors' Choice"
+
+organization_name: "Peak Labs Ltd"
+organization_email: "feedback@harvee.app"
+medical_disclaimer: "Harvee is a wellness app, not a medical device; it doesn't diagnose or treat any condition. Talk to a doctor about health concerns."
 
 # Build settings
 markdown: kramdown

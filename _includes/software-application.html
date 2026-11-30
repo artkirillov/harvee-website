@@ -1,0 +1,24 @@
+{
+  "@type": "SoftwareApplication",
+  "name": "Harvee",
+  "operatingSystem": ["iOS", "watchOS"],
+  "applicationCategory": "HealthApplication",
+  "url": {{ site.app_store_url | jsonify }}
+  {% if site.app_store_rating_value != blank and site.app_store_rating_count != blank %}
+  ,"aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": {{ site.app_store_rating_value }},
+    "ratingCount": {{ site.app_store_rating_count }},
+    "bestRating": 5,
+    "worstRating": 1
+  }
+  {% endif %}
+  ,"offers": {
+    "@type": "Offer",
+    "price": {{ site.app_price | default: "0" | jsonify }},
+    "priceCurrency": {{ site.app_price_currency | default: "USD" | jsonify }}
+  }
+  {% if site.app_awards and site.app_awards.size > 0 %}
+  ,"award": {{ site.app_awards | jsonify }}
+  {% endif %}
+}

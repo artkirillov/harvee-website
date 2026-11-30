@@ -21,47 +21,10 @@
       "name": {{ page.problem_headline | jsonify }},
       "description": {{ page.description | jsonify }},
       "url": "{{ page_canonical }}",
-      "mainEntity": {
-        "@type": "SoftwareApplication",
-        "name": "Harvee",
-        "operatingSystem": "iOS",
-        "applicationCategory": "HealthApplication",
-        "url": "{{ site.app_store_url }}",
-        {% if site.app_store_rating_count != "" and site.app_store_rating_count != nil %}
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "{{ site.app_store_rating_value }}",
-          "ratingCount": "{{ site.app_store_rating_count }}"
-        },
-        {% endif %}
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        }
-      }
+      "mainEntity": {% include software-application.html %}
     }
     </script>
-    {% if page.axis == "competitor" and page.objections %}
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {% for objection in page.objections %}
-        {
-          "@type": "Question",
-          "name": {{ objection.question | jsonify }},
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": {{ objection.answer | strip_newlines | jsonify }}
-          }
-        }{% unless forloop.last %},{% endunless %}
-        {% endfor %}
-      ]
-    }
-    </script>
-    {% endif %}
+    {% include faq-schema.html %}
 </head>
 <body class="page-pseo">
     {% include navbar.html show_blog_link=true %}
@@ -200,8 +163,9 @@
                 <p class="pseo-credentials-title">Recognition</p>
                 <div class="pseo-pill-row">
                     <span class="pseo-pill">🏆 Apple Design Awards Finalist 2026 — Social Impact</span>
+                    <span class="pseo-pill">Apple Editors' Choice</span>
                     <span class="pseo-pill">📈 #1 Health &amp; Fitness in 5 countries — Jan 2026</span>
-                    <span class="pseo-pill">⭐ 4.7 stars globally on the App Store</span>
+                    <span class="pseo-pill">⭐ {{ site.app_store_rating_value }} stars globally on the App Store</span>
                 </div>
             </div>
         </aside>
@@ -424,25 +388,6 @@
         {% endif %}
     </main>
 
-    <footer id="globalfooter" class="js" lang="en-US" dir="ltr" role="contentinfo" aria-labelledby="gf-label">
-        <div class="gf-content">
-            <section class="gf-footer">
-                <div class="gf-footer-legal">
-                    <div class="gf-footer-legal-copyright">Copyright © 2026 Peak Labs Ltd.</div>
-                    <ul class="gf-footer-legal-links" role="list">
-                        <li class="gf-footer-legal-links-item" role="listitem">
-                            <a class="gf-footer-legal-link" href="{{ '/guides/' | relative_url }}">Guides</a>
-                        </li>
-                        <li class="gf-footer-legal-links-item" role="listitem">
-                            <a class="gf-footer-legal-link" href="{{ '/privacy-policy.html' | relative_url }}">Privacy Policy</a>
-                        </li>
-                        <li class="gf-footer-legal-links-item" role="listitem">
-                            <a class="gf-footer-legal-link" href="{{ '/terms.html' | relative_url }}">Terms of Use</a>
-                        </li>
-                    </ul>
-                </div>
-            </section>
-        </div>
-    </footer>
+    {% include footer.html %}
 </body>
 </html>
