@@ -1,16 +1,16 @@
 ---
 title: "Apple Watch Ultra HRV & Stress Tracking | Harvee"
-description: "You bought the most capable Apple Watch. Harvee turns Ultra HRV and sleep data into stress and recovery insight."
+description: "The original Apple Watch Ultra still records HRV. Harvee turns that data into stress and recovery insight."
 canonical_url: "https://harvee.app/apple-watch-ultra/"
 permalink: /apple-watch-ultra/
 axis: device
 device_rank: 120
 deep_dive_headline: "Original Ultra: capability your apps should match"
 
-problem_headline: "You bought the most capable Apple Watch ever made. Make sure your apps match it."
-problem_subheadline: "Original Ultra owners still have best-in-class battery and sensors. Harvee puts overnight HRV to work for stress and recovery."
+problem_headline: "The original Ultra still records HRV. The newer models measure it more often."
+problem_subheadline: "The original Ultra still saves HRV while you are still. It does not have Ultra 4 higher-frequency HRV, Recovery HRV, or readiness. Harvee reads the samples it does store."
 problem_body: |
-  Apple Watch Ultra — the first generation — remains one of the most capable wrists Apple has shipped.
+  Apple Watch Ultra, the first generation, still records HRV while you are still and saves it to Apple Health.
   Titanium case, action button, multi-day battery, dual-frequency GPS. For owners who don't upgrade every
   cycle, it's still the right tool for long days and hard use.
 
@@ -81,12 +81,23 @@ final_cta_line: "Capable watch. Capable interpretation."
 related_posts:
   - "the-best-hrv-trackers-for-apple-watch"
   - "i-tracked-my-stress-for-90-days"
+short_answer: "The original Apple Watch Ultra still records HRV while you are still and saves SDNN to Apple Health. Harvee can read that data for stress and recovery. It does not have the higher-frequency HRV, Recovery HRV, or readiness that arrived on Ultra 4."
+fact_box:
+  heading: "On this watch"
+  source: "HRV method: Apple Developer Documentation, heartRateVariabilitySDNN (https://developer.apple.com/documentation/healthkit/hkquantitytypeidentifier/heartratevariabilitysdnn) and Apple, Using Apple Watch to measure heart rate, calorimetry, and activity, November 2024 (https://www.apple.com/health/pdf/Heart_Rate_Calorimetry_Activity_on_Apple_Watch_November_2024.pdf). Series 12 and Ultra 4 limits: Apple Support (https://support.apple.com/en-us/120277 and https://support.apple.com/en-us/120142) and Apple Newsroom, September 9, 2026 (https://www.apple.com/newsroom/2026/09/apple-advances-health-and-fitness-capabilities-using-apple-intelligence/). watchOS: https://support.apple.com/en-us/118490 and https://support.apple.com/en-us/108926. Harvee features: https://apps.apple.com/us/app/id6746194884. Checked November 30, 2026."
+  items:
+    - label: "HRV measurement"
+      text: "Apple records heart rate variability as SDNN and saves it automatically while you are still, including background readings and a Mindfulness Breathe session. Apple has not stated how often this model samples HRV. Higher-frequency HRV, as often as every five minutes, Recovery HRV, and readiness are Series 12 and Ultra 4 only."
+    - label: "Harvee features"
+      text: "With watchOS 10 or later, Harvee's daily stress view, HRV trend, sleep view, and Apple Watch breathing sessions work on this model. Harvee+ adds 7-day and 28-day stress maps. Harvee calculates RMSSD from heartbeat data here. It uses Apple's Recovery HRV only on Series 12 and Ultra 4."
+    - label: "watchOS"
+      text: "This model requires watchOS 9 or later, with iPhone 8 or later on iOS 16 or later. Apple's watchOS 27 list does not include the original Ultra. Apple's compatibility table does not name a final watchOS version for this model."
 last_modified_at: 2026-11-30
 ---
 
 ## First-gen Ultra: still the right hardware for HRV trends
 
-Apple Watch Ultra — the original — remains one of the most capable wrists Apple has shipped. Titanium case, action button, dual-frequency GPS, multi-day battery. Owners who don't upgrade every cycle still have a sensor array that records HRV overnight, tracks sleep, and logs resting heart rate into HealthKit every day they wear it.
+Apple Watch Ultra, the original, still has a titanium case, an Action button, dual-frequency GPS, and multi-day battery. Those are hardware facts from its era. For HRV, it records samples while you are still and writes them to Apple Health. It does not have the higher-frequency HRV, Recovery HRV, or readiness Apple describes for Ultra 4.
 
 Capability without interpretation is incomplete. Ultra celebrates workouts. Health stores numbers. Neither answers whether twelve days of declining overnight HRV preceded the week you felt bulletproof until you weren't. Harvee reads that slope.
 

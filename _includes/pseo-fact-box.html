@@ -1,0 +1,19 @@
+{% assign fact_count = page.fact_box.items | size %}
+{% if fact_count > 0 %}
+<section class="pseo-block" aria-labelledby="pseo-fact-heading">
+    <div class="pseo-facts">
+        <h2 id="pseo-fact-heading" class="pseo-answer-label">{{ page.fact_box.heading | default: "On this watch" | escape }}</h2>
+        <dl>
+            {% for item in page.fact_box.items %}
+            <div class="pseo-fact">
+                <dt>{{ item.label | escape }}</dt>
+                <dd>{{ item.text | escape }}</dd>
+            </div>
+            {% endfor %}
+        </dl>
+        {% if page.fact_box.source != blank %}
+        <p class="pseo-table-source">{{ page.fact_box.source | escape }}</p>
+        {% endif %}
+    </div>
+</section>
+{% endif %}

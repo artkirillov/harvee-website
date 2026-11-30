@@ -52,7 +52,7 @@ testimonial_ids:
 
 objections:
   - question: "Is the number in Health RMSSD?"
-    answer: "The Heart Rate Variability samples Apple Watch has stored in Health are SDNN, from short recordings while you are still. RMSSD is a different calculation, and a short sample is not a 24-hour recording. On Series 12 and Ultra 4, Apple also shows Recovery HRV as its own series. Harvee reads HRV from Apple Health and follows your trend. It does not convert one metric into the other."
+    answer: "The Heart Rate Variability samples Apple Watch stores in Health are SDNN, from short recordings while you are still. That is not RMSSD, and a short sample is not a 24-hour recording. On Series 12 and Ultra 4, Apple also shows Recovery HRV. Harvee's App Store listing says Harvee calculates RMSSD from Apple Watch heartbeat data, and uses Apple's Recovery HRV on those two models. It does not turn the Health SDNN sample into the other metric."
   - question: "Is 40 ms a bad HRV?"
     answer: "Not as a standalone fact. Healthy ranges are wide, and they depend on age, sex, and how long the recording was. Compare the sample with your own recent range. A chart of strangers answers a different question."
   - question: "How long until the baseline is useful?"
@@ -81,6 +81,7 @@ related_posts:
   - "how-to-interpret-apple-watch-heart-rate-variability"
   - "normal-hrv-by-age"
   - "how-to-read-between-the-beats-understanding-hrv-patterns"
+short_answer: "Harvee follows the HRV samples Apple Watch stores in Health and compares them with your own baseline. Those Health samples are SDNN from short recordings while you are still. Harvee does not turn that into a medical score."
 last_modified_at: 2026-11-30
 ---
 

@@ -74,6 +74,17 @@ final_cta_line: "Series 12 collects HRV more often. Harvee helps you see where i
 related_posts:
   - "the-problem-with-recovery-scores"
   - "how-to-read-between-the-beats-understanding-hrv-patterns"
+short_answer: "Apple Watch Series 12 measures HRV as often as every five minutes and shows Recovery HRV plus a 0-10 readiness score. Harvee reads that HRV from Apple Health for a longer stress and recovery pattern. It does not replace readiness, and it is not a medical device."
+fact_box:
+  heading: "On this watch"
+  source: "Apple Newsroom, September 9, 2026 (https://www.apple.com/newsroom/2026/09/apple-advances-health-and-fitness-capabilities-using-apple-intelligence/), Apple Support heart rate (https://support.apple.com/en-us/120277) and Vitals (https://support.apple.com/en-us/120142), and what's new in watchOS 27 (https://support.apple.com/guide/watch/whats-new-in-watchos-27-apdb93ea3872/watchos). watchOS requirement: https://support.apple.com/en-us/118490. Harvee features: https://apps.apple.com/us/app/id6746194884. Checked November 30, 2026."
+  items:
+    - label: "HRV measurement"
+      text: "Apple measures HRV as often as every five minutes, up to 24 times more often, while you are still. Recovery HRV is the daily stress and recovery view. Overall HRV is the broader view. Readiness is a 0-10 score from recent activity, vitals, and sleep score. Higher-frequency HRV, Recovery HRV, and readiness are on Series 12 and Ultra 4 only."
+    - label: "Harvee features"
+      text: "Harvee's daily stress view, HRV trend, sleep view, and Apple Watch breathing sessions work on this model. Harvee+ adds 7-day and 28-day stress maps. On Series 12 and Ultra 4, Harvee uses Apple's Recovery HRV instead of calculating RMSSD. Readiness stays Apple's 0-10 score."
+    - label: "watchOS"
+      text: "This model requires watchOS 27 or later, paired with iPhone 11 or later on iOS 27 or later."
 last_modified_at: 2026-11-30
 ---
 

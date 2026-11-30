@@ -64,8 +64,8 @@ objections:
     answer: "Harvee consumes data Apple Watch already records. It does not run an additional continuous stress estimation on the watch beyond what you already use."
 
 uniqueness_body: |
-  StressWatch excels at now. Harvee excels at before now — the runway of physiological load that
-  explains why now feels the way it does.
+  StressWatch is built for the reading in front of you. Harvee is built for the days before it,
+  the load that can explain why today feels the way it does.
 
   Both assume Apple Watch. Harvee is built for people who need the archive, not only the alert.
 
@@ -80,21 +80,32 @@ risk_reversal_body: |
   Drop Harvee if the long view doesn't change decisions. No conflict at HealthKit level.
 
 comparison_table:
-  - label: "Measurement method"
-    harvee: "Overnight HRV + trend baselines"
-    other: "Real-time heart rate variability on wrist"
-  - label: "Data continuity"
-    harvee: "Multi-week pattern emphasis"
-    other: "Moment-to-moment stress emphasis"
-  - label: "Apple Watch integration"
-    harvee: "Deep HealthKit trend analysis"
-    other: "Complication-first real-time display"
+  - label: "Price"
+    harvee: "Free to download. Harvee+ on the US App Store is listed at $2.99/week, $4.99 or $6.99/month, $27.99, $29.99, or $39.99/year, and $119.99 lifetime."
+    other: "Free to download. The US App Store lists a weekly subscription at $6.99, monthly at $12.99, and yearly at $39.99. Other Special Offer prices from $9.99 to $119.99 are also listed. What each Special Offer includes: Not stated."
+  - label: "Platforms"
+    harvee: "iPhone and Apple Watch. Requires iOS 18 or later and watchOS 10 or later."
+    other: "iPhone, iPad, and Apple Watch. Requires iOS 16 or later and watchOS 9 or later. Apple Vision is also listed. Android: Not stated on the US listing."
+  - label: "Apple Watch"
+    harvee: "Yes. Apple Watch with watchOS 10 or later. No extra wearable."
+    other: "Yes. The listing describes an Apple Watch app and keeping stress on the watch face. Requires watchOS 9 or later."
+  - label: "How HRV is measured"
+    harvee: "Reads Apple Health. Calculates RMSSD from Apple Watch heartbeat data. On Series 12 and Ultra 4, uses Apple's Recovery HRV instead."
+    other: "Reads resting heart rate and HRV from Apple Health. StressWatch says it cannot change how often Apple Watch records HRV, and that a Mindfulness Breathe session can add a reading. Real-Time Stress Mode, a Pro feature, updates about every 6 minutes from heart rate rather than from a new HRV interval."
+  - label: "Subscription"
+    harvee: "Optional. The free download includes the daily stress view. Harvee+ adds deeper analytics and long-term history, including 7-day and 28-day stress maps."
+    other: "stresswatch.app says basic stress monitoring is free and Pro unlocks more, including the real-time mode in StressWatch's own guide. Subscriptions renew through Apple. The free feature list versus Pro, beyond that guide, is only partly stated."
+  - label: "Key feature"
+    harvee: "Stress and recovery against your own 30-day HRV average. Not a medical device."
+    other: "A stress level from Apple Watch HRV and resting heart rate, with a watch-face view."
 
 final_cta_line: "See the stress building — not only the stress arriving."
 
 related_posts:
   - "why-your-stress-level-doesn-t-match-how-you-feel"
   - "why-your-hrv-drops-before-you-feel-stressed"
+short_answer: "Harvee is an alternative to StressWatch if you want the pattern across weeks, not only a stress reading in the moment. Both apps use Apple Watch heart data from Apple Health. Harvee is free to download and does not diagnose or treat anything."
+table_source: "StressWatch US App Store listing (https://apps.apple.com/us/app/stresswatch-ai-stress-monitor/id6444737095), stresswatch.app (https://stresswatch.app/), StressWatch refresh modes (https://docs.ideation.love/stresswatch/en/guide/update-mode.html), and StressWatch measurement frequency (https://docs.ideation.love/stresswatch/en/guide/what-is-the-frequency-of-measurement.html). Harvee column: https://apps.apple.com/us/app/id6746194884. Checked November 30, 2026."
 last_modified_at: 2026-11-30
 choose_harvee_if:
   - "You get alerts, but you still cannot explain why some weeks flatten you."
@@ -106,7 +117,7 @@ stay_with_if:
 
 ## StressWatch vs Harvee: now vs before now
 
-StressWatch excels at immediacy. Complication on the wrist, stress estimate during the afternoon slump, confirmation that your chest tightness has a physiological signature. That loop helps in the moment.
+StressWatch is built for the moment: a complication on the wrist and a stress estimate during the afternoon. A tight chest still needs a person, not an app, to interpret it. The wrist view can still help you notice the afternoon.
 
 Moments don't explain months. Chronic overload accumulates as slightly worse sleep, slightly lower HRV, slightly higher resting heart rate — until a normal Tuesday breaks you. StressWatch may have flagged each afternoon; Harvee connects the afternoons into an arc.
 

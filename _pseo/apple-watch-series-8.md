@@ -80,12 +80,23 @@ final_cta_line: "Series 8 still has the data. Harvee still has the read."
 related_posts:
   - "how-to-interpret-apple-watch-heart-rate-variability"
   - "the-body-signals-most-people-miss-about-burnout"
+short_answer: "Apple Watch Series 8 records HRV while you are still and saves SDNN to Apple Health. Harvee can use that history for stress and recovery patterns. Higher-frequency HRV, Recovery HRV, and readiness are not on Series 8."
+fact_box:
+  heading: "On this watch"
+  source: "HRV method: Apple Developer Documentation, heartRateVariabilitySDNN (https://developer.apple.com/documentation/healthkit/hkquantitytypeidentifier/heartratevariabilitysdnn) and Apple, Using Apple Watch to measure heart rate, calorimetry, and activity, November 2024 (https://www.apple.com/health/pdf/Heart_Rate_Calorimetry_Activity_on_Apple_Watch_November_2024.pdf). Series 12 and Ultra 4 limits: Apple Support (https://support.apple.com/en-us/120277 and https://support.apple.com/en-us/120142) and Apple Newsroom, September 9, 2026 (https://www.apple.com/newsroom/2026/09/apple-advances-health-and-fitness-capabilities-using-apple-intelligence/). watchOS: https://support.apple.com/en-us/118490 and https://support.apple.com/en-us/108926. Harvee features: https://apps.apple.com/us/app/id6746194884. Checked November 30, 2026."
+  items:
+    - label: "HRV measurement"
+      text: "Apple records heart rate variability as SDNN and saves it automatically while you are still, including background readings and a Mindfulness Breathe session. Apple has not stated how often this model samples HRV. Higher-frequency HRV, as often as every five minutes, Recovery HRV, and readiness are Series 12 and Ultra 4 only."
+    - label: "Harvee features"
+      text: "With watchOS 10 or later, Harvee's daily stress view, HRV trend, sleep view, and Apple Watch breathing sessions work on this model. Harvee+ adds 7-day and 28-day stress maps. Harvee calculates RMSSD from heartbeat data here. It uses Apple's Recovery HRV only on Series 12 and Ultra 4."
+    - label: "watchOS"
+      text: "This model requires watchOS 9 or later, with iPhone 8 or later on iOS 16 or later. Apple's watchOS 27 list starts at Series 9, so Series 8 is not on it. Apple's compatibility table does not name a final watchOS version for this model."
 last_modified_at: 2026-11-30
 ---
 
 ## Series 8 and the quiet HRV improvement
 
-When Apple Watch Series 8 launched, temperature sensing and crash detection dominated the conversation. Less visible but equally practical for daily health: refinements to how the watch captures heart rate and HRV during sleep. For many Series 8 owners, overnight samples became more consistent — fewer gaps, cleaner windows for autonomic measurement.
+When Apple Watch Series 8 launched, temperature sensing and crash detection dominated the conversation. Less visible in the launch coverage: the watch still records heart rate and HRV while you are still, including during sleep. Apple has not published a claim that Series 8 samples HRV more consistently than the watch before it.
 
 That matters because HRV is a trend signal, not a trophy number. Two years of Series 8 data in Health may already exist on your phone: hundreds of nightly readings you've never opened. Harvee reads that archive forward through HealthKit and asks a different question than Health does — not "what was last night's number?" but "what direction have you been moving for the past fortnight?"
 
@@ -93,13 +104,13 @@ That matters because HRV is a trend signal, not a trophy number. Two years of Se
 
 Series 8 buyers often chose the watch for safety features or the sweet spot between SE and flagship pricing. HRV sits buried in Health under Heart → Heart Rate Variability, with no baseline, no trend arrow, no plain-language summary. It's easy to assume the data is incomplete or only for athletes.
 
-It's not. The optical sensor on Series 8 records beat-to-beat variation the same fundamental way newer models do. What Series 8 lacks is not capability — it's interpretation.
+The optical sensor on Series 8 records beat-to-beat variation while you are still, and Apple saves that as SDNN in Health. Series 12 and Ultra 4 measure HRV more often and add Recovery HRV. Series 8 does not. Harvee can still read the samples Series 8 stores.
 
 ### How Harvee uses Series 8 sleep data
 
 Harvee weights overnight HRV because that's when your autonomic nervous system is least disturbed by meetings, caffeine, and movement. Over 30 days, Harvee establishes your personal range: what's normal for your Series 8 on your sleep schedule. After that, deviations mean something specific — a hard week, illness brewing, or genuine recovery climbing back.
 
-Series 8 users who travel or parent often see the pattern before the crash: HRV sliding for ten days while subjective energy holds. That's the detective moment Harvee is built for — your body filing clues before your calendar admits overload.
+A slide in HRV across several days can show up before the week feels different. Harvee is built to make that slide readable. It is not a warning of illness, and it is not a prediction.
 
 ### Keeping Series 8 relevant without upgrading
 

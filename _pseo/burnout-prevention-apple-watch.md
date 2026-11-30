@@ -79,6 +79,7 @@ related_posts:
   - "10-signs-burning-out-not-obvious"
   - "burnout-prevention-wearables-jalapeno-popper"
   - "why-i-built-harvee-understanding-stress-through-data"
+short_answer: "Harvee does not prevent or detect burnout. It shows when Apple Watch HRV and sleep have been below your own baseline, so a slide is visible while it is still a pattern. What you do with that is up to you."
 last_modified_at: 2026-11-30
 ---
 

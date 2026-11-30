@@ -44,7 +44,7 @@ screenshots:
 
 features:
   - name: "Recovery context alongside stress"
-    description: "A stress score answers how activated you are. Harvee adds whether overnight HRV and sleep suggest you're bouncing back or digging a hole — the combination that predicts burnout more reliably than stress alone."
+    description: "A stress score answers how activated you are. Harvee adds whether overnight HRV and sleep are back toward your own baseline. That pairing does not predict burnout."
   - name: "Personal HRV baseline calibration"
     description: "Livity-style thresholds can feel arbitrary until they're tuned to you. Harvee spends the first weeks learning your normal HRV range so deviations mean something specific to your body."
   - name: "Pattern view across 28 days"
@@ -81,21 +81,32 @@ risk_reversal_body: |
   shows whether recovery context was the missing piece.
 
 comparison_table:
-  - label: "Measurement method"
-    harvee: "HRV baselines + stress trends"
-    other: "Heart rate / HRV stress scoring"
-  - label: "Data continuity"
-    harvee: "28-day pattern and recovery framing"
-    other: "Daily stress emphasis"
-  - label: "Apple Watch integration"
-    harvee: "Baseline-personalised HealthKit model"
-    other: "Stress score from watch sensors"
+  - label: "Price"
+    harvee: "Free to download. Harvee+ on the US App Store is listed at $2.99/week, $4.99 or $6.99/month, $27.99, $29.99, or $39.99/year, and $119.99 lifetime."
+    other: "Free to download. The US App Store lists Livity Pro at $3.99/week, $9.99/month, and $99.99/year. Lifetime purchases are listed at $149.99 and $249.99. Older yearly SKUs are also listed at $79.99."
+  - label: "Platforms"
+    harvee: "iPhone and Apple Watch. Requires iOS 18 or later and watchOS 10 or later."
+    other: "iPhone, iPad, Mac, Apple Watch, and Apple Vision on the US App Store. Requires iOS 17.6 or later and watchOS 10.6 or later. The listing also says it can read Garmin, Fitbit, and Oura."
+  - label: "Apple Watch"
+    harvee: "Yes. Apple Watch with watchOS 10 or later. No extra wearable."
+    other: "Yes. Apple Watch app, complications, and widgets. Requires watchOS 10.6 or later. Sleep can be estimated from iPhone if you do not wear a watch. How complete that estimate is: Not stated."
+  - label: "How HRV is measured"
+    harvee: "Reads Apple Health. Calculates RMSSD from Apple Watch heartbeat data. On Series 12 and Ultra 4, uses Apple's Recovery HRV instead."
+    other: "Reads Apple Watch data through Apple Health. Livity says recovery and stress use HRV and resting heart rate measured over the sleep window, not the whole day. The exact formula is Not stated."
+  - label: "Subscription"
+    harvee: "Optional. The free download includes the daily stress view. Harvee+ adds deeper analytics and long-term history, including 7-day and 28-day stress maps."
+    other: "A free version is included. Pro is monthly, yearly, or a one-time lifetime purchase. Livity's FAQ says a 3-day free trial is offered. Which plan the paywall shows first: Not stated."
+  - label: "Key feature"
+    harvee: "Stress and recovery against your own 30-day HRV average. Not a medical device."
+    other: "Daily scores for recovery, sleep, strain, stress, and energy. Livity's manual says the core calculations happen on the device."
 
 final_cta_line: "Track stress. Understand recovery. Same Apple Watch."
 
 related_posts:
   - "what-your-sleep-data-really-means-for-stress"
   - "how-to-track-stress-with-apple-watch"
+short_answer: "Harvee is a free Apple Watch alternative to Livity if you want stress and recovery against your own HRV baseline, rather than a set of daily scores. Both apps can read Apple Watch data. Harvee does not diagnose or treat anything."
+table_source: "Livity US App Store listing (https://apps.apple.com/us/app/livity-sleep-health-tracker/id6498938838), Livity FAQ (https://livity-app.com/en/faq), and Livity user manual (https://livity-app.com/en/user-manual/understanding-livity). Harvee column: https://apps.apple.com/us/app/id6746194884. Checked November 30, 2026."
 last_modified_at: 2026-11-30
 choose_harvee_if:
   - "High-stress weeks no longer surprise you, but exhaustion still does."
@@ -112,7 +123,7 @@ Incomplete when recovery is missing. Two people share a stress score; one slept 
 
 ### Harvee's second question
 
-Harvee pairs stress trends with personal HRV baselines: are you bouncing back or digging a hole? That pairing predicts burnout more reliably than stress alone.
+Harvee pairs stress trends with personal HRV baselines: are you back toward your usual range, or still under it? That is a pattern, not a prediction of burnout.
 
 ### Same sensors, different models
 

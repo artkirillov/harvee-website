@@ -79,21 +79,32 @@ risk_reversal_body: |
   Coaches who need standardised team exports should stay on Elite HRV for that workflow.
 
 comparison_table:
-  - label: "Measurement method"
-    harvee: "Passive Apple Watch overnight HRV"
-    other: "Chest strap morning protocol"
-  - label: "Data continuity"
-    harvee: "Automatic nightly without user action"
-    other: "Requires daily standardised test"
-  - label: "Apple Watch integration"
-    harvee: "Native HealthKit-first"
-    other: "External sensor primary; watch secondary"
+  - label: "Price"
+    harvee: "Free to download. Harvee+ on the US App Store is listed at $2.99/week, $4.99 or $6.99/month, $27.99, $29.99, or $39.99/year, and $119.99 lifetime."
+    other: "The mobile app is free for personal use. Personal Pro is $8/month on elitehrv.com. The US App Store also lists Premium Integrations at $4.99 and a dark mode theme at $0.99. Billing period for those two: Not stated."
+  - label: "Platforms"
+    harvee: "iPhone and Apple Watch. Requires iOS 18 or later and watchOS 10 or later."
+    other: "iPhone and iPad on the US App Store. Elite HRV's FAQ also lists Android. No Apple Watch app is listed on the US App Store page."
+  - label: "Apple Watch"
+    harvee: "Yes. Apple Watch with watchOS 10 or later. No extra wearable."
+    other: "Not supported. Elite HRV's help page says Apple Watch is not connected, because the company has not finished testing the watch's R-R intervals."
+  - label: "How HRV is measured"
+    harvee: "Reads Apple Health. Calculates RMSSD from Apple Watch heartbeat data. On Series 12 and Ultra 4, uses Apple's Recovery HRV instead."
+    other: "A Bluetooth heart-rate monitor that sends raw R-R intervals, typically a chest strap. Elite HRV recommends the Polar H10. The score uses RMSSD from that reading."
+  - label: "Subscription"
+    harvee: "Optional. The free download includes the daily stress view. Harvee+ adds deeper analytics and long-term history, including 7-day and 28-day stress maps."
+    other: "Personal use of the mobile app is free, with no credit card on the pricing page. Personal Pro at $8/month adds the web dashboard. Team plans start at $30/month. No contract is stated for Team."
+  - label: "Key feature"
+    harvee: "Stress and recovery against your own 30-day HRV average. Not a medical device."
+    other: "A morning readiness reading from a controlled chest-strap measurement, aimed at training."
 
 final_cta_line: "Serious insight. No chest strap ritual."
 
 related_posts:
   - "the-best-hrv-trackers-for-apple-watch"
   - "the-problem-with-recovery-scores"
+short_answer: "Harvee is an Apple Watch alternative to Elite HRV if you do not want a chest-strap morning reading. Elite HRV's help pages say Apple Watch is not supported yet. Harvee reads HRV from Apple Health, is free to download, and is not a medical device."
+table_source: "Elite HRV pricing (https://elitehrv.com/pricing), Elite HRV FAQ (https://elitehrv.com/faq), Elite HRV on Apple Watch compatibility (https://help.elitehrv.com/article/254-is-your-heart-rate-monitor-compatible-with-elite-hrv), Elite HRV app cost (https://help.elitehrv.com/article/45-how-much-does-the-elite-hrv-app-cost), and the Elite HRV US App Store listing (https://apps.apple.com/us/app/elite-hrv-wellness-fitness/id868829970). Harvee column: https://apps.apple.com/us/app/id6746194884. Checked November 30, 2026."
 last_modified_at: 2026-11-30
 choose_harvee_if:
   - "The morning protocol became the bottleneck."

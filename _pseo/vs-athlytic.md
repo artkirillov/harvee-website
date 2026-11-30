@@ -79,24 +79,31 @@ risk_reversal_body: |
   Delete Harvee if it does not help you pace the week. Your watch keeps recording either way.
 
 comparison_table:
-  - label: "Daily question"
-    harvee: "Is stress still sitting in recovery?"
-    other: "How hard should I train today?"
-  - label: "Main signal"
-    harvee: "HRV baselines and stress trends"
-    other: "Recovery 0–100% and Exertion 0–10"
-  - label: "Price to start"
-    harvee: "Free Today tab and Playbook"
-    other: "Free download; Pro is optional"
-  - label: "US list price"
-    harvee: "Free to start; Harvee+ for Patterns"
-    other: "$4.99/mo or $29.99/yr on 30 Nov 2026"
+  - label: "Price"
+    harvee: "Free to download. Harvee+ on the US App Store is listed at $2.99/week, $4.99 or $6.99/month, $27.99, $29.99, or $39.99/year, and $119.99 lifetime."
+    other: "Free to download. Athlytic Pro is $4.99/month or $29.99/year on the US App Store."
+  - label: "Platforms"
+    harvee: "iPhone and Apple Watch. Requires iOS 18 or later and watchOS 10 or later."
+    other: "iPhone, iPad, Apple Watch, and Apple Vision. Requires iOS 17 or later and watchOS 10.6 or later."
+  - label: "Apple Watch"
+    harvee: "Yes. Apple Watch with watchOS 10 or later. No extra wearable."
+    other: "Yes. Athlytic says an Apple Watch is needed for most features, because HRV and resting heart rate come from the watch. watchOS 10.6 or later. Some other wearables that write HRV to Apple Health also work."
+  - label: "How HRV is measured"
+    harvee: "Reads Apple Health. Calculates RMSSD from Apple Watch heartbeat data. On Series 12 and Ultra 4, uses Apple's Recovery HRV instead."
+    other: "Reads overnight HRV and resting heart rate from Apple Health and compares them with your baseline. On Series 12 and Ultra 4, Athlytic says Recovery uses Apple's Recovery HRV."
+  - label: "Subscription"
+    harvee: "Optional. The free download includes the daily stress view. Harvee+ adds deeper analytics and long-term history, including 7-day and 28-day stress maps."
+    other: "Monthly and yearly Pro unlock the full iPhone and Apple Watch app. Subscribers get 1 week free. What stays available without Pro: Not stated."
+  - label: "Key feature"
+    harvee: "Stress and recovery against your own 30-day HRV average. Not a medical device."
+    other: "A morning recovery read from overnight HRV, a 0 to 10 exertion score, and a target exertion range for the day."
 
 final_cta_line: "See the week, not only this morning's score."
 
 related_posts:
   - "the-problem-with-recovery-scores"
   - "the-best-hrv-trackers-for-apple-watch"
+short_answer: "Harvee is a free alternative to Athlytic if the question is stress and recovery across days, not a daily training target. Athlytic Pro is $4.99 a month or $29.99 a year and turns overnight HRV into a recovery read and an exertion target. Harvee is not a medical device."
 last_modified_at: 2026-11-30
 choose_harvee_if:
   - "The job is stress and recovery across days, rather than a daily training target."
@@ -104,7 +111,7 @@ choose_harvee_if:
 stay_with_if:
   - "You want exertion targets and workout suggestions."
   - "You are in a training block, and Athlytic's target zone is the nudge you want."
-table_source: "US App Store listing, checked 30 November 2026."
+table_source: "Athlytic US App Store listing (https://apps.apple.com/us/app/athlytic-fitness-recovery/id1543571755) and Athlytic's site (https://www.athlyticapp.com/). Harvee column: https://apps.apple.com/us/app/id6746194884. Checked November 30, 2026."
 ---
 
 ## Athlytic vs Harvee: push today, or read the week

@@ -83,21 +83,32 @@ risk_reversal_body: |
   You can return to morning camera readings anytime. Your Apple Watch kept logging either way.
 
 comparison_table:
-  - label: "Measurement method"
-    harvee: "Passive Apple Watch overnight HRV"
-    other: "Morning camera fingertip protocol"
-  - label: "Data continuity"
-    harvee: "Daily without user ritual"
-    other: "Depends on consistent morning habit"
-  - label: "Primary audience"
-    harvee: "Everyday stress and recovery"
-    other: "Athletes optimising training load"
+  - label: "Price"
+    harvee: "Free to download. Harvee+ on the US App Store is listed at $2.99/week, $4.99 or $6.99/month, $27.99, $29.99, or $39.99/year, and $119.99 lifetime."
+    other: "The US App Store price is $9.99 to download. HRV4Training Pro is an in-app purchase at $59.99. Billing period for that $59.99: Not stated. The team platform is listed at $3 per athlete per month on hrv4training.com."
+  - label: "Platforms"
+    harvee: "iPhone and Apple Watch. Requires iOS 18 or later and watchOS 10 or later."
+    other: "iPhone on the US App Store, requiring iOS 16 or later. The US listing says only for iPhone and does not list Apple Watch. Android is listed on hrv4training.com."
+  - label: "Apple Watch"
+    harvee: "Yes. Apple Watch with watchOS 10 or later. No extra wearable."
+    other: "Partial. The FAQ says to take a 1-minute Breathe session on Apple Watch, then tap Read from Health. A developer reply on the App Store listing says Apple Watch is not a validated HRV sensor for this app."
+  - label: "How HRV is measured"
+    harvee: "Reads Apple Health. Calculates RMSSD from Apple Watch heartbeat data. On Series 12 and Ultra 4, uses Apple's Recovery HRV instead."
+    other: "A 60-second morning measurement with the phone camera or a Bluetooth chest strap. HRV4Training recommends a Polar H10 and says the result is rMSSD. Oura night data can be used instead. Coros is also named on the homepage."
+  - label: "Subscription"
+    harvee: "Optional. The free download includes the daily stress view. Harvee+ adds deeper analytics and long-term history, including 7-day and 28-day stress maps."
+    other: "The app itself is a paid download, not a free app with an optional subscription. Pro at $59.99 adds baselines, deeper analysis, and a web platform. The billing period of that charge is Not stated."
+  - label: "Key feature"
+    harvee: "Stress and recovery against your own 30-day HRV average. Not a medical device."
+    other: "One morning training answer, proceed as planned or adjust, against your own normal range."
 
 final_cta_line: "Your Apple Watch already tracks HRV. Harvee helps you use it beyond race day."
 
 related_posts:
   - "the-problem-with-recovery-scores"
   - "how-to-improve-your-recovery-using-hrv"
+short_answer: "Harvee is an alternative to HRV4Training if you want everyday stress and recovery from Apple Watch HRV without a one-minute morning measurement. HRV4Training is a paid iPhone app built around a camera or chest-strap reading. Harvee is free to download and is not a medical device."
+table_source: "HRV4Training US App Store listing (https://apps.apple.com/us/app/hrv4training/id686923970), HRV4Training homepage (https://www.hrv4training.com/), HRV4Training FAQ (https://www.hrv4training.com/faq.html), and HRV4Training Pro guide (https://www.hrv4training.com/pro--teams-guide.html). Harvee column: https://apps.apple.com/us/app/id6746194884. Checked November 30, 2026."
 last_modified_at: 2026-11-30
 choose_harvee_if:
   - "Training is no longer the organising principle of the week, and the morning measurement keeps getting skipped."
@@ -109,7 +120,7 @@ stay_with_if:
 
 ## HRV4Training vs Harvee: when the athlete protocol stops fitting
 
-HRV4Training shines in structured sport. Morning measurement, training log, readiness to plan today's intensity. If you're periodising for a race and your coach wants RMSSD exports, it's a serious tool.
+HRV4Training is built for structured sport: a morning measurement, a training log, and a read on today's intensity. If you are periodising for a race and your coach wants the morning export, it is a tool for that job.
 
 The mismatch appears when training isn't the organising principle of your week. Work travel replaces long runs. Parenting replaces the 6am measurement window. The app still works — but the chart has holes, and holes break the model HRV4Training assumes.
 

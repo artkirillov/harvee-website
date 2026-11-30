@@ -77,6 +77,7 @@ related_posts:
   - "why-youre-still-tired-after-8-hours-of-sleep"
   - "how-alcohol-affects-your-hrv"
   - "caffeine-and-your-hrv-is-the-90-minute-rule-real"
+short_answer: "A long night on Apple Watch can sit next to a low HRV. Harvee shows sleep and overnight HRV together against your baseline. It does not diagnose a sleep disorder or tell you the night was good or bad."
 last_modified_at: 2026-11-30
 ---
 
