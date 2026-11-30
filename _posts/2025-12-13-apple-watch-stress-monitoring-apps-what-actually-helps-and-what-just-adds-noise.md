@@ -152,7 +152,7 @@ Instead of just showing stress level, it:
 
 The goal isn't stress elimination. It's understanding, so you can respond earlier, recover better, and avoid burnout without obsessing.
 
-This post compares kinds of apps. The how-to for doing the tracking in Harvee is [stress tracking on Apple Watch](/stress-tracking-apple-watch/).
+When you want that kind of understanding on your own wrist, [track stress on the Apple Watch you already wear](/stress-tracking-apple-watch/).
 
 ## So… Which App Is Best?
 

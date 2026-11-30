@@ -102,7 +102,7 @@ In a world that idolizes "go harder," HRV is your biological permission slip to 
 
 Because if your heart can't find rhythm in stillness, maybe that's the data point that matters most.
 
-What the number means lives in this post. The monitoring routine — what to open in Harvee, and which readings to leave alone — is the [Apple Watch HRV monitor guide](/hrv-monitor-apple-watch/).
+Let the trend answer you, not one morning. [Harvee keeps that trend on your Apple Watch](/hrv-monitor-apple-watch/).
 
 ## Final Thought
 

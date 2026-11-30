@@ -99,9 +99,9 @@ The goal isn't control. It's self-knowledge — knowing which lever to pull when
 
 HRV won't turn you into a superhero. It won't fix bad life decisions or replace medical care. What it gives you is early signal — a way to see when recovery is falling behind load before you feel the crash.
 
-Improve recovery by listening better, not by doing more. These five levers are where the listening turns into action.
+After a hard day, look for the return before you add more. [Your overnight HRV on Apple Watch](/recovery-tracking-apple-watch/) shows whether last night came back.
 
-Seeing whether overnight HRV actually rebounded is a different job. That how-to is [recovery tracking on Apple Watch](/recovery-tracking-apple-watch/).
+Improve recovery by listening better, not by doing more. These five levers are where the listening turns into action.
 
 ---
 

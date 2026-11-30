@@ -86,6 +86,6 @@ Here's how to put this into practice:
 - **Notice reactivity.** Longer recovery after everyday stressors often shows before you feel "burned."
 - **Adjust before burnout hits.** Even small tweaks like consistent sleep routines, light recovery activity, or mindfulness can reset your baseline.
 
-These body signals aren't judgments. They're data. And understanding them early gives you a chance to change your course long before burnout becomes obvious.
+A downward week is worth noticing while you still feel mostly fine. [Your Apple Watch can show that pattern next to your sleep](/burnout-prevention-apple-watch/).
 
-This post is the physiology. The Apple Watch routine for watching the pattern in Harvee, and what it must not claim, is [burnout risk signals](/burnout-prevention-apple-watch/).
+These body signals aren't judgments. They're data. And understanding them early gives you a chance to change your course long before burnout becomes obvious.
