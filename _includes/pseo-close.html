@@ -1,0 +1,24 @@
+<section class="pseo-close" aria-label="Download Harvee">
+    <div class="pseo-wrap pseo-close-inner">
+        <img class="pseo-app-icon" src="{{ '/images/icon.webp' | relative_url }}" alt="" width="164" height="164">
+        {% if page.final_cta_line %}
+        <h2>{{ page.final_cta_line | escape }}</h2>
+        {% else %}
+        <h2>Free to download. Works with the Apple Watch you already own.</h2>
+        {% endif %}
+        {% if page.final_cta_line %}
+        <p class="pseo-lede">Free to download. Works with the Apple Watch you already own.</p>
+        {% endif %}
+        <div class="pseo-hero-actions">
+            <a class="pseo-badge" href="{{ site.app_store_url }}">
+                <img src="{{ '/images/app_store.svg' | relative_url }}" alt="Download Harvee on the App Store" width="120" height="40">
+            </a>
+            {% if site.app_price_note %}
+            <p class="pseo-price">{{ site.app_price_note | escape }}</p>
+            {% endif %}
+            {% if site.app_device_requirement %}
+            <p class="pseo-device">{{ site.app_device_requirement | escape }}</p>
+            {% endif %}
+        </div>
+    </div>
+</section>

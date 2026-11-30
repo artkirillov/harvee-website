@@ -94,6 +94,12 @@ final_cta_line: "Serious insight. No chest strap ritual."
 related_posts:
   - "the-best-hrv-trackers-for-apple-watch"
   - "the-problem-with-recovery-scores"
+last_modified_at: 2026-11-30
+choose_harvee_if:
+  - "The morning protocol became the bottleneck."
+  - "Your question is life stress, not session RPE."
+stay_with_if:
+  - "Your coach reviews exports, you train competitively, and the protocol still happens."
 ---
 
 ## Elite HRV vs Harvee: protocol precision vs everyday continuity

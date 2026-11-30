@@ -72,6 +72,7 @@ final_cta_line: "Ultra 3 keeps the log. Harvee reads it after you sync."
 related_posts:
   - "how-to-improve-your-recovery-using-hrv"
   - "how-to-track-stress-with-apple-watch"
+last_modified_at: 2026-11-30
 ---
 
 ## What the 42-hour battery is worth

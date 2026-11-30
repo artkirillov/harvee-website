@@ -83,6 +83,7 @@ final_cta_line: "Ultra 2 measures the effort. Harvee measures whether you're rec
 related_posts:
   - "how-to-improve-your-recovery-using-hrv"
   - "the-problem-with-recovery-scores"
+last_modified_at: 2026-11-30
 ---
 
 ## Ultra 2: when continuous wear changes the HRV picture

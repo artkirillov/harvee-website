@@ -1,0 +1,12 @@
+<aside class="pseo-dock" aria-label="Download Harvee">
+    <a class="pseo-dock-link" href="{{ site.app_store_url }}">
+        <img class="pseo-dock-icon" src="{{ '/images/icon.webp' | relative_url }}" alt="" width="164" height="164">
+        <span class="pseo-dock-copy">
+            <span class="pseo-dock-name">Harvee</span>
+            {% if site.app_price_note %}
+            <span class="pseo-dock-note">{{ site.app_price_note | escape }}</span>
+            {% endif %}
+        </span>
+        <img class="pseo-dock-badge" src="{{ '/images/app_store.svg' | relative_url }}" alt="Download on the App Store" width="120" height="40">
+    </a>
+</aside>

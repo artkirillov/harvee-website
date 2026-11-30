@@ -98,6 +98,13 @@ final_cta_line: "Your Apple Watch already tracks HRV. Harvee helps you use it be
 related_posts:
   - "the-problem-with-recovery-scores"
   - "how-to-improve-your-recovery-using-hrv"
+last_modified_at: 2026-11-30
+choose_harvee_if:
+  - "Training is no longer the organising principle of the week, and the morning measurement keeps getting skipped."
+  - "You want passive Apple Watch trends for everyday stress and recovery."
+stay_with_if:
+  - "You are in a training block, and the morning protocol still earns its place."
+  - "Your coach wants RMSSD exports from the morning measurement."
 ---
 
 ## HRV4Training vs Harvee: when the athlete protocol stops fitting

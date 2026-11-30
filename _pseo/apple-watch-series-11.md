@@ -72,6 +72,7 @@ final_cta_line: "Series 11 can keep the night. Harvee helps you read the month."
 related_posts:
   - "how-to-interpret-apple-watch-heart-rate-variability"
   - "what-your-sleep-data-really-means-for-stress"
+last_modified_at: 2026-11-30
 ---
 
 ## What Series 11 actually changed

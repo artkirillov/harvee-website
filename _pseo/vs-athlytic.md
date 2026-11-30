@@ -97,6 +97,14 @@ final_cta_line: "See the week, not only this morning's score."
 related_posts:
   - "the-problem-with-recovery-scores"
   - "the-best-hrv-trackers-for-apple-watch"
+last_modified_at: 2026-11-30
+choose_harvee_if:
+  - "The job is stress and recovery across days, rather than a daily training target."
+  - "A heavy work month is the question, and the morning percentage is not explaining it."
+stay_with_if:
+  - "You want exertion targets and workout suggestions."
+  - "You are in a training block, and Athlytic's target zone is the nudge you want."
+table_source: "US App Store listing, checked 30 November 2026."
 ---
 
 ## Athlytic vs Harvee: push today, or read the week

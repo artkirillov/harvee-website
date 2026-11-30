@@ -3,7 +3,12 @@
         <div class="ln-background"></div>
         <div class="ln-content">
             <div class="ln-title">
-                {% if include.home_link %}
+                {% if include.pseo_nav %}
+                <a class="ln-brand" href="{{ '/' | relative_url }}">
+                    <img src="{{ '/images/icon.webp' | relative_url }}" alt="" width="164" height="164">
+                    <span>Harvee</span>
+                </a>
+                {% elsif include.home_link %}
                 <a href="{{ '/' | relative_url }}">{{ site.title }}</a>
                 {% else %}
                 {{ site.title }}
@@ -11,14 +16,24 @@
             </div>
             <div class="ln-menu">
                 <div class="ln-actions">
-                    {% if include.show_blog_link %}
+                    {% if include.pseo_nav %}
+                    <div class="ln-action-button">
+                        <a class="ln-textlink" href="{{ '/guides/' | relative_url }}">Guides</a>
+                    </div>
+                    <div class="ln-action-button">
+                        <a class="ln-textlink" href="{{ '/vs/' | relative_url }}">Compare</a>
+                    </div>
+                    <div class="ln-action-button">
+                        <a class="ln-textlink" href="{{ '/blog/' | relative_url }}">Blog</a>
+                    </div>
+                    {% elsif include.show_blog_link %}
                     <div class="ln-action-button">
                         <a class="ln-button blog-link" href="{{ '/blog/' | relative_url }}">Blog</a>
                     </div>
                     {% endif %}
                     <div class="ln-action-button">
-                        <a href="https://apps.apple.com/us/app/id6746194884">
-                            <img src="{{ '/images/app_store.svg' | relative_url }}" alt="Download on the App Store" style="height: 32px;">
+                        <a class="ln-badge-link" href="{% if include.pseo_nav %}{{ site.app_store_url }}{% else %}https://apps.apple.com/us/app/id6746194884{% endif %}">
+                            <img class="{% if include.pseo_nav %}ln-badge{% endif %}" src="{{ '/images/app_store.svg' | relative_url }}" alt="Download on the App Store" width="120" height="40"{% unless include.pseo_nav %} style="height: 32px;"{% endunless %}>
                         </a>
                     </div>
                 </div>

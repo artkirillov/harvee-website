@@ -80,6 +80,7 @@ final_cta_line: "Series 8 still has the data. Harvee still has the read."
 related_posts:
   - "how-to-interpret-apple-watch-heart-rate-variability"
   - "the-body-signals-most-people-miss-about-burnout"
+last_modified_at: 2026-11-30
 ---
 
 ## Series 8 and the quiet HRV improvement

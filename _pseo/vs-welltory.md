@@ -105,6 +105,13 @@ final_cta_line: "Your Apple Watch already has the data. Harvee helps you read it
 related_posts:
   - "what-your-wearable-s-hrv-number-actually-means"
   - "how-to-interpret-apple-watch-heart-rate-variability"
+last_modified_at: 2026-11-30
+choose_harvee_if:
+  - "The camera ritual stopped fitting, and you still want HRV to mean something."
+  - "You want the pattern across days, from the Apple Watch you already wear."
+stay_with_if:
+  - "The daily camera ritual is the point, and gaps don't bother you."
+  - "You want real-time HRV biofeedback during breathing exercises."
 ---
 
 ## Welltory vs Harvee: episodic precision vs continuous patterns

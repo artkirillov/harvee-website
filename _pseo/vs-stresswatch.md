@@ -95,6 +95,13 @@ final_cta_line: "See the stress building — not only the stress arriving."
 related_posts:
   - "why-your-stress-level-doesn-t-match-how-you-feel"
   - "why-your-hrv-drops-before-you-feel-stressed"
+last_modified_at: 2026-11-30
+choose_harvee_if:
+  - "You get alerts, but you still cannot explain why some weeks flatten you."
+  - "You want overnight HRV as the daily anchor, rather than intraday spikes alone."
+stay_with_if:
+  - "Moment-to-moment feedback helps you breathe during meetings."
+  - "The wrist complication is non-negotiable, and daily spikes drive how you cope."
 ---
 
 ## StressWatch vs Harvee: now vs before now

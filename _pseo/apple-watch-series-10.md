@@ -82,6 +82,7 @@ final_cta_line: "Series 10 is already collecting the data. Harvee helps you read
 related_posts:
   - "how-to-interpret-apple-watch-heart-rate-variability"
   - "how-to-track-stress-with-apple-watch"
+last_modified_at: 2026-11-30
 ---
 
 ## Series 10: refinement without reinventing HRV

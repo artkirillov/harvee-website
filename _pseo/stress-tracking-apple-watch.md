@@ -79,6 +79,7 @@ related_posts:
   - "apple-watch-stress-monitoring-apps-what-actually-helps-and-what-just-adds-noise"
   - "why-your-stress-level-doesn-t-match-how-you-feel"
   - "i-tracked-my-stress-for-90-days"
+last_modified_at: 2026-11-30
 ---
 
 ## Heart rate is a snapshot. Stress tracking needs a week.

@@ -83,6 +83,7 @@ final_cta_line: "Your Series 9 already knows. Harvee translates."
 related_posts:
   - "what-your-wearable-s-hrv-number-actually-means"
   - "why-your-hrv-drops-before-you-feel-stressed"
+last_modified_at: 2026-11-30
 ---
 
 ## How Series 9 records HRV — and why most owners miss it

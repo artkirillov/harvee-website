@@ -79,6 +79,7 @@ related_posts:
   - "10-signs-burning-out-not-obvious"
   - "burnout-prevention-wearables-jalapeno-popper"
   - "why-i-built-harvee-understanding-stress-through-data"
+last_modified_at: 2026-11-30
 ---
 
 ## Job stress shows up in HRV. Burnout is a weaker claim.

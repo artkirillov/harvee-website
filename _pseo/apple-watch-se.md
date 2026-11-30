@@ -80,6 +80,7 @@ final_cta_line: "SE tracks it. Harvee reads it."
 related_posts:
   - "how-to-interpret-apple-watch-heart-rate-variability"
   - "when-health-tracking-becomes-health-anxiety"
+last_modified_at: 2026-11-30
 ---
 
 ## The SE misconception: no ECG doesn't mean no HRV

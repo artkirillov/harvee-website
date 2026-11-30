@@ -27,6 +27,11 @@ app_price_currency: "USD"
 app_awards:
   - "2026 Apple Design Award finalist, Social Impact"
   - "Apple Editors' Choice"
+# Shown under pSEO download buttons. Series 4 is the minimum the guides name.
+app_price_note: "Free download · Harvee+ optional"
+app_device_requirement: "Apple Watch Series 4 or later. iPhone required."
+# Moved out of the pSEO template. The pages read this instead of a hardcoded line.
+app_store_ranking: "#1 Health & Fitness in 5 countries — Jan 2026"
 
 organization_name: "Peak Labs Ltd"
 organization_email: "feedback@harvee.app"

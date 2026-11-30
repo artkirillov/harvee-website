@@ -72,6 +72,7 @@ final_cta_line: "SE 3 can cover the night. Harvee helps you read the HRV it stor
 related_posts:
   - "how-to-interpret-apple-watch-heart-rate-variability"
   - "what-your-sleep-data-really-means-for-stress"
+last_modified_at: 2026-11-30
 ---
 
 ## The SE that can stay on for sleep

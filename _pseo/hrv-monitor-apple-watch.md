@@ -81,6 +81,7 @@ related_posts:
   - "how-to-interpret-apple-watch-heart-rate-variability"
   - "normal-hrv-by-age"
   - "how-to-read-between-the-beats-understanding-hrv-patterns"
+last_modified_at: 2026-11-30
 ---
 
 ## The sample Apple Watch actually saves
