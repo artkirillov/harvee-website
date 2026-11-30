@@ -82,13 +82,13 @@ Persistent fatigue despite adequate sleep duration warrants investigation. Sleep
 
 There's no medal for pushing through exhaustion. A sleep study, blood panel, or honest conversation with a clinician is sometimes the smartest move.
 
+A full night and a tired morning can both be real. [Sleep and overnight HRV on Apple Watch](/sleep-stress-apple-watch/) show you where they part ways.
+
 ## The Bottom Line
 
 Eight hours isn't a guarantee. It's an invitation — for your hormones, heart, breathing, and thoughts to cooperate in recovery.
 
 If you're tired after eight hours, your body is giving you feedback. The question is whether the issue is quality, timing, accumulated debt, stress, or something else entirely. Once you know which, you can work with it — one good night at a time.
-
-Why the hours can fail is this post. How to put sleep duration next to overnight HRV in Harvee is [sleep and stress on Apple Watch](/sleep-stress-apple-watch/).
 
 ---
 

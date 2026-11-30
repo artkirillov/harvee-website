@@ -85,9 +85,9 @@ Once you have a baseline, the shapes matter. Here are [the five HRV trend shapes
 
 ## Where does Harvee fit in?
 
-Harvee keeps your HRV next to your sleep, activity and mindfulness, so your own normal takes shape and you can see what moves it. No age-chart verdict. Just your patterns, and the clues behind them.
+Age ranges are a starting point. What matters more is your own baseline, and [here's how to track it on Apple Watch](/hrv-monitor-apple-watch/).
 
-Age ranges are this post. The monitoring routine on Apple Watch is the [HRV monitor guide](/hrv-monitor-apple-watch/).
+Harvee keeps your HRV next to your sleep, activity and mindfulness, so your own normal takes shape and you can see what moves it. No age-chart verdict. Just your patterns, and the clues behind them.
 
 ---
 

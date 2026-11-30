@@ -96,9 +96,9 @@ If several of these resonate:
 
 Burnout doesn't explode. It leaks — slowly, quietly, until motivation, joy, and sense of self are running on fumes. The earlier you notice the drain, the easier it is to recharge.
 
-If you're reading this thinking "this is me," treat it as a friendly alarm — not a diagnosis. Recovery is not optional.
+Those signs live in your week, not only in your head. [HRV and sleep on your Apple Watch](/burnout-prevention-apple-watch/) show the same stretch in your body.
 
-The signs above are behavioural. How to watch the HRV and sleep side of that on Apple Watch is [burnout risk signals](/burnout-prevention-apple-watch/). The app does not decide that you are burned out.
+If you're reading this thinking "this is me," treat it as a friendly alarm — not a diagnosis. Recovery is not optional.
 
 ---
 

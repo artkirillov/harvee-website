@@ -88,7 +88,7 @@ Any wearable that tracks HRV, resting heart rate, and sleep can surface these pa
 
 *If you're comparing options, [The Best HRV Trackers for Apple Watch](/blog/the-best-hrv-trackers-for-apple-watch) breaks down what each approach does well. The device matters less than consistent wear and trend-focused reading.*
 
-This post is the evidence: what wearable trends can suggest, and where they stop. How to watch a strain pattern on Apple Watch, without treating it as prevention, is [burnout risk signals](/burnout-prevention-apple-watch/).
+If your Apple Watch has been on through the hard weeks, [you can follow that strain pattern](/burnout-prevention-apple-watch/) and steer while the change is still small.
 
 ## The Takeaway
 
