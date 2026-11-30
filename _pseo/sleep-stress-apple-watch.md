@@ -77,6 +77,7 @@ related_posts:
   - "why-youre-still-tired-after-8-hours-of-sleep"
   - "how-alcohol-affects-your-hrv"
   - "caffeine-and-your-hrv-is-the-90-minute-rule-real"
+last_modified_at: 2026-11-30
 ---
 
 ## Sleep is not a flat autonomic state

@@ -1,0 +1,37 @@
+<section class="pseo-hero" aria-labelledby="pseo-problem-headline">
+    <div class="pseo-wrap pseo-hero-grid">
+        <div class="pseo-hero-copy">
+            <img class="pseo-app-icon" src="{{ '/images/icon.webp' | relative_url }}" alt="Harvee" width="164" height="164">
+            <p class="pseo-kicker">{{ axis_label | escape }} · Updated {{ updated_label | escape }}</p>
+            <h1 id="pseo-problem-headline">{{ headline_html }}</h1>
+            {% if page.problem_subheadline %}
+            <p class="pseo-lede">{{ page.problem_subheadline | escape }}</p>
+            {% endif %}
+            <div class="pseo-hero-actions">
+                <a class="pseo-badge" href="{{ site.app_store_url }}">
+                    <img src="{{ '/images/app_store.svg' | relative_url }}" alt="Download Harvee on the App Store" width="120" height="40">
+                </a>
+                {% if site.app_price_note %}
+                <p class="pseo-price">{{ site.app_price_note | escape }}</p>
+                {% endif %}
+                {% if site.app_device_requirement %}
+                <p class="pseo-device">{{ site.app_device_requirement | escape }}</p>
+                {% endif %}
+            </div>
+            <ul class="pseo-chips">
+                {% if site.app_store_rating_value != blank %}
+                <li>{{ site.app_store_rating_value | escape }} stars{% if site.app_store_rating_count != blank %} · {{ site.app_store_rating_count | escape }} ratings{% endif %}</li>
+                {% endif %}
+                {% for award in site.app_awards %}
+                <li>{{ award | escape }}</li>
+                {% endfor %}
+                {% if site.app_store_ranking != blank %}
+                <li>{{ site.app_store_ranking | escape }}</li>
+                {% endif %}
+            </ul>
+        </div>
+        <div class="pseo-hero-visual">
+            <img src="{{ '/images/example-01.webp' | relative_url }}" alt="Harvee stress map on iPhone" width="672" height="1372" fetchpriority="high" decoding="async">
+        </div>
+    </div>
+</section>

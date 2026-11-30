@@ -74,6 +74,7 @@ final_cta_line: "Ultra 4 can log the long day. Harvee helps you read the week it
 related_posts:
   - "the-problem-with-recovery-scores"
   - "how-to-improve-your-recovery-using-hrv"
+last_modified_at: 2026-11-30
 ---
 
 ## Same new sensor as Series 12, different job

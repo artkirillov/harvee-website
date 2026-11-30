@@ -1,3 +1,37 @@
+{% assign page_canonical = page.canonical_url | default: page.url | absolute_url %}
+{% assign page_path = page.url | replace: "index.html", "" %}
+{% if page.last_modified_at %}
+{% assign date_modified = page.last_modified_at | date_to_xmlschema %}
+{% assign updated_label = page.last_modified_at | date: "%B %-d, %Y" %}
+{% else %}
+{% assign date_modified = site.time | date_to_xmlschema %}
+{% assign updated_label = site.time | date: "%B %-d, %Y" %}
+{% endif %}
+{% assign raw_headline = page.problem_headline | default: page.title %}
+{% assign headline_html = raw_headline | escape | replace: "Harvee", '<span class="pseo-mark">Harvee</span>' %}
+{% if page.axis == "competitor" or page_path == "/vs/" %}
+{% assign crumb_name = "Compare" %}
+{% assign crumb_url = "/vs/" %}
+{% if page_path == "/vs/" %}
+{% assign axis_label = "Compare" %}
+{% else %}
+{% assign axis_label = "Comparison" %}
+{% endif %}
+{% else %}
+{% assign crumb_name = "Guides" %}
+{% assign crumb_url = "/guides/" %}
+{% if page.axis == "device" %}
+{% assign axis_label = "Device" %}
+{% elsif page_path == "/guides/" %}
+{% assign axis_label = "Guides" %}
+{% else %}
+{% assign axis_label = "Guide" %}
+{% endif %}
+{% endif %}
+{% assign on_section_index = false %}
+{% if page_path == crumb_url %}
+{% assign on_section_index = true %}
+{% endif %}
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en-US" lang="en-US" dir="ltr" prefix="og: http://ogp.me/ns#">
 <head>
@@ -6,267 +40,129 @@
     <title>{{ page.title | escape }}</title>
     {% include analytics.html %}
     {% include seo.html %}
+    <link rel="preload" as="image" href="{{ '/images/example-01.webp' | relative_url }}">
+    {% comment %}
+      main.css is the shared Apple marketing sheet (~70KB). pSEO markup does not use it.
+      Navbar and footer ship their own stylesheets.
+    {% endcomment %}
     <link rel="stylesheet" type="text/css" href="{{ '/files/navbar.css' | relative_url }}">
     <link rel="stylesheet" type="text/css" href="{{ '/files/footer.css' | relative_url }}">
-    <link rel="stylesheet" href="{{ '/files/main.css' | relative_url }}" type="text/css">
     <link rel="stylesheet" href="{{ '/files/pseo.css' | relative_url }}" type="text/css">
     <link rel="icon" type="image/x-icon" href="{{ '/images/favicon.webp' | relative_url }}">
 
-    {% assign page_canonical = page.canonical_url | default: page.url | absolute_url %}
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "WebPage",
-      "@id": "{{ page_canonical }}",
+      "@id": {{ page_canonical | jsonify }},
       "name": {{ page.problem_headline | jsonify }},
       "description": {{ page.description | jsonify }},
-      "url": "{{ page_canonical }}",
+      "url": {{ page_canonical | jsonify }},
+      "dateModified": {{ date_modified | jsonify }},
       "mainEntity": {% include software-application.html %}
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": {{ "/" | absolute_url | jsonify }}
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": {{ crumb_name | jsonify }},
+          "item": {% if on_section_index %}{{ page_canonical | jsonify }}{% else %}{{ crumb_url | absolute_url | jsonify }}{% endif %}
+        }{% unless on_section_index %},
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": {{ raw_headline | jsonify }},
+          "item": {{ page_canonical | jsonify }}
+        }{% endunless %}
+      ]
     }
     </script>
     {% include faq-schema.html %}
 </head>
 <body class="page-pseo">
-    {% include navbar.html show_blog_link=true %}
+    {% include navbar.html pseo_nav=true %}
 
     <main id="main" class="main pseo-main" role="main">
-        {% if page.axis == "index" %}
-        <section class="pseo-health-section pseo-hero" aria-labelledby="pseo-problem-headline">
-            <div class="pseo-section-intro">
-                <div class="pseo-section-icon" aria-hidden="true">💚</div>
-                <h1 id="pseo-problem-headline" class="pseo-section-heading">{{ page.problem_headline | escape }}</h1>
-                {% if page.problem_subheadline %}
-                <p class="pseo-section-lead">{{ page.problem_subheadline | escape }}</p>
+        <nav class="pseo-crumbs" aria-label="Breadcrumb">
+            <ol class="pseo-wrap">
+                <li><a href="{{ '/' | relative_url }}">Home</a></li>
+                {% if on_section_index %}
+                <li aria-current="page">{{ crumb_name | escape }}</li>
+                {% else %}
+                <li><a href="{{ crumb_url | relative_url }}">{{ crumb_name | escape }}</a></li>
+                <li aria-current="page">{{ raw_headline | escape }}</li>
                 {% endif %}
-                <div class="pseo-body pseo-index-content">
-                    {{ content }}
-                </div>
-                <div class="pseo-cta" style="margin-top: 36px;">
-                    <a href="{{ site.app_store_url }}">
-                        <img src="{{ '/images/app_store.svg' | relative_url }}" alt="Download Harvee on the App Store" width="120" height="40">
-                    </a>
-                </div>
-                <p class="pseo-device-note">Requires Apple Watch Series 4 or later. iPhone required.</p>
-            </div>
-        </section>
-        {% else %}
+            </ol>
+        </nav>
 
-        <!-- Bag 1: Problem (hero) -->
-        <section class="pseo-health-section pseo-hero" aria-labelledby="pseo-problem-headline">
-            <div class="pseo-section-intro">
-                <h1 id="pseo-problem-headline" class="pseo-section-heading">{{ page.problem_headline | escape }}</h1>
-                {% if page.problem_subheadline %}
-                <p class="pseo-section-lead pseo-subheadline">{{ page.problem_subheadline | escape }}</p>
-                {% endif %}
-                {% if page.problem_body %}
-                <div class="pseo-body" style="margin-top: 28px;">
-                    {{ page.problem_body | markdownify }}
-                </div>
-                {% endif %}
-            </div>
-        </section>
+        {% include pseo-hero.html %}
 
-        {% if content and content != "" %}
-        <section class="pseo-health-section pseo-deep-dive" aria-labelledby="pseo-deep-dive-headline">
-            <div class="pseo-section-intro">
-                <h2 id="pseo-deep-dive-headline" class="pseo-section-heading">{{ page.deep_dive_headline | default: "In depth" | escape }}</h2>
-                <div class="pseo-body pseo-deep-dive-content">
-                    {{ content }}
-                </div>
+        {% assign short_answer = page.short_answer | default: page.description %}
+        {% if short_answer != blank %}
+        <section class="pseo-block" aria-label="Short answer">
+            <div class="pseo-answer">
+                <p class="pseo-answer-label">Short answer</p>
+                <p>{{ short_answer | escape }}</p>
             </div>
         </section>
         {% endif %}
 
-        <!-- Bag 3: Target profile -->
-        <section class="pseo-health-section" aria-labelledby="pseo-profile-headline">
-            <div class="pseo-section-intro">
-                <div class="pseo-section-icon pseo-section-icon--profile" aria-hidden="true">👤</div>
-                <p class="pseo-section-eyebrow">Who this is for</p>
-                <h2 id="pseo-profile-headline" class="pseo-section-heading">This page is for you if:</h2>
-                {% if page.profile_bullets %}
-                <ul class="pseo-list">
-                    {% for bullet in page.profile_bullets %}
-                    <li>{{ bullet | escape }}</li>
-                    {% endfor %}
-                </ul>
-                {% endif %}
-                {% if page.profile_exclusions %}
-                <p class="pseo-profile-exclude-label">This is not for you if:</p>
-                <ul class="pseo-list pseo-list-exclusions">
-                    {% for item in page.profile_exclusions %}
-                    <li>{{ item | escape }}</li>
-                    {% endfor %}
-                </ul>
-                {% endif %}
-            </div>
-        </section>
+        {% if page.axis == "index" %}
+        <div class="pseo-block pseo-index-content">
+            {{ content }}
+        </div>
+        {% include pseo-close.html %}
+        {% else %}
 
-        <!-- Bag 2: Solution + carousel -->
-        <section class="pseo-health-section pseo-section-solution" aria-labelledby="pseo-solution-headline">
-            <div class="pseo-section-intro">
-                <div class="pseo-section-icon pseo-section-icon--solution" aria-hidden="true">📊</div>
-                <p class="pseo-section-eyebrow">The solution</p>
-                <h2 id="pseo-solution-headline" class="pseo-section-heading">How Harvee helps</h2>
-                {% if page.solution_intro %}
-                <p class="pseo-section-lead">{{ page.solution_intro | escape }}</p>
+        {% assign choose_count = page.choose_harvee_if | size %}
+        {% assign stay_count = page.stay_with_if | size %}
+        {% if choose_count > 0 or stay_count > 0 %}
+        <section class="pseo-block" aria-label="Which app fits">
+            <div class="pseo-choices">
+                {% if choose_count > 0 %}
+                <article class="pseo-choice pseo-choice-harvee">
+                    <h2>Choose Harvee if</h2>
+                    <ul>
+                        {% for item in page.choose_harvee_if %}
+                        <li>{{ item | escape }}</li>
+                        {% endfor %}
+                    </ul>
+                </article>
                 {% endif %}
-            </div>
-            {% if page.screenshots or page.features %}
-            <div class="pseo-gallery-wrap">
-                <div class="pseo-card-gallery" role="region" aria-label="Harvee app screens and features" tabindex="0">
-                    {% if page.screenshots %}
-                    {% for caption in page.screenshots %}
-                    {% assign img_num = forloop.index | prepend: '0' | slice: -2, 2 %}
-                    <article class="pseo-feature-card">
-                        <div class="pseo-card-image">
-                            <img src="{{ '/images/example-' | append: img_num | append: '.webp' | relative_url }}" alt="{{ caption | escape }}" width="380" height="260" loading="lazy">
-                        </div>
-                        <div class="pseo-card-text">
-                            <h3 class="pseo-card-title">{{ caption | escape }}</h3>
-                        </div>
-                    </article>
-                    {% endfor %}
-                    {% endif %}
-                    {% if page.features %}
-                    {% for feature in page.features %}
-                    {% assign feat_img_num = forloop.index0 | modulo: 3 | plus: 1 %}
-                    {% assign feat_img = feat_img_num | prepend: '0' | slice: -2, 2 %}
-                    <article class="pseo-feature-card">
-                        <div class="pseo-card-image">
-                            <img src="{{ '/images/example-' | append: feat_img | append: '.webp' | relative_url }}" alt="{{ feature.name | escape }}" width="380" height="260" loading="lazy">
-                        </div>
-                        <div class="pseo-card-text">
-                            <h3 class="pseo-card-title">{{ feature.name | escape }}</h3>
-                            <p class="pseo-card-body">{{ feature.description | escape }}</p>
-                        </div>
-                    </article>
-                    {% endfor %}
-                    {% endif %}
-                </div>
-            </div>
-            {% endif %}
-            {% if page.trigger %}
-            <div class="pseo-trigger-wrap">
-                <div class="pseo-stat-card pseo-stat-card--trigger" role="note">
-                    <div class="pseo-stat-card-overlay" aria-hidden="true"></div>
-                    <div class="pseo-stat-card-content">
-                        <p>{{ page.trigger | escape }}</p>
-                    </div>
-                </div>
-            </div>
-            {% endif %}
-        </section>
-
-        <!-- Credentials -->
-        <aside class="pseo-credentials" aria-label="Harvee credentials">
-            <div class="pseo-credentials-inner">
-                <p class="pseo-credentials-title">Recognition</p>
-                <div class="pseo-pill-row">
-                    <span class="pseo-pill">🏆 Apple Design Awards Finalist 2026 — Social Impact</span>
-                    <span class="pseo-pill">Apple Editors' Choice</span>
-                    <span class="pseo-pill">📈 #1 Health &amp; Fitness in 5 countries — Jan 2026</span>
-                    <span class="pseo-pill">⭐ {{ site.app_store_rating_value }} stars globally on the App Store</span>
-                </div>
-            </div>
-        </aside>
-
-        <!-- Bag 4: Objections -->
-        <section class="pseo-health-section" aria-labelledby="pseo-objections-headline">
-            <div class="pseo-section-intro">
-                <div class="pseo-section-icon pseo-section-icon--objections" aria-hidden="true">💬</div>
-                <p class="pseo-section-eyebrow">Common questions</p>
-                <h2 id="pseo-objections-headline" class="pseo-section-heading">{{ page.objections_headline | default: "Questions people ask before downloading" | escape }}</h2>
-            </div>
-            <div class="pseo-section-intro" style="padding-top: 0; padding-bottom: 80px;">
-                {% if page.objections %}
-                {% for objection in page.objections %}
-                <div class="pseo-objection-block">
-                    <h3>{{ objection.question | escape }}</h3>
-                    <p class="pseo-objection-answer">{{ objection.answer | escape }}</p>
-                </div>
-                {% endfor %}
+                {% if stay_count > 0 %}
+                <article class="pseo-choice pseo-choice-stay">
+                    <h2>Stay{% if page.competitor %} with {{ page.competitor | escape }}{% endif %} if</h2>
+                    <ul>
+                        {% for item in page.stay_with_if %}
+                        <li>{{ item | escape }}</li>
+                        {% endfor %}
+                    </ul>
+                </article>
                 {% endif %}
             </div>
         </section>
+        {% endif %}
 
-        <!-- Bag 5: Testimonials carousel -->
-        <section class="pseo-health-section" aria-labelledby="pseo-testimonials-headline">
-            <div class="pseo-section-intro">
-                <div class="pseo-section-icon pseo-section-icon--testimonials" aria-hidden="true">⭐️</div>
-                <p class="pseo-section-eyebrow">App Store reviews</p>
-                <h2 id="pseo-testimonials-headline" class="pseo-section-heading">What people said before they tried it — and after</h2>
-            </div>
-            <p class="pseo-testimonials-sub">{{ site.app_store_rating_value }} stars on the App Store</p>
-            {% assign testimonial_ids = page.testimonial_ids | default: site.data.pseo_reviews.default %}
-            {% if testimonial_ids %}
-            <div class="pseo-gallery-wrap" style="padding-bottom: 80px;">
-                <div class="pseo-card-gallery" role="region" aria-label="Testimonials" tabindex="0">
-                    {% for id in testimonial_ids %}
-                    {% assign t = site.data.pseo_reviews.reviews[id] %}
-                    {% if t %}
-                    <article class="pseo-testimonial-card">
-                        {% if t.title %}<p class="pseo-testimonial-title">{{ t.title | escape }}</p>{% endif %}
-                        <blockquote>
-                            <p>{{ t.quote | escape }}</p>
-                        </blockquote>
-                        <cite>{{ t.author | escape }}</cite>
-                    </article>
-                    {% endif %}
-                    {% endfor %}
-                </div>
-            </div>
-            {% endif %}
-        </section>
-
-        <!-- Bag 6: Risk reversal -->
-        <section class="pseo-band" aria-labelledby="pseo-risk-headline">
-            <div class="pseo-band-inner">
-                <div class="pseo-section-intro">
-                    <div class="pseo-section-icon pseo-section-icon--risk" aria-hidden="true">✓</div>
-                    <p class="pseo-section-eyebrow">Try it free</p>
-                    <h2 id="pseo-risk-headline" class="pseo-section-heading">Try it. You'll know within a week.</h2>
-                </div>
-                <div class="pseo-risk-body">
-                    {% if page.risk_reversal_body %}
-                    {{ page.risk_reversal_body | markdownify }}
-                    {% else %}
-                    <p>Harvee is free to download. The Today tab and Playbook — your daily stress view and the education section — are fully available without a subscription. You can see how Harvee reads your Apple Watch data within the first few days.</p>
-                    <p>The Patterns tab, where long-term HRV trends and stress charts live, shows demo data until you subscribe to Harvee+. Even without subscribing, a week of daily use on the Today tab gives you a clear sense of whether the insights match how your body actually feels.</p>
-                    <p>Harvee compares your readings against rolling 7-day and 4-week baselines — so the first week establishes context, and the second week starts to show direction. If it's not useful, delete the app. Subscriptions and refunds are handled entirely through Apple; you can request a refund via Apple Support if needed.</p>
-                    {% endif %}
-                </div>
-                <div class="pseo-cta">
-                    <a href="{{ site.app_store_url }}">
-                        <img src="{{ '/images/app_store.svg' | relative_url }}" alt="Download Harvee on the App Store" width="120" height="40">
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Bag 7: Uniqueness -->
-        <section class="pseo-health-section" aria-labelledby="pseo-uniqueness-headline">
-            <div class="pseo-section-intro">
-                <div class="pseo-section-icon pseo-section-icon--unique" aria-hidden="true">🌱</div>
-                <p class="pseo-section-eyebrow">Why we built it</p>
-                <h2 id="pseo-uniqueness-headline" class="pseo-section-heading">Why Harvee exists</h2>
-            </div>
-            <div class="pseo-section-intro" style="padding-top: 0;">
-                <div class="pseo-uniqueness">
-                    {% if page.uniqueness_body %}
-                    {{ page.uniqueness_body | markdownify }}
-                    {% else %}
-                    <p>Most health apps answer one question: what is my number right now? Harvee was built around a different question: what has my nervous system been doing, and what does that mean for the week I'm in?</p>
-                    <p>Your Apple Watch collects HRV passively — during sleep, between meetings, on rest days and hard ones. That data only becomes useful when something connects the dots across days, weights them against your personal baseline, and shows you the pattern before you hit the wall.</p>
-                    <p>Harvee is an Apple Watch stress app built for pattern recognition over time, not daily scores in isolation. Apple recognised it as a Design Awards Finalist for Social Impact. Not for how it looks. For what it does to people's lives.</p>
-                    {% endif %}
-                </div>
-            </div>
-            {% if page.comparison_table %}
+        {% assign table_count = page.comparison_table | size %}
+        {% if page.axis == "competitor" and table_count > 0 %}
+        <section class="pseo-block" aria-labelledby="pseo-compare-heading">
+            <h2 id="pseo-compare-heading" class="pseo-block-title">Harvee vs {{ page.competitor | default: "the alternative" | escape }}</h2>
             <div class="pseo-comparison-wrap">
                 <table class="pseo-comparison-table">
                     <thead>
                         <tr>
-                            <th scope="col"></th>
+                            <th scope="col">Compare</th>
                             <th scope="col">Harvee</th>
                             <th scope="col">{% if page.competitor %}{{ page.competitor | escape }}{% else %}Alternative{% endif %}</th>
                         </tr>
@@ -275,32 +171,199 @@
                         {% for row in page.comparison_table %}
                         <tr>
                             <th scope="row">{{ row.label | escape }}</th>
-                            <td>{{ row.harvee | escape }}</td>
-                            <td>{{ row.other | escape }}</td>
+                            <td data-label="Harvee">{{ row.harvee | escape }}</td>
+                            <td data-label="{% if page.competitor %}{{ page.competitor | escape }}{% else %}Alternative{% endif %}">{{ row.other | escape }}</td>
                         </tr>
                         {% endfor %}
                     </tbody>
                 </table>
             </div>
+            {% if page.table_source != blank %}
+            <p class="pseo-table-source">{{ page.table_source | escape }}</p>
+            {% endif %}
+        </section>
+        {% endif %}
+
+        {% if page.problem_body %}
+        <section class="pseo-block pseo-prose">
+            {{ page.problem_body | markdownify }}
+        </section>
+        {% endif %}
+
+        {% if content and content != "" %}
+        <section class="pseo-block pseo-prose" aria-labelledby="pseo-deep-dive-headline">
+            <h2 id="pseo-deep-dive-headline" class="pseo-block-title">{{ page.deep_dive_headline | default: "In depth" | escape }}</h2>
+            {{ content }}
+        </section>
+        {% endif %}
+
+        {% assign profile_count = page.profile_bullets | size %}
+        {% assign exclusion_count = page.profile_exclusions | size %}
+        {% if profile_count > 0 or exclusion_count > 0 %}
+        <section class="pseo-block" aria-labelledby="pseo-profile-headline">
+            <p class="pseo-eyebrow">Who this is for</p>
+            <h2 id="pseo-profile-headline" class="pseo-block-title">This page is for you if</h2>
+            {% if profile_count > 0 %}
+            <ul class="pseo-list">
+                {% for bullet in page.profile_bullets %}
+                <li>{{ bullet | escape }}</li>
+                {% endfor %}
+            </ul>
+            {% endif %}
+            {% if exclusion_count > 0 %}
+            <p class="pseo-exclude-label">This is not for you if</p>
+            <ul class="pseo-list">
+                {% for item in page.profile_exclusions %}
+                <li>{{ item | escape }}</li>
+                {% endfor %}
+            </ul>
+            {% endif %}
+        </section>
+        {% endif %}
+
+        <section class="pseo-block" aria-labelledby="pseo-solution-headline">
+            <p class="pseo-eyebrow">The solution</p>
+            <h2 id="pseo-solution-headline" class="pseo-block-title">How Harvee helps</h2>
+            {% if page.solution_intro != blank %}
+            <p class="pseo-lede">{{ page.solution_intro | escape }}</p>
+            {% endif %}
+
+            {% assign shot_mode = "default" %}
+            {% if page.screenshots %}
+              {% if page.screenshots.size == 0 %}
+                {% assign shot_mode = "none" %}
+              {% else %}
+                {% assign first_shot = page.screenshots | first %}
+                {% if first_shot.image %}
+                  {% assign shot_mode = "custom" %}
+                {% endif %}
+              {% endif %}
+            {% endif %}
+            {% if shot_mode != "none" %}
+            <div class="pseo-shots">
+                {% if shot_mode == "custom" %}
+                  {% for shot in page.screenshots %}
+                  {% assign shot_src = shot.image %}
+                  {% unless shot_src contains "/" %}
+                  {% assign shot_src = shot_src | prepend: "/images/" %}
+                  {% endunless %}
+                  <figure class="pseo-shot">
+                      <img src="{{ shot_src | relative_url }}" alt="{{ shot.caption | escape }}" width="{{ shot.width | default: 672 }}" height="{{ shot.height | default: 1372 }}" loading="lazy" decoding="async">
+                      {% if shot.caption %}<figcaption>{{ shot.caption | escape }}</figcaption>{% endif %}
+                  </figure>
+                  {% endfor %}
+                {% else %}
+                <figure class="pseo-shot">
+                    <img src="{{ '/images/example-01.webp' | relative_url }}" alt="Stress map across four weeks" width="672" height="1372" loading="lazy" decoding="async">
+                    <figcaption>Stress map across four weeks</figcaption>
+                </figure>
+                <figure class="pseo-shot">
+                    <img src="{{ '/images/example-02.webp' | relative_url }}" alt="Sleep stages across the month" width="672" height="1372" loading="lazy" decoding="async">
+                    <figcaption>Sleep stages across the month</figcaption>
+                </figure>
+                <figure class="pseo-shot">
+                    <img src="{{ '/images/example-03.webp' | relative_url }}" alt="Today: sleep, movement, and the day you are in" width="672" height="1372" loading="lazy" decoding="async">
+                    <figcaption>Today: sleep, movement, and the day you are in</figcaption>
+                </figure>
+                <figure class="pseo-shot">
+                    <img src="{{ '/images/example-05.webp' | relative_url }}" alt="HRV trend against your baseline" width="673" height="1376" loading="lazy" decoding="async">
+                    <figcaption>HRV trend against your baseline</figcaption>
+                </figure>
+                {% endif %}
+            </div>
+            {% endif %}
+
+            {% assign feature_count = page.features | size %}
+            {% if feature_count > 0 %}
+            <div class="pseo-features">
+                {% for feature in page.features %}
+                <article class="pseo-feature">
+                    <h3>{{ feature.name | escape }}</h3>
+                    <p>{{ feature.description | escape }}</p>
+                </article>
+                {% endfor %}
+            </div>
+            {% endif %}
+
+            {% if page.trigger != blank %}
+            <aside class="pseo-trigger">
+                <p>{{ page.trigger | escape }}</p>
+            </aside>
             {% endif %}
         </section>
 
-        <!-- Final CTA -->
-        <section class="pseo-footer-cta" aria-label="Download Harvee">
-            {% if page.final_cta_line %}
-            <h2 class="pseo-final-line">{{ page.final_cta_line | escape }}</h2>
-            {% endif %}
-            <p class="pseo-footer-cta-sub">Free to download. Works with the Apple Watch you already own.</p>
-            <div class="pseo-cta">
-                <a href="{{ site.app_store_url }}">
-                    <img src="{{ '/images/app_store.svg' | relative_url }}" alt="Download Harvee on the App Store" width="120" height="40">
-                </a>
+        {% assign faq_count = page.objections | size %}
+        {% if faq_count > 0 %}
+        <section class="pseo-block" aria-labelledby="pseo-objections-headline">
+            <p class="pseo-eyebrow">Common questions</p>
+            <h2 id="pseo-objections-headline" class="pseo-block-title">{{ page.objections_headline | default: "Questions people ask before downloading" | escape }}</h2>
+            <div class="pseo-faq">
+                {% for objection in page.objections %}
+                <details>
+                    <summary>{{ objection.question | escape }}</summary>
+                    <div class="pseo-faq-answer">
+                        <p>{{ objection.answer | escape }}</p>
+                    </div>
+                </details>
+                {% endfor %}
             </div>
-            <p class="pseo-device-note">Requires Apple Watch Series 4 or later. iPhone required.</p>
         </section>
+        {% endif %}
+
+        {% assign testimonial_ids = page.testimonial_ids | default: site.data.pseo_reviews.default %}
+        {% assign testimonial_count = testimonial_ids | size %}
+        {% if testimonial_count > 0 %}
+        <section class="pseo-block" aria-labelledby="pseo-testimonials-headline">
+            <p class="pseo-eyebrow">App Store reviews</p>
+            <h2 id="pseo-testimonials-headline" class="pseo-block-title">What people said before they tried it — and after</h2>
+            {% if site.app_store_rating_value != blank %}
+            <p class="pseo-note">{{ site.app_store_rating_value | escape }} stars on the App Store</p>
+            {% endif %}
+            <div class="pseo-quotes">
+                {% for id in testimonial_ids %}
+                {% assign t = site.data.pseo_reviews.reviews[id] %}
+                {% if t %}
+                <article class="pseo-quote">
+                    {% if t.title %}<p class="pseo-quote-title">{{ t.title | escape }}</p>{% endif %}
+                    <blockquote>
+                        <p>{{ t.quote | escape }}</p>
+                    </blockquote>
+                    <cite>{{ t.author | escape }}</cite>
+                </article>
+                {% endif %}
+                {% endfor %}
+            </div>
+        </section>
+        {% endif %}
+
+        <section class="pseo-block pseo-prose" aria-labelledby="pseo-uniqueness-headline">
+            <p class="pseo-eyebrow">Why we built it</p>
+            <h2 id="pseo-uniqueness-headline" class="pseo-block-title">Why Harvee exists</h2>
+            {% if page.uniqueness_body %}
+            {{ page.uniqueness_body | markdownify }}
+            {% else %}
+            <p>Most health apps answer one question: what is my number right now? Harvee was built around a different question: what has my nervous system been doing, and what does that mean for the week I'm in?</p>
+            <p>Your Apple Watch collects HRV passively — during sleep, between meetings, on rest days and hard ones. That data only becomes useful when something connects the dots across days, weights them against your personal baseline, and shows you the pattern before you hit the wall.</p>
+            <p>Harvee is an Apple Watch stress app built for pattern recognition over time, not daily scores in isolation. Apple recognised it as a Design Awards Finalist for Social Impact. Not for how it looks. For what it does to people's lives.</p>
+            {% endif %}
+        </section>
+
+        <section class="pseo-block pseo-prose" aria-labelledby="pseo-risk-headline">
+            <p class="pseo-eyebrow">Try it free</p>
+            <h2 id="pseo-risk-headline" class="pseo-block-title">Try it. You'll know within a week.</h2>
+            {% if page.risk_reversal_body %}
+            {{ page.risk_reversal_body | markdownify }}
+            {% else %}
+            <p>Harvee is free to download. The Today tab and Playbook — your daily stress view and the education section — are fully available without a subscription. You can see how Harvee reads your Apple Watch data within the first few days.</p>
+            <p>The Patterns tab, where long-term HRV trends and stress charts live, shows demo data until you subscribe to Harvee+. Even without subscribing, a week of daily use on the Today tab gives you a clear sense of whether the insights match how your body actually feels.</p>
+            <p>Harvee compares your readings against rolling 7-day and 4-week baselines — so the first week establishes context, and the second week starts to show direction. If it's not useful, delete the app. Subscriptions and refunds are handled entirely through Apple; you can request a refund via Apple Support if needed.</p>
+            {% endif %}
+        </section>
+
+        {% include pseo-close.html %}
 
         {% if page.axis == "competitor" %}
-        <section class="pseo-related" aria-labelledby="pseo-comparisons-headline">
+        <section class="pseo-block pseo-related" aria-labelledby="pseo-comparisons-headline">
             <h2 id="pseo-comparisons-headline">All comparisons</h2>
             <ul>
                 <li><a href="{{ '/vs/' | relative_url }}">Harvee vs other Apple Watch apps</a></li>
@@ -315,7 +378,7 @@
         {% endif %}
 
         {% if page.related_posts %}
-        <section class="pseo-related" aria-labelledby="pseo-related-headline">
+        <section class="pseo-block pseo-related" aria-labelledby="pseo-related-headline">
             <h2 id="pseo-related-headline">Further reading</h2>
             <ul>
                 {% for slug in page.related_posts %}
@@ -334,7 +397,7 @@
         </section>
         {% endif %}
 
-        <section class="pseo-related pseo-related-guides" aria-labelledby="pseo-related-guides-headline">
+        <section class="pseo-block pseo-related" aria-labelledby="pseo-related-guides-headline">
             <h2 id="pseo-related-guides-headline">Related guides</h2>
             <ul>
                 {% if page.axis == 'device' %}
@@ -389,5 +452,6 @@
     </main>
 
     {% include footer.html %}
+    {% include pseo-dock.html %}
 </body>
 </html>

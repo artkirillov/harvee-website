@@ -96,6 +96,12 @@ final_cta_line: "Track stress. Understand recovery. Same Apple Watch."
 related_posts:
   - "what-your-sleep-data-really-means-for-stress"
   - "how-to-track-stress-with-apple-watch"
+last_modified_at: 2026-11-30
+choose_harvee_if:
+  - "High-stress weeks no longer surprise you, but exhaustion still does."
+stay_with_if:
+  - "Livity's daily stress score already changes how you pace your day."
+  - "Simplicity is the feature you paid for, and it's working."
 ---
 
 ## Livity vs Harvee: stress score vs stress-recovery loop

@@ -79,6 +79,7 @@ final_cta_line: "Best-value watch. Full-value insight."
 related_posts:
   - "how-to-track-stress-with-apple-watch"
   - "what-your-wearable-s-hrv-number-actually-means"
+last_modified_at: 2026-11-30
 ---
 
 ## SE 2: the entry watch that already does HRV

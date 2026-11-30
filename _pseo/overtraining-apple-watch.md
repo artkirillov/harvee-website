@@ -76,6 +76,7 @@ related_posts:
   - "how-to-improve-your-recovery-using-hrv"
   - "the-problem-with-recovery-scores"
   - "why-your-hrv-drops-before-you-feel-stressed"
+last_modified_at: 2026-11-30
 ---
 
 ## Overreaching is a training idea. Overtraining syndrome is a diagnosis.

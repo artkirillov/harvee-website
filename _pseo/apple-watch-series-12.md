@@ -74,6 +74,7 @@ final_cta_line: "Series 12 collects HRV more often. Harvee helps you see where i
 related_posts:
   - "the-problem-with-recovery-scores"
   - "how-to-read-between-the-beats-understanding-hrv-patterns"
+last_modified_at: 2026-11-30
 ---
 
 ## The Health Sensing System, in Apple's words

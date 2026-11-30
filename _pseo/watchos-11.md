@@ -84,6 +84,7 @@ final_cta_line: "watchOS 11 collects more. Harvee connects it."
 related_posts:
   - "hrv-alerts-helpful-nudge-or-false-alarm"
   - "how-to-read-between-the-beats-understanding-hrv-patterns"
+last_modified_at: 2026-11-30
 ---
 
 ## watchOS 11: more health tiles, same interpretation gap

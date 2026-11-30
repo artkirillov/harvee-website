@@ -1,709 +1,982 @@
-/* pSEO — Apple Health layout, light mode */
+/* pSEO pages. Navbar and footer keep their own stylesheets. */
 
-.page-pseo {
-    --pseo-font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+:root {
+    --pseo-lime: #8ac400;
+    --pseo-indigo: #6d76e6;
+    --pseo-gradient: linear-gradient(90deg, #8ac400, #6d76e6);
+    --pseo-ink: #1d1d1f;
+    --pseo-body: #1d1d1f;
+    --pseo-soft: #3a3a3c;
     --pseo-bg: #f5f5f7;
-    --pseo-bg-elevated: #ffffff;
-    --pseo-bg-band: #ffffff;
     --pseo-card: #ffffff;
-    --pseo-card-muted: #f5f5f7;
-    --pseo-image: #e8e8ed;
-    --pseo-t1: #1d1d1f;
-    --pseo-t2: #6e6e73;
-    --pseo-t3: #86868b;
-    --pseo-link: #0066cc;
-    --pseo-divider: rgba(0, 0, 0, 0.1);
-    --pseo-max: 980px;
-    font-family: var(--pseo-font);
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
+    --pseo-line: rgba(0, 0, 0, 0.1);
+    --pseo-link: #0057b8;
+    --pseo-wrap: 1080px;
+}
+
+body.page-pseo {
+    margin: 0;
     background: var(--pseo-bg);
-    color: var(--pseo-t1);
-}
-
-.page-pseo .main.pseo-main {
-    max-width: none;
-    margin: 0;
-    padding: 0;
-}
-
-/* ── Health sections (reference: .health-section) ── */
-.pseo-health-section {
-    padding: 100px 0 0;
-    border-top: 1px solid var(--pseo-divider);
-}
-
-.pseo-health-section:first-child {
-    border-top: none;
-}
-
-.pseo-section-intro {
-    max-width: var(--pseo-max);
-    margin: 0 auto;
-    padding: 0 22px 60px;
-}
-
-.pseo-section-eyebrow {
+    color: var(--pseo-ink);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-size: 17px;
-    font-weight: 400;
-    color: var(--pseo-t2);
-    margin-bottom: 8px;
-    line-height: 1.47;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    text-align: left;
 }
 
-.pseo-section-icon {
-    width: 64px;
-    height: 64px;
-    border-radius: 17.5px;
-    margin-bottom: 20px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 32px;
-    line-height: 1;
-    background: linear-gradient(145deg, #e8f5e9, #e3f2fd);
-    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+.page-pseo h1,
+.page-pseo h2,
+.page-pseo h3,
+.page-pseo p,
+.page-pseo ul,
+.page-pseo ol,
+.page-pseo figure,
+.page-pseo blockquote {
+    margin: 0;
 }
 
-.pseo-section-icon--profile { background: linear-gradient(145deg, #e3f2fd, #ede7f6); }
-.pseo-section-icon--solution { background: linear-gradient(145deg, #e8f5e9, #c8e6c9); }
-.pseo-section-icon--objections { background: linear-gradient(145deg, #fff3e0, #ffe0b2); }
-.pseo-section-icon--testimonials { background: linear-gradient(145deg, #fce4ec, #f8bbd9); }
-.pseo-section-icon--risk { background: linear-gradient(145deg, #e0f7fa, #b2ebf2); }
-.pseo-section-icon--unique { background: linear-gradient(145deg, #e8eaf6, #c5cae9); }
+.pseo-main img {
+    max-width: 100%;
+    height: auto;
+}
 
-.pseo-section-heading,
-.pseo-health-section > h2,
-.pseo-hero h1 {
-    font-size: clamp(36px, 5vw, 56px);
-    font-weight: 700;
-    line-height: 1.07;
+.pseo-main a {
+    color: var(--pseo-link);
+}
+
+.pseo-main :focus-visible,
+.pseo-dock :focus-visible,
+.page-pseo #localnav :focus-visible {
+    outline: 2px solid #3140b5;
+    outline-offset: 3px;
+}
+
+.pseo-wrap,
+.pseo-block {
+    width: min(var(--pseo-wrap), calc(100% - 48px));
+    margin-inline: auto;
+}
+
+.pseo-block {
+    padding: 12px 0 36px;
+}
+
+.pseo-block-title {
+    font-size: clamp(1.6rem, 2.5vw, 2rem);
+    line-height: 1.15;
     letter-spacing: -0.025em;
-    color: var(--pseo-t1);
-    max-width: 680px;
-    margin-bottom: 20px;
+    font-weight: 700;
+    color: var(--pseo-ink);
+    max-width: 22em;
+    margin: 0 0 0.7rem;
+    text-wrap: balance;
 }
 
-.pseo-section-lead,
-.pseo-subheadline {
-    font-size: 19px;
-    font-weight: 400;
-    line-height: 1.47;
-    color: var(--pseo-t2);
-    max-width: 660px;
-    margin: 0;
-}
-
-.pseo-subheadline {
-    margin-bottom: 0;
-}
-
-.pseo-body p {
-    font-size: 19px;
-    font-weight: 400;
-    line-height: 1.47;
-    color: var(--pseo-t2);
-    margin-bottom: 1em;
-    max-width: 660px;
-}
-
-.pseo-body p:last-child {
-    margin-bottom: 0;
-}
-
-/* ── Hero ── */
-.pseo-hero {
-    position: relative;
-    padding: 80px 22px 72px;
-    text-align: center;
-    overflow: hidden;
-}
-
-.pseo-hero .pseo-section-intro {
-    padding-bottom: 0;
-    text-align: center;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
-
-.pseo-hero h1 {
-    margin-left: auto;
-    margin-right: auto;
-}
-
-.pseo-hero .pseo-subheadline,
-.pseo-hero .pseo-body {
-    margin-left: auto;
-    margin-right: auto;
-    text-align: center;
-}
-
-.pseo-hero .pseo-body p {
-    margin-left: auto;
-    margin-right: auto;
-}
-
-.pseo-hero .pseo-section-icon {
-    margin-left: auto;
-    margin-right: auto;
-}
-
-/* ── Lists (profile) ── */
-.pseo-list {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    max-width: 660px;
-}
-
-.pseo-list li {
-    position: relative;
-    padding-left: 1.35em;
-    margin-bottom: 14px;
-    font-size: 19px;
-    line-height: 1.47;
-    color: var(--pseo-t2);
-}
-
-.pseo-list li::before {
-    content: "•";
-    position: absolute;
-    left: 0;
-    color: var(--pseo-t3);
-}
-
-.pseo-profile-exclude-label {
-    font-size: 17px;
+.pseo-eyebrow,
+.pseo-answer-label {
+    margin: 0 0 0.35rem;
+    font-size: 0.82rem;
     font-weight: 600;
-    color: var(--pseo-t1);
-    margin: 28px 0 12px;
-    max-width: 660px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--pseo-soft);
 }
 
-.pseo-list-exclusions li::before {
-    content: "—";
+.pseo-lede,
+.pseo-note,
+.pseo-price,
+.pseo-device,
+.pseo-table-source {
+    color: var(--pseo-body);
+    max-width: 68ch;
 }
 
-/* ── Card gallery (reference: .card-gallery) ── */
-.pseo-gallery-wrap {
-    padding-bottom: 80px;
+.pseo-lede {
+    font-size: 1.125rem;
+    line-height: 1.5;
+    margin: 0 0 1.1rem;
 }
 
-.pseo-card-gallery {
+.pseo-note,
+.pseo-price,
+.pseo-device,
+.pseo-table-source {
+    font-size: 0.95rem;
+    line-height: 1.45;
+    color: var(--pseo-soft);
+}
+
+.pseo-mark,
+.pseo-prose strong {
+    font-weight: 700;
+    background-image: linear-gradient(90deg, rgba(138, 196, 0, 0.7), rgba(109, 118, 230, 0.55));
+    background-repeat: no-repeat;
+    background-size: 100% 0.36em;
+    background-position: 0 88%;
+}
+
+/* Nav: logo, short name, links. No ellipsis. */
+.page-pseo #localnav,
+.page-pseo #localnav * {
+    box-sizing: border-box;
+}
+
+.page-pseo #localnav {
+    height: auto;
+    min-height: 52px;
+}
+
+.page-pseo #localnav .ln-wrapper {
+    position: relative;
+    height: auto;
+}
+
+.page-pseo #localnav .ln-background {
+    height: 100%;
+}
+
+.page-pseo #localnav .ln-content {
     display: flex;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    -webkit-overflow-scrolling: touch;
-    scrollbar-width: none;
-    -ms-overflow-style: none;
-    gap: 16px;
-    padding: 0 22px 8px;
-    scroll-padding-left: 22px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    max-width: 1080px;
+    min-height: 52px;
+    padding-top: 6px;
+    padding-bottom: 6px;
 }
 
-.pseo-card-gallery::-webkit-scrollbar {
+.page-pseo #localnav .ln-content::before,
+.page-pseo #localnav .ln-content::after {
     display: none;
 }
 
-.pseo-card-gallery::after {
-    content: "";
-    flex-shrink: 0;
-    width: 6px;
-}
-
-@media (min-width: 1024px) {
-    .pseo-card-gallery {
-        padding-left: max(22px, calc((100vw - var(--pseo-max)) / 2 + 22px));
-        scroll-padding-left: max(22px, calc((100vw - var(--pseo-max)) / 2 + 22px));
-    }
-
-    .pseo-card-gallery::after {
-        width: max(22px, calc((100vw - var(--pseo-max)) / 2 + 22px));
-    }
-}
-
-.pseo-feature-card {
-    flex-shrink: 0;
-    width: 380px;
-    max-width: calc(100vw - 44px);
-    background: var(--pseo-card);
-    border-radius: 18px;
-    overflow: hidden;
-    scroll-snap-align: start;
-    display: flex;
-    flex-direction: column;
-    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
-}
-
-.pseo-card-image {
-    width: 100%;
-    aspect-ratio: 380 / 260;
-    background: var(--pseo-image);
-    overflow: hidden;
-    flex-shrink: 0;
-}
-
-.pseo-card-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-}
-
-.pseo-card-text {
-    padding: 24px 24px 28px;
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-}
-
-.pseo-card-title {
-    font-size: 21px;
-    font-weight: 600;
-    line-height: 1.19;
-    letter-spacing: -0.01em;
-    color: var(--pseo-t1);
-    margin: 0 0 10px;
-}
-
-.pseo-card-body {
-    font-size: 15px;
-    font-weight: 400;
-    line-height: 1.47;
-    color: var(--pseo-t2);
+.page-pseo #localnav .ln-title,
+.page-pseo #localnav .ln-menu,
+.page-pseo #localnav .ln-actions,
+.page-pseo #localnav .ln-action-button {
+    float: none;
+    position: static;
     margin: 0;
-    flex: 1;
+    height: auto;
+    max-width: none;
+    overflow: visible;
+    text-overflow: clip;
+    white-space: normal;
 }
 
-/* Stat / trigger card (reference: .stat-card) */
-.pseo-stat-card {
-    flex-shrink: 0;
-    width: 380px;
-    max-width: calc(100vw - 44px);
-    border-radius: 18px;
-    overflow: hidden;
-    scroll-snap-align: start;
-    position: relative;
-    min-height: 280px;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-end;
-    padding: 32px 28px;
-    background: linear-gradient(145deg, #e8f5e9 0%, #c8e6c9 55%, #a5d6a7 100%);
-    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
-}
-
-.pseo-stat-card--trigger {
-    max-width: 660px;
-    width: 100%;
-    min-height: auto;
-    margin: 0 auto;
-    padding: 32px 28px;
-    border-radius: 18px;
-}
-
-.pseo-stat-card-overlay {
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(to top, rgba(255, 255, 255, 0.92) 0%, rgba(255, 255, 255, 0.4) 55%, transparent 100%);
-    pointer-events: none;
-}
-
-.pseo-stat-card-content {
-    position: relative;
-    z-index: 1;
-}
-
-.pseo-stat-card-content p {
-    font-size: 19px;
-    line-height: 1.47;
-    color: var(--pseo-t1);
-    margin: 0;
-    font-style: italic;
-}
-
-.pseo-trigger-wrap {
-    max-width: var(--pseo-max);
-    margin: 0 auto;
-    padding: 0 22px 60px;
-}
-
-/* ── Credentials band (reference: .science-section + .pill-row) ── */
-.pseo-credentials {
-    background: var(--pseo-bg-band);
-    border-top: 1px solid var(--pseo-divider);
-    border-bottom: 1px solid var(--pseo-divider);
-    padding: 48px 22px;
-    margin: 0;
-    width: 100%;
-}
-
-.pseo-credentials-inner {
-    max-width: var(--pseo-max);
-    margin: 0 auto;
-    text-align: center;
-}
-
-.pseo-credentials-title {
+.page-pseo #localnav .ln-title {
+    flex: 0 0 auto;
     font-size: 17px;
-    color: var(--pseo-t3);
-    margin-bottom: 20px;
-    line-height: 1.47;
 }
 
-.pseo-pill-row {
+.page-pseo #localnav .ln-brand {
+    display: inline-flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+    opacity: 1;
+    color: var(--pseo-ink);
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    white-space: nowrap;
+}
+
+.page-pseo #localnav .ln-brand img {
+    width: 28px;
+    height: 28px;
+    border-radius: 7px;
+}
+
+.page-pseo #localnav .ln-actions {
     display: flex;
     flex-wrap: wrap;
-    justify-content: center;
-    gap: 10px;
-}
-
-.pseo-pill {
-    background: var(--pseo-card-muted);
-    border: 1px solid var(--pseo-divider);
-    border-radius: 980px;
-    padding: 10px 18px;
-    font-size: 14px;
-    font-weight: 400;
-    color: var(--pseo-t2);
-    line-height: 1.35;
-}
-
-/* ── Objections (FAQ-style blocks) ── */
-.pseo-objection-block {
-    max-width: 660px;
-    margin-bottom: 36px;
-}
-
-.pseo-objection-block h3 {
-    font-size: 21px;
-    font-weight: 600;
-    line-height: 1.19;
-    letter-spacing: -0.01em;
-    margin: 0 0 10px;
-    color: var(--pseo-t1);
-}
-
-.pseo-objection-answer {
-    font-size: 17px;
-    line-height: 1.55;
-    color: var(--pseo-t2);
-    margin: 0;
-}
-
-/* ── Testimonial cards in carousel ── */
-.pseo-testimonials-sub {
-    font-size: 17px;
-    color: var(--pseo-t2);
-    margin: 0 auto;
-    padding: 0 22px 28px;
-    max-width: var(--pseo-max);
-    line-height: 1.47;
-}
-
-.pseo-testimonial-card {
-    flex-shrink: 0;
-    width: 380px;
-    max-width: calc(100vw - 44px);
-    background: var(--pseo-card);
-    border-radius: 18px;
-    padding: 28px 24px 32px;
-    scroll-snap-align: start;
-    display: flex;
-    flex-direction: column;
-    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
-    min-height: 320px;
-}
-
-.pseo-testimonial-title {
-    font-size: 15px;
-    font-weight: 600;
-    color: var(--pseo-t1);
-    margin: 0 0 12px;
-    line-height: 1.35;
-}
-
-.pseo-testimonial-card blockquote {
-    margin: 0 0 auto;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 4px 14px;
     padding: 0;
-    border: none;
-    flex: 1;
 }
 
-.pseo-testimonial-card blockquote p {
-    font-size: 17px;
-    line-height: 1.55;
-    font-style: italic;
-    color: var(--pseo-t1);
-    margin: 0;
-}
-
-.pseo-testimonial-card cite {
+.page-pseo #localnav .ln-textlink,
+.page-pseo #localnav .ln-badge-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--pseo-ink);
     font-size: 14px;
-    font-style: normal;
-    color: var(--pseo-t3);
-    margin-top: 20px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.page-pseo #localnav .ln-textlink:hover,
+.page-pseo #localnav .ln-brand:hover {
+    color: #3140b5;
+}
+
+.page-pseo #localnav .ln-badge {
     display: block;
+    height: 32px;
+    width: auto;
+}
+
+/* Breadcrumbs */
+.pseo-crumbs {
+    padding: 14px 0 0;
+}
+
+.pseo-crumbs ol {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 0;
+    list-style: none;
+    padding: 0;
+    font-size: 0.85rem;
     line-height: 1.4;
 }
 
-/* ── Science / band sections (risk, uniqueness) ── */
-.pseo-band {
-    background: var(--pseo-bg-band);
-    border-top: 1px solid var(--pseo-divider);
-    padding: 80px 22px;
+.pseo-crumbs li {
+    display: inline-flex;
+    align-items: baseline;
+    color: var(--pseo-soft);
 }
 
-.pseo-band-inner {
-    max-width: 760px;
-    margin: 0 auto;
-    text-align: center;
+.pseo-crumbs li + li::before {
+    content: "›";
+    margin: 0 0.4rem;
+    color: var(--pseo-soft);
 }
 
-.pseo-band .pseo-section-intro {
-    padding: 0 0 32px;
-    text-align: center;
-    display: flex;
-    flex-direction: column;
+.pseo-crumbs a {
+    color: var(--pseo-link);
+    text-decoration: none;
+}
+
+.pseo-crumbs a:hover {
+    text-decoration: underline;
+}
+
+/* Hero */
+.pseo-hero {
+    padding: 18px 0 28px;
+    background:
+        radial-gradient(900px 420px at 100% 0%, rgba(109, 118, 230, 0.18), transparent 60%),
+        radial-gradient(720px 380px at 0% 10%, rgba(138, 196, 0, 0.16), transparent 55%),
+        var(--pseo-bg);
+}
+
+.pseo-hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(220px, 0.7fr);
+    gap: 36px;
     align-items: center;
 }
 
-.pseo-band h2 {
-    max-width: none;
-    margin-left: auto;
-    margin-right: auto;
+.pseo-app-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: block;
+    margin-bottom: 12px;
 }
 
-.pseo-risk-body,
-.pseo-uniqueness {
-    text-align: left;
-    max-width: 660px;
-    margin: 0 auto;
-}
-
-.pseo-risk-body p,
-.pseo-uniqueness p {
-    font-size: 17px;
-    line-height: 1.55;
-    color: var(--pseo-t2);
-    margin-bottom: 1em;
-}
-
-.pseo-band .pseo-cta {
-    margin-top: 36px;
-}
-
-/* Comparison table */
-.pseo-comparison-wrap {
-    max-width: var(--pseo-max);
-    margin: 40px auto 0;
-    padding: 0 22px;
-}
-
-.pseo-comparison-table {
-    width: 100%;
-    max-width: 660px;
-    margin: 0 auto;
-    border-collapse: collapse;
-    font-size: 15px;
-    background: var(--pseo-card);
-    border-radius: 18px;
-    overflow: hidden;
-    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
-}
-
-.pseo-comparison-table th,
-.pseo-comparison-table td {
-    padding: 14px 18px;
-    text-align: left;
-    border-bottom: 1px solid var(--pseo-divider);
-    line-height: 1.47;
-}
-
-.pseo-comparison-table tr:last-child th,
-.pseo-comparison-table tr:last-child td {
-    border-bottom: none;
-}
-
-.pseo-comparison-table thead th {
+.pseo-kicker {
+    display: inline-flex;
+    align-items: center;
+    margin: 0 0 12px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background:
+        linear-gradient(#fff, #fff) padding-box,
+        var(--pseo-gradient) border-box;
+    border: 1px solid transparent;
+    color: var(--pseo-ink);
+    font-size: 0.8rem;
     font-weight: 600;
-    color: var(--pseo-t1);
-    background: var(--pseo-card-muted);
+    line-height: 1.3;
 }
 
-.pseo-comparison-table tbody th {
-    font-weight: 600;
-    color: var(--pseo-t1);
-}
-
-.pseo-comparison-table td {
-    color: var(--pseo-t2);
-}
-
-/* ── Footer CTA (reference: .footer-cta) ── */
-.pseo-footer-cta {
-    background: var(--pseo-card);
-    border-top: 1px solid var(--pseo-divider);
-    padding: 80px 22px;
-    text-align: center;
-}
-
-.pseo-final-line {
-    font-size: clamp(32px, 5vw, 52px);
+.pseo-hero h1,
+.pseo-close h2 {
+    font-size: clamp(2rem, 4vw, 3.15rem);
+    line-height: 1.05;
+    letter-spacing: -0.035em;
     font-weight: 700;
-    letter-spacing: -0.03em;
-    line-height: 1.07;
-    margin: 0 auto 16px;
-    color: var(--pseo-t1);
-    max-width: 680px;
+    color: var(--pseo-ink);
+    max-width: 16em;
+    margin: 0 0 0.45em;
+    text-wrap: balance;
 }
 
-.pseo-footer-cta-sub {
-    font-size: 19px;
-    color: var(--pseo-t2);
-    margin: 0 auto 36px;
-    line-height: 1.47;
-    max-width: 520px;
+.pseo-hero h1::after,
+.pseo-close h2::after {
+    content: "";
+    display: block;
+    width: 4.5rem;
+    height: 4px;
+    margin-top: 0.45rem;
+    border-radius: 999px;
+    background: var(--pseo-gradient);
 }
 
-.pseo-cta a {
-    display: inline-block;
+.pseo-hero-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    margin-top: 4px;
+}
+
+.pseo-badge {
+    display: inline-flex;
     min-height: 44px;
     min-width: 44px;
+    align-items: center;
 }
 
-.pseo-cta img {
+.pseo-badge img {
     height: 48px;
     width: auto;
 }
 
-.pseo-device-note {
-    font-size: 12px;
-    color: var(--pseo-t3);
-    text-align: center;
-    margin-top: 16px;
+.pseo-price,
+.pseo-device {
+    margin: 0;
+}
+
+.pseo-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+    padding: 14px 0 0;
+    margin: 0;
+    max-width: 42rem;
+}
+
+.pseo-chips li {
+    background: #fff;
+    color: var(--pseo-ink);
+    border: 1px solid var(--pseo-line);
+    border-radius: 999px;
+    padding: 7px 12px;
+    font-size: 0.82rem;
+    line-height: 1.35;
+    font-weight: 600;
+}
+
+.pseo-hero-visual {
+    display: flex;
+    justify-content: center;
+}
+
+.pseo-hero-visual img {
+    width: min(300px, 100%);
+    height: auto;
+    object-fit: contain;
+    filter: drop-shadow(0 18px 40px rgba(29, 29, 31, 0.16));
+}
+
+/* Short answer, choices, table */
+.pseo-answer {
+    max-width: 68ch;
+    position: relative;
+    background: #fff;
+    border-radius: 16px;
+    padding: 18px 20px 18px 22px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.pseo-answer::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 14px;
+    bottom: 14px;
+    width: 4px;
+    border-radius: 4px;
+    background: var(--pseo-gradient);
+}
+
+.pseo-answer p:last-child {
+    margin: 0;
+    font-size: 1.05rem;
+    line-height: 1.55;
+    color: var(--pseo-body);
+    max-width: 68ch;
+}
+
+.pseo-choices {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 12px;
+}
+
+.pseo-choice {
+    background: #fff;
+    border-radius: 16px;
+    padding: 18px 18px 8px;
+    border: 1px solid var(--pseo-line);
+    border-top: 4px solid var(--pseo-lime);
+}
+
+.pseo-choice-stay {
+    border-top-color: var(--pseo-indigo);
+}
+
+.pseo-choice h2 {
+    font-size: 1.15rem;
+    line-height: 1.25;
+    margin: 0 0 0.6rem;
+}
+
+.pseo-choice ul {
+    margin: 0;
+    padding: 0 0 8px 1.15rem;
+}
+
+.pseo-choice li {
+    margin: 0 0 0.55rem;
+    line-height: 1.45;
+    color: var(--pseo-body);
+}
+
+.pseo-comparison-wrap {
+    overflow-x: auto;
+}
+
+.pseo-comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    font-size: 0.95rem;
+    line-height: 1.45;
+}
+
+.pseo-comparison-table th,
+.pseo-comparison-table td {
+    text-align: left;
+    vertical-align: top;
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--pseo-line);
+    color: var(--pseo-body);
+}
+
+.pseo-comparison-table thead th {
+    background: #f7f7f8;
+    font-weight: 700;
+    color: var(--pseo-ink);
+}
+
+.pseo-comparison-table tbody th {
+    font-weight: 700;
+    color: var(--pseo-ink);
+    width: 28%;
+}
+
+.pseo-comparison-table td:first-of-type {
+    background: rgba(138, 196, 0, 0.1);
+}
+
+.pseo-table-source {
+    margin: 10px 0 0;
+}
+
+/* Prose */
+.pseo-prose {
+    color: var(--pseo-body);
+    text-align: left;
+}
+
+.pseo-prose p,
+.pseo-prose li {
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    color: var(--pseo-body);
+}
+
+.pseo-prose p {
+    margin: 0 0 0.95rem;
+    max-width: 68ch;
+}
+
+.pseo-prose h2,
+.pseo-prose h3 {
+    color: var(--pseo-ink);
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    max-width: 28em;
+}
+
+.pseo-prose h2 {
+    font-size: 1.45rem;
+    margin: 1.6rem 0 0.55rem;
+}
+
+.pseo-prose h3 {
+    font-size: 1.15rem;
+    margin: 1.3rem 0 0.4rem;
+}
+
+.pseo-prose ul,
+.pseo-prose ol {
+    margin: 0 0 1rem;
+    padding-left: 1.25rem;
+    max-width: 68ch;
+}
+
+.pseo-prose li + li {
+    margin-top: 0.35rem;
+}
+
+.pseo-prose a {
+    text-underline-offset: 2px;
+}
+
+.pseo-prose blockquote {
+    margin: 0 0 1rem;
+    padding-left: 1rem;
+    border-left: 3px solid var(--pseo-indigo);
+    max-width: 68ch;
+}
+
+.pseo-list {
+    max-width: 68ch;
+    margin: 0;
+    padding-left: 1.2rem;
+}
+
+.pseo-list li {
+    margin: 0 0 0.55rem;
+    line-height: 1.5;
+    color: var(--pseo-body);
+}
+
+.pseo-exclude-label {
+    margin: 1.1rem 0 0.45rem;
+    font-weight: 700;
+    color: var(--pseo-ink);
+}
+
+/* Screenshots and features */
+.pseo-shots {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+    margin: 8px 0 22px;
+}
+
+.pseo-shot {
+    margin: 0;
+    background: #fff;
+    border-radius: 18px;
+    padding: 12px 12px 14px;
+    border: 1px solid var(--pseo-line);
+}
+
+.pseo-shot img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 672 / 1372;
+    object-fit: contain;
+    background: var(--pseo-bg);
+    border-radius: 12px;
+    display: block;
+}
+
+.pseo-shot figcaption {
+    margin-top: 10px;
+    font-size: 0.92rem;
+    line-height: 1.4;
+    color: var(--pseo-ink);
+}
+
+.pseo-features {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.pseo-feature {
+    background: #fff;
+    border: 1px solid var(--pseo-line);
+    border-radius: 16px;
+    padding: 16px 16px 14px;
+}
+
+.pseo-feature h3 {
+    font-size: 1.05rem;
+    line-height: 1.3;
+    margin: 0 0 0.4rem;
+}
+
+.pseo-feature p {
+    margin: 0;
+    color: var(--pseo-body);
+    font-size: 0.98rem;
     line-height: 1.5;
 }
 
-/* ── Related ── */
-.pseo-related {
-    max-width: var(--pseo-max);
-    margin: 0 auto;
-    padding: 60px 22px 80px;
-    border-top: 1px solid var(--pseo-divider);
+.pseo-trigger {
+    max-width: 68ch;
+    background: #fff;
+    border-radius: 16px;
+    padding: 16px 18px;
+    border-left: 4px solid var(--pseo-indigo);
 }
 
-.pseo-related h2 {
-    font-size: 21px;
+.pseo-trigger p {
+    margin: 0;
+    line-height: 1.55;
+    color: var(--pseo-body);
+}
+
+/* FAQ */
+.pseo-faq {
+    max-width: 68ch;
+    border-top: 1px solid var(--pseo-line);
+}
+
+.pseo-faq details {
+    border-bottom: 1px solid var(--pseo-line);
+}
+
+.pseo-faq summary {
+    cursor: pointer;
     font-weight: 600;
-    letter-spacing: -0.01em;
-    margin-bottom: 16px;
-    color: var(--pseo-t1);
+    color: var(--pseo-ink);
+    padding: 14px 28px 14px 0;
+    line-height: 1.4;
+    list-style: none;
+    position: relative;
+}
+
+.pseo-faq summary::-webkit-details-marker {
+    display: none;
+}
+
+.pseo-faq summary::after {
+    content: "";
+    position: absolute;
+    right: 6px;
+    top: 1.15rem;
+    width: 8px;
+    height: 8px;
+    border-right: 2px solid var(--pseo-ink);
+    border-bottom: 2px solid var(--pseo-ink);
+    transform: rotate(45deg);
+}
+
+.pseo-faq details[open] summary::after {
+    top: 1.35rem;
+    transform: rotate(225deg);
+}
+
+.pseo-faq-answer {
+    padding: 0 0 16px;
+}
+
+.pseo-faq-answer p {
+    margin: 0;
+    max-width: 68ch;
+    color: var(--pseo-body);
+    line-height: 1.6;
+}
+
+/* Reviews */
+.pseo-quotes {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.pseo-quote {
+    background: #fff;
+    border: 1px solid var(--pseo-line);
+    border-radius: 16px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.pseo-quote-title {
+    font-weight: 700;
+    color: var(--pseo-ink);
+}
+
+.pseo-quote blockquote {
+    margin: 0;
+}
+
+.pseo-quote blockquote p {
+    color: var(--pseo-body);
+    line-height: 1.5;
+}
+
+.pseo-quote cite {
+    font-style: normal;
+    font-size: 0.85rem;
+    color: var(--pseo-soft);
+}
+
+/* Closing CTA */
+.pseo-close {
+    margin-top: 12px;
+    padding: 48px 0 56px;
+    background:
+        radial-gradient(700px 280px at 0% 0%, rgba(138, 196, 0, 0.2), transparent 60%),
+        radial-gradient(700px 280px at 100% 100%, rgba(109, 118, 230, 0.2), transparent 60%),
+        #fff;
+    border-top: 1px solid var(--pseo-line);
+    border-bottom: 1px solid var(--pseo-line);
+}
+
+.pseo-close-inner {
+    text-align: left;
+}
+
+/* Related + index cards */
+.pseo-related h2 {
+    font-size: 1.25rem;
+    margin: 0 0 0.7rem;
 }
 
 .pseo-related ul {
     list-style: none;
     padding: 0;
     margin: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 8px 18px;
 }
 
 .pseo-related li {
-    margin-bottom: 12px;
+    margin: 0;
 }
 
 .pseo-related a {
-    color: var(--pseo-link);
     text-decoration: none;
-    font-size: 17px;
-    line-height: 1.47;
+    line-height: 1.4;
 }
 
 .pseo-related a:hover {
     text-decoration: underline;
 }
 
-/* ── Index ── */
-.pseo-index-content {
-    max-width: 660px;
-    text-align: left;
-    margin: 0 auto;
+.pseo-index-content > p {
+    max-width: 68ch;
+    margin: 0 0 0.9rem;
+    line-height: 1.6;
+    color: var(--pseo-body);
 }
 
-.pseo-index-content h2 {
-    font-size: 28px;
-    font-weight: 700;
+.pseo-index-content > h2 {
+    font-size: 1.35rem;
     letter-spacing: -0.02em;
-    margin: 40px 0 14px;
-    color: var(--pseo-t1);
+    margin: 1.6rem 0 0.75rem;
+    max-width: 68ch;
 }
 
 .pseo-index-content ul {
     list-style: none;
     padding: 0;
-    margin: 0 0 28px;
+    margin: 0 0 8px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 12px;
 }
 
 .pseo-index-content li {
-    margin-bottom: 12px;
+    margin: 0;
+    background: #fff;
+    border: 1px solid var(--pseo-line);
+    border-radius: 16px;
+    padding: 16px 16px 14px;
+    line-height: 1.45;
+    color: var(--pseo-body);
 }
 
-.pseo-index-content a {
-    color: var(--pseo-link);
+.pseo-index-content li a {
+    color: var(--pseo-ink);
+    font-weight: 700;
     text-decoration: none;
-    font-size: 17px;
 }
 
-.visually-hidden {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    padding: 0;
-    margin: -1px;
-    overflow: hidden;
-    clip: rect(0, 0, 0, 0);
-    white-space: nowrap;
-    border: 0;
+.pseo-index-content li a:hover {
+    color: var(--pseo-link);
+    text-decoration: underline;
 }
 
-@media (max-width: 768px) {
-    .pseo-health-section {
-        padding-top: 72px;
+/* Mobile download bar */
+.pseo-dock {
+    display: none;
+}
+
+@media (max-width: 900px) {
+    .pseo-hero-grid {
+        grid-template-columns: 1fr;
     }
 
-    .pseo-section-intro {
-        padding-bottom: 48px;
+    .pseo-hero-visual {
+        order: 2;
     }
 
-    .pseo-hero {
-        padding-top: 56px;
-        padding-bottom: 56px;
+    .pseo-hero-visual img {
+        width: min(240px, 70%);
     }
 
-    .pseo-section-heading,
-    .pseo-health-section > h2,
-    .pseo-hero h1 {
-        font-size: 32px;
-    }
-
-    .pseo-feature-card,
-    .pseo-testimonial-card,
-    .pseo-stat-card {
-        width: calc(100vw - 44px);
-    }
-
-    .pseo-gallery-wrap {
-        padding-bottom: 56px;
-    }
-
-    .pseo-pill {
-        font-size: 13px;
-        padding: 8px 14px;
+    .pseo-shots {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
 
-@media (prefers-reduced-motion: reduce) {
-    .pseo-card-gallery {
-        scroll-behavior: auto;
+@media (max-width: 833px) {
+    .page-pseo #localnav .ln-badge {
+        height: 28px;
+    }
+
+    .pseo-dock {
+        display: block;
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 9998;
+        padding: 8px 12px calc(8px + env(safe-area-inset-bottom));
+        background: rgba(255, 255, 255, 0.94);
+        backdrop-filter: saturate(180%) blur(16px);
+        border-top: 1px solid var(--pseo-line);
+    }
+
+    .pseo-dock-link {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        max-width: 560px;
+        margin: 0 auto;
+        text-decoration: none;
+        color: var(--pseo-ink);
+        min-height: 44px;
+    }
+
+    .pseo-dock-icon {
+        width: 36px;
+        height: 36px;
+        border-radius: 9px;
+        flex: 0 0 auto;
+    }
+
+    .pseo-dock-copy {
+        display: flex;
+        flex-direction: column;
+        min-width: 0;
+        flex: 1 1 auto;
+    }
+
+    .pseo-dock-name {
+        font-weight: 700;
+        font-size: 0.95rem;
+        line-height: 1.2;
+    }
+
+    .pseo-dock-note {
+        font-size: 0.75rem;
+        line-height: 1.3;
+        color: var(--pseo-soft);
+    }
+
+    .pseo-dock-badge {
+        height: 36px;
+        width: auto;
+        flex: 0 0 auto;
+    }
+
+    .page-pseo #globalfooter {
+        padding-bottom: calc(88px + env(safe-area-inset-bottom));
+    }
+}
+
+@media (max-width: 720px) {
+    .pseo-wrap,
+    .pseo-block {
+        width: min(var(--pseo-wrap), calc(100% - 32px));
+    }
+
+    .pseo-features {
+        grid-template-columns: 1fr;
+    }
+
+    .pseo-comparison-table {
+        background: transparent;
+        border-radius: 0;
+    }
+
+    .pseo-comparison-table thead {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+    }
+
+    .pseo-comparison-table,
+    .pseo-comparison-table tbody,
+    .pseo-comparison-table tr,
+    .pseo-comparison-table th,
+    .pseo-comparison-table td {
+        display: block;
+        width: auto;
+    }
+
+    .pseo-comparison-table tr {
+        background: #fff;
+        border: 1px solid var(--pseo-line);
+        border-radius: 16px;
+        margin: 0 0 12px;
+        padding: 12px 14px 14px;
+    }
+
+    .pseo-comparison-table tbody th,
+    .pseo-comparison-table td {
+        padding: 0;
+        border: 0;
+        background: transparent;
+    }
+
+    .pseo-comparison-table tbody th {
+        font-size: 1rem;
+        margin-bottom: 8px;
+    }
+
+    .pseo-comparison-table td {
+        margin-top: 8px;
+    }
+
+    .pseo-comparison-table td::before {
+        content: attr(data-label);
+        display: block;
+        margin-bottom: 2px;
+        font-size: 0.75rem;
+        font-weight: 700;
+        letter-spacing: 0.03em;
+        text-transform: uppercase;
+        color: var(--pseo-soft);
+    }
+}
+
+@media print {
+    .pseo-dock,
+    .page-pseo #localnav {
+        display: none;
     }
 }

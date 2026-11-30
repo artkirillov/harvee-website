@@ -79,6 +79,7 @@ related_posts:
   - "the-problem-with-recovery-scores"
   - "how-alcohol-affects-your-hrv"
   - "why-summer-heat-quietly-strains-your-hrv-even-at-rest"
+last_modified_at: 2026-11-30
 ---
 
 ## A week of HRV says more than a morning

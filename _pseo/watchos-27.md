@@ -72,6 +72,7 @@ final_cta_line: "watchOS 27 is current. Harvee reads the HRV your watch actually
 related_posts:
   - "hrv-alerts-helpful-nudge-or-false-alarm"
   - "the-problem-with-recovery-scores"
+last_modified_at: 2026-11-30
 ---
 
 ## What changed for HRV, readiness, and recovery

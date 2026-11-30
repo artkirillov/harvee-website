@@ -24,6 +24,7 @@ trigger: ""
 objections: []
 final_cta_line: "Download Harvee on the App Store."
 related_posts: []
+last_modified_at: 2026-11-30
 ---
 
 ## Competitor comparisons

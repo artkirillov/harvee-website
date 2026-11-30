@@ -98,6 +98,13 @@ final_cta_line: "One watch. Stress and recovery. Free to start."
 related_posts:
   - "the-problem-with-recovery-scores"
   - "when-health-tracking-becomes-health-anxiety"
+last_modified_at: 2026-11-30
+choose_harvee_if:
+  - "You want stress and recovery over days, not a wider coach for food, training, and records."
+  - "A narrower view would change how you pace the week."
+stay_with_if:
+  - "Bevel's nutrition log, strength plans, or AI coach are part of your day."
+table_source: "Bevel help centre and the US App Store listing, checked 30 November 2026."
 ---
 
 ## Bevel vs Harvee: width versus one question

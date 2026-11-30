@@ -81,6 +81,7 @@ final_cta_line: "Capable watch. Capable interpretation."
 related_posts:
   - "the-best-hrv-trackers-for-apple-watch"
   - "i-tracked-my-stress-for-90-days"
+last_modified_at: 2026-11-30
 ---
 
 ## First-gen Ultra: still the right hardware for HRV trends
