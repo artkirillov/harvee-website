@@ -148,6 +148,6 @@ Your sleep data isn't judging you. It's trying to help you understand the story 
 
 And if your sleep starts stabilizing and your HRV climbs, that's your body saying, "Hey, whatever you're doing… keep doing it."
 
-If the score and the way you feel keep arguing, [put your sleep next to your overnight HRV](/sleep-stress-apple-watch/).
-
 Your sleep isn't a grade. It's feedback. And once you understand that, you can respond instead of react.
+
+*When the score and the way you feel disagree, Harvee lets you [read sleep next to overnight HRV](/sleep-stress-apple-watch/).*

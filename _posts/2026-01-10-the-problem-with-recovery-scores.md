@@ -121,6 +121,6 @@ Your nervous system adapts. It anticipates. It compensates. Sometimes you perfor
 
 When data does that, it builds confidence. When it doesn't, it quietly erodes trust. And no score, no matter how polished, should get the final say over how you live in your own body.
 
-You can watch the rebound without turning it into a grade. [Overnight HRV on Apple Watch](/recovery-tracking-apple-watch/) is enough for that.
-
 If you want to go deeper into how HRV, stress, and recovery actually work together without turning your health data into a daily judgment, this is exactly the space we're exploring at Harvee. Not to score you. But to help you read between the beats.
+
+*Skip the daily grade if you want. Harvee follows [overnight HRV on Apple Watch](/recovery-tracking-apple-watch/) instead.*

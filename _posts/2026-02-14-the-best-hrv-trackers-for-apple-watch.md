@@ -134,6 +134,6 @@ And perhaps most importantly: HRV is a tool, not a scorecard. The goal isn't to 
 
 Your heart is already telling you things. These apps just help you listen.
 
-If Harvee is the one you actually open, [follow your HRV on Apple Watch](/hrv-monitor-apple-watch/) for a month and let your own baseline do the talking.
-
 Want to dive deeper into understanding what your HRV is actually measuring? Each of these apps offers educational resources and guides to help you make sense of your data. Start with one, learn the basics, and remember: the best HRV tracker is the one you'll actually use consistently.
+
+*When you're ready to try one for a month, Harvee [follows your HRV on Apple Watch](/hrv-monitor-apple-watch/) and lets your own baseline do the talking.*

@@ -99,10 +99,8 @@ The goal isn't control. It's self-knowledge — knowing which lever to pull when
 
 HRV won't turn you into a superhero. It won't fix bad life decisions or replace medical care. What it gives you is early signal — a way to see when recovery is falling behind load before you feel the crash.
 
-After a hard day, look for the return before you add more. [Your overnight HRV on Apple Watch](/recovery-tracking-apple-watch/) shows whether last night came back.
-
 Improve recovery by listening better, not by doing more. These five levers are where the listening turns into action.
 
 ---
 
-*Curious what your body has been trying to tell you? Download Harvee to spot stress patterns, understand recovery, and make calmer day-to-day decisions.*
+*After a hard day, check the return before you add more. Harvee shows [whether last night's HRV came back](/recovery-tracking-apple-watch/).*

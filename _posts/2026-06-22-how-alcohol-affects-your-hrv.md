@@ -89,8 +89,6 @@ The goal here isn't a lecture. It's turning an invisible cost into a visible one
 - **Don't double-tax recovery.** Alcohol plus a hard workout, a short night, or a high-stress day stacks. If your HRV is already trending down, that's the night a drink costs the most. ([More recovery levers here](/blog/how-to-improve-your-recovery-using-hrv).)
 - **Hydrate and protect sleep timing** — basic, but they blunt the secondary damage. ([Five habits that help](/blog/5-habits-that-quiet-your-nervous-system).)
 
-Want to see that overnight dip in your own data? Harvee puts it right next to your sleep ([sleep and stress guide](/sleep-stress-apple-watch/)) and shows how fast you [bounce back](/recovery-tracking-apple-watch/).
-
 ## The Takeaway
 
 Alcohol doesn't have to wreck your sleep for it to quietly tax your recovery. The mechanism is consistent and dose-dependent: parasympathetic activity drops, heart rate rises, HRV falls, REM gets fragmented — and it can linger into the next day or two.
@@ -101,4 +99,4 @@ None of this means you can never have a drink. It means the cost isn't hidden an
 
 ---
 
-*Curious what your body has been trying to tell you? Download Harvee to spot stress patterns, understand recovery, and make calmer day-to-day decisions.*
+*Want to see that overnight dip in your own data? Harvee sets it beside your [sleep and stress](/sleep-stress-apple-watch/) and the way the next day [comes back](/recovery-tracking-apple-watch/).*

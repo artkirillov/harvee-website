@@ -88,8 +88,6 @@ Any wearable that tracks HRV, resting heart rate, and sleep can surface these pa
 
 *If you're comparing options, [The Best HRV Trackers for Apple Watch](/blog/the-best-hrv-trackers-for-apple-watch) breaks down what each approach does well. The device matters less than consistent wear and trend-focused reading.*
 
-If your Apple Watch has been on through the hard weeks, [you can follow that strain pattern](/burnout-prevention-apple-watch/) and steer while the change is still small.
-
 ## The Takeaway
 
 Burnout prevention isn't about eliminating stress. It's about catching the gap between load and recovery before it becomes a crisis.
@@ -100,4 +98,4 @@ The earlier you see the pattern, the smaller the correction needed.
 
 ---
 
-*Curious what your body has been trying to tell you? Download Harvee to spot stress patterns, understand recovery, and make calmer day-to-day decisions.*
+*The watch has already been on through the hard weeks. Harvee follows [that strain pattern](/burnout-prevention-apple-watch/) while a smaller change still helps.*
