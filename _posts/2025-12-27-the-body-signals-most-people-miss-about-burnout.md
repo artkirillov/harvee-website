@@ -87,3 +87,5 @@ Here's how to put this into practice:
 - **Adjust before burnout hits.** Even small tweaks like consistent sleep routines, light recovery activity, or mindfulness can reset your baseline.
 
 These body signals aren't judgments. They're data. And understanding them early gives you a chance to change your course long before burnout becomes obvious.
+
+This post is the physiology. The Apple Watch routine for watching the pattern in Harvee, and what it must not claim, is [burnout risk signals](/burnout-prevention-apple-watch/).

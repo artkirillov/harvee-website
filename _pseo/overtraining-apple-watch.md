@@ -1,100 +1,97 @@
 ---
-title: "Overtraining Detection on Apple Watch | Harvee"
-description: "Overtraining shows up in HRV before you recognise it. Harvee reads Apple Watch trends before damage accumulates."
+title: "Overtraining Strain on Apple Watch | Harvee"
+description: "Harvee does not detect overtraining. It shows when Apple Watch HRV stays below your baseline across a training block, next to sleep."
 canonical_url: "https://harvee.app/overtraining-apple-watch/"
 permalink: /overtraining-apple-watch/
 axis: usecase
-deep_dive_headline: "Catching overtraining in the HRV slope"
+deep_dive_headline: "A training block that does not bounce back"
+objections_headline: "Questions about training strain"
 
-problem_headline: "The hardest part of overtraining is that you only recognise it after the damage is done."
-problem_subheadline: "HRV suppression often starts weeks before injury, illness, or the plateau you can't explain."
+problem_headline: "Spot a training-strain pattern on Apple Watch, without an overtraining diagnosis"
+problem_subheadline: "A low morning after a hard session is ordinary. A week that never rebounds is the pattern. Neither one is a diagnosis."
 problem_body: |
-  Overtraining is not one bad workout. It's the mismatch between load and recovery sustained long enough that
-  adaptation reverses — performance drops, mood flattens, sleep stops restoring, minor injuries multiply.
+  Training is supposed to cost something. The useful signal is when the cost stops clearing.
 
-  Athletes and committed exercisers are trained to push through. The culture rewards consistency. Your body
-  doesn't negotiate — it sends signals in HRV, resting heart rate, and sleep quality days before conscious
-  fatigue admits the problem.
+  **Harvee does not detect overtraining.** It shows whether Apple Watch HRV stays under your own recent range across a block of training, with sleep beside it, so you can ease off while the pattern is still a pattern. Overtraining syndrome is a clinical judgment. No single marker is accepted for identifying it.
 
-  Apple Watch logs those signals every night. The tragedy is discovering them in hindsight after a stress
-  fracture or a month off. Harvee reads Apple Watch HRV trends in real time — for people who train hard enough
-  to overtrain and want the chart before the forced break.
+  One hard day and the rebound belong on the [recovery tracking](/recovery-tracking-apple-watch/) page. This page is the block that does not rebound. How to rebuild capacity is [how to improve recovery using HRV](/blog/how-to-improve-your-recovery-using-hrv). Why a daily score misleads is [the problem with recovery scores](/blog/the-problem-with-recovery-scores).
 
 profile_bullets:
-  - "You wear your Apple Watch daily and train with structure — plans, races, progressive overload"
-  - "You've overtrained before or flirted with it — flat performance, nagging injuries, emotional dullness"
-  - "You stack training on top of work stress and sleep debt"
-  - "You want HRV-based early warning without a sport-lab morning protocol"
+  - "You train on a plan — running, riding, lifting, sport — and you wear Apple Watch to sleep"
+  - "You have had a flat block, nagging soreness, or a mood that went dull while the plan kept climbing"
+  - "Work stress and short sleep sit on top of the training, and you want both in the same picture"
+  - "You want a reason to deload that is more specific than guilt"
 
 profile_exclusions:
-  - "You don't own an Apple Watch. Harvee requires watch HealthKit data."
-  - "You exercise casually a few times a month. Overtraining patterns are rarer; general stress tracking may fit better."
+  - "You exercise casually a few times a month. The stress-tracking page fits better than a training-strain read."
+  - "You need a coach, a physio, or a physician. Harvee does not clear you to train and does not diagnose injury or illness."
 
-solution_intro: "Harvee monitors your Apple Watch HRV baseline and flags sustained suppression — the physiological pattern that often precedes overtraining by one to three weeks."
+solution_intro: "Harvee follows Apple Watch HRV across the block, next to sleep and the rest of your load, so a suppressed week is visible without calling it overtraining syndrome."
 
 screenshots:
-  - "Sustained HRV below baseline — overtraining signature"
-  - "28-day load picture — training plus life stress"
-  - "Recovery guidance when suppression persists"
+  - "HRV still under your baseline several days after the hard sessions"
+  - "Sleep and life load on the same week as the training"
+  - "A plain note to ease off, not a syndrome label"
 
 features:
-  - name: "Sustained suppression detection"
-    description: "Harvee weights multi-day and multi-week HRV trends — not one low morning after legs day."
-  - name: "Training and life combined"
-    description: "Overtraining isn't only mileage. Work stress and poor sleep count. Harvee reads the full autonomic load."
-  - name: "Personal baseline under volume"
-    description: "Your normal HRV at high fitness may differ from sedentary norms. Harvee calibrates to your trained state."
-  - name: "Permission to deload early"
-    description: "A chart slope is easier to show a coach or training partner than vague fatigue."
+  - name: "The week, not the morning after"
+    description: "A dip the day after hard work is expected. Harvee is for the case where your range does not come back as the sessions continue."
+  - name: "Training plus the rest of the day"
+    description: "Mileage is not the whole load. Short sleep and a brutal work week belong in the same autonomic picture."
+  - name: "Your trained baseline"
+    description: "A fit person's normal is not a sedentary chart. Harvee compares you with your own recent watch data."
+  - name: "A deload you can explain"
+    description: "A multi-day slide is easier to show a training partner than 'I feel flat.' The decision to ease off is still yours."
 
-trigger: "You added intervals on tired legs because the plan said so. Harvee showed twelve days below HRV baseline. You deloaded. Last time you didn't — and lost six weeks."
+trigger: "Legs day was supposed to be the low point. Six mornings later HRV was still under your four-week range and sleep had shortened. You swapped the next interval day for easy spinning. Last block, you did not, and the flatness lasted longer than the fitness did."
+
+testimonial_ids:
+  - whoop-comparison
+  - best-hrv-app
+  - changed-everything
 
 objections:
-  - question: "Will I understand the data?"
-    answer: "Harvee translates HRV suppression into clear recovery guidance — you don't need to interpret raw Health exports."
-  - question: "Is this for serious athletes or anyone?"
-    answer: "Committed exercisers and competitive amateurs benefit most. Casual gym-goers may prefer general stress tracking."
-  - question: "Can Harvee diagnose overtraining?"
-    answer: "Harvee surfaces physiological patterns associated with overload. Diagnosis and treatment belong with qualified professionals."
-  - question: "How is this different from Apple Health?"
-    answer: "Health doesn't flag sustained HRV suppression against your baseline. Harvee does."
-  - question: "Does Apple Watch HRV work for this?"
-    answer: "Trend-based overtraining detection from overnight watch HRV is a common approach. Harvee is built for it."
+  - question: "Can Harvee detect overtraining?"
+    answer: "No. The European College of Sport Science and the American College of Sports Medicine say no single marker is accepted for identifying overtraining syndrome. It is a clinical judgment after other causes are ruled out. Harvee shows a strain pattern in your Apple Watch trend. It does not detect a syndrome."
+  - question: "My HRV was low the morning after intervals. Is that the pattern?"
+    answer: "Usually not. A short dip after hard work is a normal cost. Look at whether you are back near your recent range within a couple of days. A week that stays down, especially with worse sleep, is the strain pattern."
+  - question: "Can HRV rise when I am overreaching?"
+    answer: "Yes, sometimes. A review of endurance training found vagal HRV measures can rise both when performance improves and when athletes are overreaching. A higher number is not automatic proof that you have adapted. Read it next to sleep, mood, and how the sessions actually feel."
+  - question: "How is this different from recovery tracking?"
+    answer: "Recovery tracking asks whether you rebounded after hard days. This page asks whether a whole block is failing to rebound. If you do not train on a plan, you probably want recovery tracking or stress tracking instead."
+  - question: "When do I stop asking the app?"
+    answer: "Pain, illness, a performance drop that will not clear, or low mood that is more than a flat week belong with a clinician or a coach. Harvee is not a medical device and should not replace that conversation."
 
 uniqueness_body: |
-  Overtraining is recognised in hindsight — stress fracture, month off, plateau you can't explain. The HRV
-  slope often starts one to three weeks earlier. Harvee reads that slope from Apple Watch while you still
-  feel "fine."
+  Plans are good at adding work. They are bad at noticing that life already added some. Harvee's job is the combined picture from the watch you train in: HRV, sleep, and the week, without a syndrome stamped on the bottom.
 
 risk_reversal_body: |
-  Adding intervals on tired legs because the plan said so is how forced breaks happen. Log one training
-  block with Harvee — free tier — and see if sustained suppression appears before symptoms. Deload early
-  once; compare the cost to deloading after injury.
+  Log one training block with the free Today tab. Include the easy days. If HRV returns after hard sessions, you have learned your normal cost. If it stays down, you have a reason to ease the next week and see what happens.
 
-final_cta_line: "Catch the slope before the injury."
+  That experiment is not a diagnosis. If you subscribe to Harvee+ for longer charts, Apple handles the charge and any refund.
+
+final_cta_line: "Watch the block. Don't diagnose it."
 
 related_posts:
   - "how-to-improve-your-recovery-using-hrv"
+  - "the-problem-with-recovery-scores"
   - "why-your-hrv-drops-before-you-feel-stressed"
 ---
 
-## Overtraining: when the plan outruns recovery
+## Overreaching is a training idea. Overtraining syndrome is a diagnosis.
 
-Overtraining is sustained mismatch between load and recovery — performance drops, mood flattens, sleep stops restoring, injuries multiply. Athletes are trained to push through. The body sends HRV and sleep signals days before conscious fatigue admits it.
+Successful training overloads you and then lets you absorb it. Short-term performance dips that resolve are part of that. Non-functional overreaching and overtraining syndrome are harder to separate, and the joint ECSS and ACSM consensus is blunt: several markers are used, and none is accepted as sufficient to identify overtraining syndrome on its own ([Meeusen et al., 2013](https://pubmed.ncbi.nlm.nih.gov/23247672/)). Harvee will not pretend otherwise.
 
-Apple Watch logs those signals nightly. Harvee reads trends for people who train hard enough to overtrain and want the chart before the forced break.
+What the training literature does support is more ordinary. Averaging HRV across several days tracks adaptation better than one isolated morning ([Plews et al., 2013](https://pubmed.ncbi.nlm.nih.gov/23479420/)). And a higher vagal reading is not a clean "you have recovered" light: those measures can rise with both better performance and overreaching, so other signs have to come along ([Bellenger et al., 2016](https://pubmed.ncbi.nlm.nih.gov/26888648/)).
 
-### Sustained suppression, not one hard day
+## How to watch a block in Harvee
 
-Harvee weights multi-day and multi-week HRV trends — not one low morning after leg day. Twelve days below baseline is a different conversation than one.
+1. Wear Apple Watch to sleep on hard days and easy days. The easy days are where a rebound would show. Skip them and you only see the cost.
+2. After the big sessions, look at Today the next mornings. A dip is allowed. You are waiting to see the return toward your recent baseline.
+3. If several days pass and HRV is still suppressed, open the week view and put sleep next to it. A suppressed HRV week plus short or unrestorative sleep is a strain pattern. A single low morning is not.
+4. Ease the next session and check again. [How to improve recovery](/blog/how-to-improve-your-recovery-using-hrv) is the menu of levers — sleep timing, load, alcohol, planned rest. This page stops at seeing the pattern.
+5. Do not let a green feeling overrule a week of suppression, and do not let a low morning overrule a week that looks like your normal. [Recovery scores](/blog/the-problem-with-recovery-scores) explains why a one-number verdict makes that mistake. The rebound question, day to day, is [recovery tracking](/recovery-tracking-apple-watch/).
 
-### Training plus life
+## When the pattern is not a training problem
 
-Overtraining isn't only mileage. Work stress and sleep debt stack on the bar. Harvee reads total autonomic load from your watch.
-
-### Personal baseline at high fitness
-
-Your normal HRV at high fitness may sit lower than sedentary norms. Harvee calibrates to your trained state — not generic charts.
-
-Harvee does not diagnose overtraining syndrome. Surface patterns, adjust load, involve coaches and clinicians when symptoms warrant.
-
+Illness, iron deficiency, under-eating, and pain can all sit under a flat block. The consensus statement treats those as things to rule out, not as details for an app. If performance is down and you feel unwell, see a clinician. Harvee is not a medical device and should not replace professional medical advice.

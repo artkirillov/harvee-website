@@ -9,6 +9,9 @@ image: "/images/2026-03-07.jpg"
 canonical_url: "https://harvee.app/blog/hrv-and-your-menstrual-cycle-the-science-of-physiological-stress"
 show_reading_time: true
 tags: ["HRV", "Menstrual Cycle", "Stress", "Recovery", "Physiology"]
+related_pseo:
+  - "hrv-monitor-apple-watch"
+  - "recovery-tracking-apple-watch"
 ---
 
 Have you ever had those weeks where your stress levels are through the roof, even though everything else in your life is perfectly fine? You're eating well, sleeping reasonably, your boss isn't being a complete nightmare, and yet… you feel utterly fried. Every small inconvenience feels like a personal attack from the universe.

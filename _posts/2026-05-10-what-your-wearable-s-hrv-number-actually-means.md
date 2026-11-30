@@ -102,3 +102,5 @@ High HRV doesn’t mean you’re invincible. Low HRV doesn’t mean you’re fai
 Learn whether you’re tracking RMSSD or SDNN. Establish your baseline before making any decisions. Look at trends, not snapshots. And stop comparing yourself to anyone else including your own best days.
 
 Your heart tells a story in the spaces between beats. The number on the screen is just one word. You need the whole sentence.
+
+Metric details stay here. The day-to-day monitoring routine on Apple Watch is the [HRV monitor guide](/hrv-monitor-apple-watch/).

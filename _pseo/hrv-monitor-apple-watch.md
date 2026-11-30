@@ -1,99 +1,110 @@
 ---
-title: "HRV Monitor for Apple Watch | Harvee"
-description: "Your Apple Watch measures HRV every night. Harvee explains what it means with personal baselines — no guesswork."
+title: "Apple Watch HRV Monitor | Harvee"
+description: "Monitor Apple Watch HRV against your own baseline. Harvee shows the trend in samples your watch already saves. Not a good-or-bad score."
 canonical_url: "https://harvee.app/hrv-monitor-apple-watch/"
 permalink: /hrv-monitor-apple-watch/
 axis: usecase
-deep_dive_headline: "Reading Apple Watch HRV without the guesswork"
+deep_dive_headline: "What to open, and which readings to leave alone"
+objections_headline: "Questions about monitoring HRV"
 
-problem_headline: "Your Apple Watch measures HRV every night. Most people don't know what it means."
-problem_subheadline: "RMSSD in milliseconds is accurate and useless without your personal baseline."
+problem_headline: "An HRV monitor for the Apple Watch you already wear"
+problem_subheadline: "Health stores the samples. Harvee shows whether your own trend is steady, climbing, or sliding."
 problem_body: |
-  Open Apple Health. Find Heart Rate Variability. You'll see numbers — 42ms, 51ms, 38ms — with no legend
-  explaining whether today's reading is fine, concerning, or meaningless noise.
+  Heart Rate Variability in the Health app is a list of milliseconds. There is no legend for "fine."
 
-  HRV is not a league table. Higher is often better, but only relative to you, your age, your training,
-  your sleep, and what your body did yesterday. A reading that would worry one person is normal for another.
-  Without a personal baseline, monitoring HRV creates more anxiety than insight.
+  **Harvee is an HRV monitor for Apple Watch.** It reads the samples your watch saves while you are still, compares them with your own recent baseline, and shows the direction of the trend. It will not tell you that a number of milliseconds is good. It does not diagnose anything.
 
-  Your Apple Watch has been building that baseline data every night. Harvee is an HRV monitor designed
-  for that reality: passive collection, personal range, trend direction, and plain-language guidance —
-  not a wall of metrics for people who already love spreadsheets.
+  What SDNN means, what is typical by age, and the five trend shapes are explained in the posts linked below. This page is the monitoring routine.
 
 profile_bullets:
-  - "You wear your Apple Watch to sleep and noticed HRV appear in Health"
-  - "You're new to HRV and want explanation, not jargon"
-  - "You've googled 'good HRV number' and got contradictory answers"
-  - "You want to learn what your body is doing without becoming a full-time biohacker"
+  - "HRV showed up in Health and you want a way to follow it without a spreadsheet"
+  - "You have compared your milliseconds with a friend's and the comparison did not help"
+  - "You want a personal range before you decide a low day means anything"
+  - "You will wear the watch through sleep and quiet parts of the day"
 
 profile_exclusions:
-  - "You don't own an Apple Watch. Harvee monitors HRV exclusively from Apple Watch HealthKit data."
-  - "You want laboratory-grade morning HRV with a chest strap protocol. Other tools specialise in that workflow."
+  - "You want a chest-strap morning protocol and lab-style RMSSD. That is a different workflow."
+  - "You need a medical reading of your heart rhythm. Harvee is not a medical device."
 
-solution_intro: "Harvee monitors your Apple Watch HRV continuously, establishes your personal baseline over 30 days, and shows whether readings are trending toward recovery or overload."
+solution_intro: "Harvee monitors the HRV Apple Health already holds, sets it against a 7-day and 4-week baseline, and keeps the trend in view so one sample cannot run the day."
 
 screenshots:
-  - "Your HRV relative to 7-day and 4-week baselines"
-  - "Trend direction — up, down, stable — without decoding raw Health"
-  - "Context when a low reading is recovery versus warning"
+  - "Today's HRV beside your 7-day and 4-week range"
+  - "Direction over the month, once Patterns is unlocked"
+  - "One plain-language note instead of a raw export"
 
 features:
-  - name: "Personal HRV baseline"
-    description: "Harvee learns your normal range from your watch data, not from population averages online."
-  - name: "Passive overnight monitoring"
-    description: "No camera on your finger each morning. Apple Watch samples while you sleep; Harvee tracks the arc."
-  - name: "Trend over snapshot"
-    description: "One low night might be alcohol or illness. Ten low nights is a pattern. Harvee weights duration and direction."
-  - name: "Education without overwhelm"
-    description: "Playbook tab explains HRV mechanics in plain language — for curious beginners, not only experts."
+  - name: "A baseline built from your watch"
+    description: "Harvee learns the range your Apple Watch actually records. It does not grade you against a population chart."
+  - name: "Samples you do not have to start"
+    description: "The watch records while you are still, including overnight. Harvee reads that history. There is no finger-on-the-camera ritual."
+  - name: "A week before a verdict"
+    description: "The first week of steady wear establishes context. The second week is when direction starts to mean something."
+  - name: "Playbook when the word is new"
+    description: "The Playbook tab explains the mechanism in plain language. Today stays the short read."
 
-trigger: "You saw 34ms in Health and panicked. Harvee showed it was your third low night after poor sleep — still worth attention, but not a crisis compared to your personal baseline."
+trigger: "Health showed 34 ms on a Wednesday. Against your last four weeks it was a low day inside a steady month, the morning after short sleep. Worth a note. Not a new identity."
+
+testimonial_ids:
+  - simpler-than-expected
+  - best-hrv-app
+  - good-tracker
 
 objections:
-  - question: "Will I understand the data?"
-    answer: "Yes — that's the core design constraint. Harvee avoids leading with RMSSD. You get relative-to-you guidance first."
-  - question: "Is this for serious athletes or anyone?"
-    answer: "Anyone curious about Apple Watch HRV. Athletes use it; so do professionals who've never tracked HRV before."
-  - question: "How is Harvee different from Health?"
-    answer: "Health is storage. Harvee is monitoring with baselines, trends, and interpretation."
-  - question: "Is Apple Watch HRV accurate enough?"
-    answer: "For personal trend monitoring, overnight Apple Watch HRV is widely used and sufficient. Harvee is optimised for that signal."
-  - question: "Do I need to measure HRV manually?"
-    answer: "No. Harvee uses passive Apple Watch collection for core monitoring."
+  - question: "Is the number in Health RMSSD?"
+    answer: "The Heart Rate Variability samples Apple Watch has stored in Health are SDNN, from short recordings while you are still. RMSSD is a different calculation, and a short sample is not a 24-hour recording. On Series 12 and Ultra 4, Apple also shows Recovery HRV as its own series. Harvee reads HRV from Apple Health and follows your trend. It does not convert one metric into the other."
+  - question: "Is 40 ms a bad HRV?"
+    answer: "Not as a standalone fact. Healthy ranges are wide, and they depend on age, sex, and how long the recording was. Compare the sample with your own recent range. A chart of strangers answers a different question."
+  - question: "How long until the baseline is useful?"
+    answer: "Wear the watch consistently, including sleep, for about a week so Harvee has context. The following week is when a climb or a slide is easier to see. One night is not a baseline."
+  - question: "Do I have to sit and measure every morning?"
+    answer: "No. Apple Watch records while you are still. Overnight wear is the most reliable way to keep the series complete. Checking the app hourly makes the number louder without making it clearer."
+  - question: "Where does my data go?"
+    answer: "Harvee reads Apple Health on your iPhone and processes it on the device. There is no account, and the health data is not sent to a Harvee server."
+  - question: "Will Harvee diagnose a heart problem?"
+    answer: "No. Harvee is not a medical device and should not replace professional medical advice. If a reading worries you, or you have symptoms, ask a clinician."
 
 uniqueness_body: |
-  Health stores HRV. Harvee monitors it — relative to you, over time, in plain language. The shift from
-  "is 42ms good?" to "is my trend climbing or sliding?" is where monitoring becomes useful.
+  Most HRV apps answer "what is my number?" Harvee answers "what has my number been doing, compared with me?"
+
+  That is a smaller claim, and it is the one the samples can support. The monitor is the trend. The millisecond is just the latest word.
 
 risk_reversal_body: |
-  Googling "normal HRV" at midnight won't help. Wear Apple Watch to sleep for fourteen nights with
-  Harvee free tier — let your baseline form before judging any single reading. If interpretation still
-  feels noisy, the problem may be wear consistency, not the app.
+  Wear Apple Watch to sleep for two weeks with the free Today tab. Do not judge the monitor on night one.
 
-final_cta_line: "Stop guessing what milliseconds mean."
+  If the trend still feels like noise after that, delete the app. The watch keeps its own history either way. Subscriptions, if you try Harvee+ for the longer Patterns charts, are billed by Apple.
+
+final_cta_line: "Follow your HRV trend. Leave the league table alone."
 
 related_posts:
-  - "how-to-interpret-apple-watch-heart-rate-variability"
   - "what-your-wearable-s-hrv-number-actually-means"
+  - "how-to-interpret-apple-watch-heart-rate-variability"
+  - "normal-hrv-by-age"
+  - "how-to-read-between-the-beats-understanding-hrv-patterns"
 ---
 
-## Apple Watch HRV: storage vs monitoring
+## The sample Apple Watch actually saves
 
-Health lists HRV in milliseconds — 42, 51, 38 — with no legend for whether today is fine, noise, or early warning. HRV isn't a league table. Higher is often better, but only relative to you, your sleep, your training, yesterday's load.
+In Health, Heart Rate Variability is SDNN: the standard deviation of the intervals between normal beats, in milliseconds. Apple Watch calculates it from short recordings taken while you are still, including during sleep, and writes those samples automatically ([Apple Developer Documentation](https://developer.apple.com/documentation/healthkit/hkquantitytypeidentifier/heartratevariabilitysdnn), [Apple, 2024](https://www.apple.com/health/pdf/Heart_Rate_Calorimetry_Activity_on_Apple_Watch_November_2024.pdf)).
 
-Your Apple Watch builds the raw archive nightly. Harvee monitors that archive: personal range, trend direction, context when a low reading is recovery versus overload.
+A short SDNN is not interchangeable with a 24-hour recording, and it is not RMSSD. Recording length, age, and sex all move the number ([Shaffer and Ginsberg, 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5624990/)). The full split between the metrics, and why a friend's 80 ms is not a target, is in [what your wearable's HRV number means](/blog/what-your-wearable-s-hrv-number-actually-means). Age charts, and why they backfire, are in [normal HRV by age](/blog/normal-hrv-by-age).
 
-### Overnight samples as the anchor
+On Apple Watch Series 12 and Ultra 4, Apple also shows Recovery HRV and samples more often. That hardware has its own guides: [Series 12](/apple-watch-series-12/) and [watchOS 27](/watchos-27/). Keep Recovery HRV as its own series. This routine is for any supported watch that writes HRV into Apple Health.
 
-Apple Watch HRV is most reliable during sleep — fewer movement artifacts, less caffeine noise. Harvee weights those readings when building baselines. Daytime samples add colour; overnight samples set direction.
+## How to monitor it with Harvee
 
-### Trend beats snapshot
+1. Wear the watch overnight, and through parts of the day when you are actually still. Missed nights are holes in the series, not a low score.
+2. Allow Harvee to read Apple Health. There is no account to create.
+3. Open Today for one read against your 7-day and 4-week baseline. That is the monitor. Patterns, on Harvee+, is the longer chart when you want the month.
+4. Ask one question: steady, climbing, or sliding? A single low sample after short sleep is context. A slide that lasts through the next week is the finding.
+5. Use Playbook if the abbreviation is new. Then go back to Today. The point of a monitor is that you do not have to re-learn the physiology every morning.
 
-One low night might be wine or a hard workout. Ten low nights is a pattern. Monitoring means watching duration and slope, not panicking at a single point.
+The five shapes a trend can take — climb, sudden drop, slow decline, swings, unexpected spike — are walked through in [how to read between the beats](/blog/how-to-read-between-the-beats-understanding-hrv-patterns). This page does not re-teach them.
 
-### For beginners and skeptics
+## What to ignore on purpose
 
-Harvee's Playbook explains mechanics without forcing sport science vocabulary. Today tab gives one takeaway. Patterns — Harvee+ — shows the month when you're ready.
+Ignore a comparison with someone else's HRV. Ignore a single sample taken after you moved, after alcohol, or after a hard session, until you have seen whether the next nights rejoin your range. Ignore the urge to check it every hour. [How to interpret Apple Watch HRV](/blog/how-to-interpret-apple-watch-heart-rate-variability) is the longer explanation of why the number moves. The monitoring habit is smaller than that post: wear the watch, read the trend, change one thing only when the week agrees.
 
-Harvee is not a medical device. Bring concerning trends to qualified professionals when appropriate.
+If you want the stress framing rather than the metric, the routine for that is [stress tracking on Apple Watch](/stress-tracking-apple-watch/).
 
+Harvee is not a medical device and should not replace professional medical advice. A reading that worries you belongs with a clinician, not with a tighter refresh of the chart.

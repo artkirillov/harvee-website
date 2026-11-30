@@ -10,6 +10,9 @@ canonical_url: "https://harvee.app/blog/box-breathing-vs-resonance-vs-4-7-8-whic
 tags: ["HRV", "Breathing", "Nervous System", "Stress Relief"]
 show_reading_time: true
 published: true
+related_pseo:
+  - "stress-tracking-apple-watch"
+  - "hrv-monitor-apple-watch"
 ---
 
 Box breathing has a reputation as the technique elite operators use to stay calm under pressure - four seconds in, four-second hold, four out, four-second hold, repeat. It's become one of the most recommended tools out there for lowering stress and steadying your [HRV](/blog/how-to-interpret-apple-watch-heart-rate-variability).

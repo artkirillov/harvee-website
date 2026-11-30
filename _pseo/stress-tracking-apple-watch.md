@@ -1,102 +1,104 @@
 ---
 title: "Stress Tracking on Apple Watch | Harvee"
-description: "You can see heart rate on Apple Watch. Harvee shows stress patterns from HRV and sleep — built for daily life."
+description: "Apple Watch has no stress sensor. Harvee tracks stress from HRV, heart rate, and sleep against your own baseline, across the week rather than one pulse."
 canonical_url: "https://harvee.app/stress-tracking-apple-watch/"
 permalink: /stress-tracking-apple-watch/
 axis: usecase
-deep_dive_headline: "How Apple Watch stress tracking actually works"
+deep_dive_headline: "A stress-tracking routine that is not a heart-rate glance"
+objections_headline: "Questions about tracking stress"
 
-problem_headline: "You can see your heart rate on your Apple Watch. You can't see your stress."
-problem_subheadline: "Heart rate is a symptom. HRV and sleep patterns reveal whether your nervous system is coping."
+problem_headline: "Track stress on Apple Watch without pretending the watch has a stress sensor"
+problem_subheadline: "Heart rate shows activation. HRV and sleep show whether the week is a different kind of load."
 problem_body: |
-  Apple Watch shows heart rate in real time — useful during a workout, less useful when you're trying to
-  understand why Tuesday through Thursday felt like wading through mud. Heart rate alone doesn't separate
-  healthy activation from chronic overload.
+  The heart-rate complication is honest about one thing: your pulse, right now. It is a poor diary of a hard month.
 
-  Stress lives in the autonomic nervous system. Heart rate variability — how much beat-to-beat timing changes —
-  reflects that system with more nuance. Apple Watch records HRV during sleep and quiet periods, storing it
-  in Health whether you look or not.
+  **Apple Watch does not measure stress directly. Harvee tracks it from heart rate variability, heart rate, and sleep the watch already records, then shows how this week compares with your own baseline.** A busy afternoon is ordinary. A fortnight that never comes back down is the pattern worth seeing.
 
-  Most stress apps either give a momentary score or a number without context. What stressed professionals
-  need is simpler and harder: did load build gradually, is recovery keeping pace, and is this week different
-  from your normal — in language that doesn't require a physiology degree.
+  [How to track stress with Apple Watch](/blog/how-to-track-stress-with-apple-watch) explains the signals. [Which stress apps help and which add noise](/blog/apple-watch-stress-monitoring-apps-what-actually-helps-and-what-just-adds-noise) compares approaches. This page is what to do inside Harvee.
 
 profile_bullets:
-  - "You wear your Apple Watch daily and feel stress in your body before you can name it"
-  - "You're a professional with unpredictable weeks — deadlines, travel, early calls — not a training plan"
-  - "You've checked heart rate in Health but it didn't explain why some weeks drain you more than others"
-  - "You want stress tracking that respects Apple Watch data without a second device or daily rituals"
+  - "You already wear Apple Watch and want a stress read that does not need a second device"
+  - "Your weeks are uneven — deadlines, caregiving, travel — and a training plan is not the point"
+  - "Heart rate in the workout app has not explained why some weeks drain you"
+  - "You want one daily look, not a stream of alerts"
 
 profile_exclusions:
-  - "You don't own an Apple Watch. Harvee is built entirely on Apple Watch and HealthKit."
-  - "You want live biofeedback during meditation only. Harvee focuses on longitudinal stress patterns."
+  - "You want live biofeedback only while you meditate. Harvee is built for the shape of days and weeks."
+  - "You want an app to name the cause. It can show when the pattern built. You still know whether it was the launch, the toddler, or both."
 
-solution_intro: "Harvee reads HRV, sleep, and heart rate from your Apple Watch and translates them into daily stress context and multi-week trends — so you see accumulation before you crash."
+solution_intro: "Harvee turns Apple Watch HRV, heart rate, and sleep into a daily stress read and a 7-day and 28-day heat map, so accumulation is visible without a physiology degree."
 
 screenshots:
-  - "Daily stress view — one screen, one takeaway"
-  - "When stress started climbing — often days before you felt it"
-  - "Recovery signals paired with load"
+  - "A single Today read for the day you are actually in"
+  - "The 7-day and 28-day heat map, where a hard fortnight shows up"
+  - "The most loaded and most restored parts of the day"
 
 features:
-  - name: "Stress as a pattern"
-    description: "A stressful afternoon is normal. A stressful month with declining HRV is a warning. Harvee emphasises the shape of load over time."
-  - name: "Apple Watch passive sensing"
-    description: "No manual stress logs required for core insight. Your watch collects overnight HRV; Harvee interprets."
-  - name: "Personal baseline"
-    description: "Stress is relative to your physiology. Harvee learns your normal range so deviations mean something specific."
-  - name: "Actionable, not alarming"
-    description: "One clear daily read — built for people who don't want health tracking to become another source of anxiety."
+  - name: "Today, once"
+    description: "The free Today tab is the daily stress view. One takeaway. The rest of the app can wait."
+  - name: "Heat maps for the pile-up"
+    description: "Seven days and twenty-eight days show whether strain is a spike or a run of days. A spike is a day. A run is the story."
+  - name: "Time of day, not just a total"
+    description: "Harvee marks the stretches that ran hottest and the ones that actually let you downshift, so you can match them to the calendar."
+  - name: "Your range, not a public average"
+    description: "The same heart-rate bump is not the same stress for two people. The baseline is yours."
 
-trigger: "Your calendar said back-to-back meetings were fine. Harvee showed HRV suppression starting Sunday night — your nervous system had been loading before the week officially began."
+trigger: "The calendar said the week was normal. The 28-day map showed load starting Sunday night and barely lifting until Friday. The meetings were not the surprise. The runway was."
+
+testimonial_ids:
+  - beautiful-app
+  - consistent-widget
+  - whoop-comparison
 
 objections:
-  - question: "Will I understand the data?"
-    answer: "Harvee is built for people who find HRV confusing. The goal is one plain-language takeaway per day, with depth available when you want it."
-  - question: "Is this for serious athletes or anyone?"
-    answer: "Anyone with Apple Watch who experiences life stress — work, parenting, caregiving, study. Athletes benefit too, but Harvee is not only a training tool."
-  - question: "How is this different from Apple Health?"
-    answer: "Health stores heart rate and HRV without stress framing or personal baselines. Harvee adds interpretation."
-  - question: "Does Apple Watch actually measure stress?"
-    answer: "Apple Watch infers physiological stress from HRV, heart rate, and sleep — not your thoughts. Harvee makes that signal readable over weeks."
-  - question: "Will Harvee drain my battery?"
-    answer: "Harvee reads data already in Health. Minimal watch impact."
+  - question: "Does Apple Watch have a stress sensor?"
+    answer: "No. There is no sensor for thoughts or for cortisol. Harvee infers a stress pattern from HRV, heart rate, and sleep that the watch already records. A review of stress studies found HRV usually changes under psychological stress, most often as lower parasympathetic activity. That is a clue about autonomic state, not a label for why you feel the way you do."
+  - question: "Will a workout look like stress?"
+    answer: "Exercise raises heart rate on purpose. Harvee is for the longer pattern, including overnight HRV and sleep, not for tagging a single interval session as a bad day. If training load is the question you care about, use the recovery and training-strain guides."
+  - question: "Can it tell me why I am stressed?"
+    answer: "No. It can show when the pattern started and which parts of the day ran hot. The cause is still yours to name. That limit is a feature. An app that invents a cause is guessing."
+  - question: "How is this different from the blog post with almost the same title?"
+    answer: "How to Track Stress With Apple Watch explains what HRV, resting heart rate, and sleep can and cannot say. This page is the Harvee routine: Today, the heat maps, and what to ignore. Read the post for the physiology. Use this page to track."
+  - question: "Will checking this make me more anxious?"
+    answer: "It can, if you refresh it all day. Use one look, most days. If the number becomes the stress, stop. A tracking habit that adds worry has failed, even if the chart is accurate."
 
 uniqueness_body: |
-  Stress isn't a moment — it's a pattern. Harvee was built for Apple Watch owners who need the archive,
-  not only the alert: weeks of HRV direction that explain why this Thursday hit harder than last Thursday.
+  Stress tracking fails when it becomes a fire alarm for ordinary effort. Work can be hard and still be fine. Training can be hard and still be the point.
+
+  Harvee is there for the other case: load that stacks faster than recovery, in language plain enough to use on a Wednesday.
 
 risk_reversal_body: |
-  Stress tracking should reduce guessing, not add anxiety. Try Harvee's free Today tab for one stressful
-  week and one calm week. If the daily takeaway doesn't match your body, delete it. Your watch keeps
-  logging either way.
+  Try the free Today tab across one heavy week and one lighter week. You are looking for a difference you recognise, not a perfect score.
 
-final_cta_line: "Your watch sees the signal. Harvee names the pattern."
+  If the daily read does not match the weeks you lived, delete Harvee. Apple still has the underlying data. Any Harvee+ subscription is handled by Apple, including refunds.
+
+final_cta_line: "See the week. Don't interrogate the pulse."
 
 related_posts:
   - "how-to-track-stress-with-apple-watch"
+  - "apple-watch-stress-monitoring-apps-what-actually-helps-and-what-just-adds-noise"
   - "why-your-stress-level-doesn-t-match-how-you-feel"
+  - "i-tracked-my-stress-for-90-days"
 ---
 
-## Stress on Apple Watch: beyond heart rate spikes
+## Heart rate is a snapshot. Stress tracking needs a week.
 
-Apple Watch shows heart rate in real time. Useful on a run. Less useful when you're trying to understand why Tuesday through Thursday felt like wading through mud. Heart rate alone doesn't separate healthy activation from chronic overload.
+When people are put under psychological stress, heart rate variability usually moves, most often toward lower parasympathetic activity ([Kim et al., 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC5900369/)). The same review is careful about the limit: HRV reflects autonomic state. It is not a diagnosis, and it should sit next to how you actually feel. There is no accepted lab standard that turns a wearable into a stress test.
 
-Stress lives in the autonomic nervous system. Heart rate variability — how much beat-to-beat timing changes — reflects that system with more nuance. Apple Watch records HRV during sleep and quiet periods into Health whether you look or not.
+That is why a heart-rate glance fails the job. It confirms activation. It does not tell you whether today is day two or day twelve. [Why your stress level and how you feel can disagree](/blog/why-your-stress-level-doesn-t-match-how-you-feel) is the piece on that mismatch. This page assumes you want the practical version.
 
-### Why momentary stress scores fall short
+## How to track stress with Harvee
 
-A high reading at 3pm confirms what you feel. It doesn't tell you whether today is isolated or day nine of a slide. Chronic overload accumulates quietly — slightly worse sleep, slightly lower HRV — until a normal week breaks you.
+1. Wear Apple Watch through the day and to sleep. Overnight HRV is part of the stress read. Daytime heart rate alone is not.
+2. Open Today once. That free tab is the daily stress view: one takeaway from HRV, sleep, and heart rate, set against your baseline.
+3. Open the 7-day heat map when the day felt loud. Open the 28-day map when the month felt loud. You are looking for a run of loaded days, and for the stretches Harvee marks as the most demanding or the most restored.
+4. Match those stretches to something you remember — a late send, a bad night, a trip — and change one thing. The app will not pick the thing.
+5. Leave alerts culture to other products. [The comparison of Apple Watch stress apps](/blog/apple-watch-stress-monitoring-apps-what-actually-helps-and-what-just-adds-noise) is where that landscape is sorted. Harvee's bet is the pattern, not a tap on the wrist every time heart rate rises.
 
-Harvee emphasises the shape of load: direction, duration, recovery following or not.
+If the question is the HRV number itself, use the [HRV monitor guide](/hrv-monitor-apple-watch/). If the question is a multi-week slide that feels like burnout, use [burnout risk signals](/burnout-prevention-apple-watch/). Those are different jobs.
 
-### Personal baseline, not population average
+## What this will not do
 
-What's stressful physiologically differs person to person. Harvee learns your Apple Watch normal over 30 days, then flags meaningful deviations. The goal is one clear daily takeaway — not a wall of metrics that becomes another worry.
+It will not read your mind, score your character, or separate a meaningful project from a miserable one. Both can look similar in heart data. It will not replace a conversation with a clinician, a manager, or a friend.
 
-### Practical use for professionals
-
-If your weeks are unpredictable — deadlines, travel, caregiving — passive Apple Watch stress tracking fits better than rituals you'll skip. Wear to sleep, open Harvee briefly, adjust sleep or load when the trend says so.
-
-Harvee is not a medical device. It's body wisdom for people who want data to inform rest, not replace professional care when needed.
-
+Harvee is not a medical device and should not replace professional medical advice. Track the pattern so you can choose a smaller week. Do not treat the chart as a diagnosis of stress, anxiety, or anything else.

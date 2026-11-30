@@ -9,6 +9,8 @@ image: "/images/2026-01-17.jpg"
 canonical_url: "https://harvee.app/blog/when-health-tracking-becomes-health-anxiety"
 show_reading_time: true
 tags: ["Health Anxiety", "Health Monitoring", "Stress", "Mindfulness", "HRV"]
+related_pseo:
+  - "hrv-monitor-apple-watch"
 ---
 
 There's a moment many people with a smartwatch quietly recognize. You're not checking your health data because you're curious anymore. You're checking because you're worried. Your sleep score loads. Your heart rate graph refreshes. Your readiness metric updates. And instead of clarity, you feel a small spike of tension.

@@ -10,6 +10,9 @@ canonical_url: "https://harvee.app/blog/caffeine-and-your-hrv-is-the-90-minute-r
 tags: ["HRV", "Caffeine", "Sleep", "Nervous System"]
 show_reading_time: true
 published: true
+related_pseo:
+  - "sleep-stress-apple-watch"
+  - "hrv-monitor-apple-watch"
 ---
 
 You've probably heard the rule: wait 60 to 90 minutes after waking before your coffee. The logic goes like this - cortisol is already high when you wake up, caffeine stacked on top of that spike blunts them both, and over time you end up more dependent on caffeine than you'd otherwise be. It's one of the most repeated pieces of caffeine advice going around right now, usually wrapped up with promises about your HRV and your sleep. It's tidy, it sounds physiological, and it hands you one more thing to optimize before you're even out of bed - exactly the kind of advice worth checking before you rearrange your morning around it.
