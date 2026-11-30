@@ -4,6 +4,7 @@ description: "Series 9 tracks HRV automatically. Harvee turns your Apple Watch d
 canonical_url: "https://harvee.app/apple-watch-series-9/"
 permalink: /apple-watch-series-9/
 axis: device
+device_rank: 90
 deep_dive_headline: "What Series 9 HRV data actually tells you"
 
 problem_headline: "Apple Watch Series 9 tracks your HRV automatically. Most people never look at it."

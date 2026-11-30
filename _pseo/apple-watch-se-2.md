@@ -4,6 +4,7 @@ description: "SE 2 is the best-value entry for Apple Watch HRV. Harvee turns tha
 canonical_url: "https://harvee.app/apple-watch-se-2/"
 permalink: /apple-watch-se-2/
 axis: device
+device_rank: 130
 deep_dive_headline: "SE 2: best-value HRV without the flagship price"
 
 problem_headline: "Apple Watch SE (2nd gen) is the best value entry point for HRV tracking. Don't waste it."

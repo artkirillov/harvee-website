@@ -4,6 +4,7 @@ description: "Apple Watch SE tracks HRV without ECG. Harvee turns that optical s
 canonical_url: "https://harvee.app/apple-watch-se/"
 permalink: /apple-watch-se/
 axis: device
+device_rank: 140
 deep_dive_headline: "Apple Watch SE and HRV — no ECG required"
 
 problem_headline: "Apple Watch SE tracks HRV. Yes, even without ECG. Here's what that means for you."

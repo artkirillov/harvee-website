@@ -4,6 +4,7 @@ description: "Series 8 improved overnight HRV tracking. Harvee turns that Apple 
 canonical_url: "https://harvee.app/apple-watch-series-8/"
 permalink: /apple-watch-series-8/
 axis: device
+device_rank: 110
 deep_dive_headline: "Series 8 overnight HRV — the upgrade nobody talked about"
 
 problem_headline: "Series 8 brought crash detection. It also brought better overnight HRV tracking."
