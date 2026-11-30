@@ -110,10 +110,8 @@ You'll start to see the patterns:
 
 The goal isn't a perfect HRV score, it's a more predictable you. If your HRV dips before you feel stressed, it's not betrayal, it's early warning. Your body isn't sabotaging you; it's saving you energy for what's coming next.
 
-When the dip shows up before you feel it, [watch how the week builds on Apple Watch](/stress-tracking-apple-watch/) and keep [the number against your own baseline](/hrv-monitor-apple-watch/).
-
 Listen early, and you won't have to fix yourself later. Because the real flex isn't pushing through stress - it's not needing to.
 
 ---
 
-*Curious what your body has been trying to tell you? Download Harvee to spot stress patterns, understand recovery, and make calmer day-to-day decisions.*
+*The dip often shows up before the feeling. Harvee can show [how the week builds](/stress-tracking-apple-watch/) and [the number against your own baseline](/hrv-monitor-apple-watch/).*

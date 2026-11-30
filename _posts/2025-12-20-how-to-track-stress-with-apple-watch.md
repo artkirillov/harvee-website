@@ -118,8 +118,6 @@ Harvee uses Apple Watch data to do the part your watch doesn't: translation. Ins
 
 The tone matters. Harvee is designed to be informative without being alarmist. Supportive without pretending stress is optional. Stress awareness should make life easier, not louder.
 
-You already have the ripples. [Harvee shows you the week they add up to](/stress-tracking-apple-watch/).
-
 ## The Big Picture
 
 Tracking stress with Apple Watch isn't about finding a perfect number or staying "calm" all the time. It's about learning:
@@ -129,3 +127,5 @@ Tracking stress with Apple Watch isn't about finding a perfect number or staying
 - And how small changes like sleep, pacing, recovery, add up over time
 
 Your body already knows when something's off. Apple Watch helps you see it. A good stress app helps you understand it. And once you do, stress stops being a mystery and starts being manageable.
+
+*You already have the ripples. Harvee shows [the week they add up to](/stress-tracking-apple-watch/).*

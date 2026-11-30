@@ -96,10 +96,8 @@ If several of these resonate:
 
 Burnout doesn't explode. It leaks — slowly, quietly, until motivation, joy, and sense of self are running on fumes. The earlier you notice the drain, the easier it is to recharge.
 
-Those signs live in your week, not only in your head. [HRV and sleep on your Apple Watch](/burnout-prevention-apple-watch/) show the same stretch in your body.
-
 If you're reading this thinking "this is me," treat it as a friendly alarm — not a diagnosis. Recovery is not optional.
 
 ---
 
-*Curious what your body has been trying to tell you? Download Harvee to spot stress patterns, understand recovery, and make calmer day-to-day decisions.*
+*When several of these feel familiar, Harvee can show the [HRV and sleep side of the same week](/burnout-prevention-apple-watch/).*

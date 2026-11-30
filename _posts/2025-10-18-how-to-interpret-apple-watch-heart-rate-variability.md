@@ -102,8 +102,6 @@ In a world that idolizes "go harder," HRV is your biological permission slip to 
 
 Because if your heart can't find rhythm in stillness, maybe that's the data point that matters most.
 
-Let the trend answer you, not one morning. [Harvee keeps that trend on your Apple Watch](/hrv-monitor-apple-watch/).
-
 ## Final Thought
 
 The Apple Watch gives us an incredible window into the hidden patterns of our bodies but it's not an oracle.
@@ -113,4 +111,4 @@ And sometimes, that's the reminder we need, not to push harder, but to recover s
 
 ---
 
-*Curious what your body has been trying to tell you? Download Harvee to spot stress patterns, understand recovery, and make calmer day-to-day decisions.*
+*One morning is a small sample. Harvee [keeps the trend on your Apple Watch](/hrv-monitor-apple-watch/).*

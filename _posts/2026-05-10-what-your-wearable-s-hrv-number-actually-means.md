@@ -101,6 +101,6 @@ High HRV doesn’t mean you’re invincible. Low HRV doesn’t mean you’re fai
 
 Learn whether you’re tracking RMSSD or SDNN. Establish your baseline before making any decisions. Look at trends, not snapshots. And stop comparing yourself to anyone else including your own best days.
 
-Keep that baseline on the wrist you already wear. [Track your HRV on Apple Watch](/hrv-monitor-apple-watch/).
-
 Your heart tells a story in the spaces between beats. The number on the screen is just one word. You need the whole sentence.
+
+*A baseline only helps if you keep an eye on it. Harvee [tracks your HRV on Apple Watch](/hrv-monitor-apple-watch/).*

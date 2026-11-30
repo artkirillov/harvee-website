@@ -152,10 +152,10 @@ Instead of just showing stress level, it:
 
 The goal isn't stress elimination. It's understanding, so you can respond earlier, recover better, and avoid burnout without obsessing.
 
-When you want that kind of understanding on your own wrist, [track stress on the Apple Watch you already wear](/stress-tracking-apple-watch/).
-
 ## So… Which App Is Best?
 
 The honest answer: the one you'll actually keep using without feeling judged by it. Stress tracking should feel like having a thoughtful observer not a coach yelling from the sidelines, and definitely not a smoke alarm that goes off every time you climb stairs.
 
 Apple Watch gives you the raw signals. A good app helps you turn them into insight. A great one helps you turn insight into calm, practical decisions. And if it occasionally makes you laugh instead of panic? Even better.
+
+*For the pattern without another alarm, Harvee [tracks stress on the Apple Watch you already wear](/stress-tracking-apple-watch/).*
