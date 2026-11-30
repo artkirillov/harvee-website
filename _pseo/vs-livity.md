@@ -1,6 +1,6 @@
 ---
-title: "Livity Alternative for Apple Watch | Harvee"
-description: "Livity tracks stress. Harvee tracks what stress is doing to your recovery — with personal HRV baselines on Apple Watch."
+title: "Livity Alternatives: Free Apple Watch HRV"
+description: "Looking for Livity alternatives? Harvee is a free Apple Watch app that pairs stress with your own HRV baseline, so recovery is part of the picture."
 canonical_url: "https://harvee.app/vs/livity/"
 permalink: /vs/livity/
 axis: competitor
@@ -8,9 +8,11 @@ competitor: Livity
 deep_dive_headline: "Daily stress scores vs recovery-aware HRV baselines"
 objections_headline: "Questions people ask before switching"
 
-problem_headline: "Livity tracks stress. Harvee tracks what stress is doing to your recovery."
-problem_subheadline: "Knowing you're stressed is step one. Knowing whether your body is still recovering from last week's stress is step two."
+problem_headline: "Livity alternatives for Apple Watch"
+problem_subheadline: "Harvee is a free Livity alternative for Apple Watch. It shows whether stress is still sitting in your recovery, using the HRV your watch already records."
 problem_body: |
+  If you searched for Livity alternatives, or for Livity vs Harvee, start here. Harvee is free to download on iPhone and Apple Watch. A daily stress score tells you the load is high. Harvee adds your own HRV baseline, so you can see whether your body is catching up or still carrying last week.
+
   Livity and similar Apple Watch stress apps translate heart rate and HRV into a stress score you
   can check on your phone or wrist. That visibility matters — especially if you've never had language
   for what your body was doing during a difficult month.

@@ -28,12 +28,15 @@ related_posts: []
 
 ## Competitor comparisons
 
-- [Welltory alternative](/vs/welltory/) — How passive Apple Watch HRV trends compare to Welltory's camera measurement ritual.
+- [All comparisons](/vs/) — Harvee next to WHOOP, Bevel, Athlytic, Welltory, Livity, and the other HRV apps.
+- [Welltory alternatives](/vs/welltory/) — Free Apple Watch HRV patterns, without Welltory's camera measurement ritual.
+- [Livity alternatives](/vs/livity/) — Free on Apple Watch: stress plus your own HRV baseline, not only a daily score.
+- [WHOOP alternatives](/vs/whoop/) — Free Apple Watch recovery from HRV you already record. No second band.
+- [Bevel alternatives](/vs/bevel/) — A free stress and recovery read, next to Bevel's wider health coach.
+- [Athlytic alternatives](/vs/athlytic/) — Stress and recovery patterns, next to Athlytic's daily training target.
 - [HRV4Training alternative](/vs/hrv4training/) — Everyday stress insight without the athlete morning protocol.
 - [StressWatch alternative](/vs/stresswatch/) — Multi-week patterns behind real-time wrist stress scores.
-- [Livity alternative](/vs/livity/) — Recovery-aware HRV baselines beyond daily stress scoring.
 - [Elite HRV alternative](/vs/elite-hrv/) — No chest strap required: Apple Watch HRV for non-elite life.
-- [WHOOP alternative](/vs/whoop/) — One watch, no second subscription: recovery from data you already own.
 
 ## Apple Watch models
 

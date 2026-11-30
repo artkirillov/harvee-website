@@ -1,6 +1,6 @@
 ---
-title: "Welltory Alternative for Apple Watch | Harvee"
-description: "Welltory shows you your HRV score. Harvee shows you what it means over time. A comparison for Apple Watch users."
+title: "Welltory Alternatives: Free Apple Watch HRV"
+description: "Looking for Welltory alternatives? Harvee is free on Apple Watch and turns overnight HRV into stress and recovery patterns. No camera ritual."
 canonical_url: "https://harvee.app/vs/welltory/"
 permalink: /vs/welltory/
 axis: competitor
@@ -8,9 +8,11 @@ competitor: Welltory
 deep_dive_headline: "Welltory's camera protocol vs passive Apple Watch HRV"
 objections_headline: "Questions people ask before switching"
 
-problem_headline: "Welltory shows you your HRV score. Then what?"
-problem_subheadline: "A score without context is just a number. Here's what Apple Watch HRV tracking looks like when it actually helps you make decisions."
+problem_headline: "Welltory alternatives for Apple Watch"
+problem_subheadline: "Harvee is a free Welltory alternative for Apple Watch. It reads the HRV your watch already records and shows stress and recovery over days, without a fingertip camera."
 problem_body: |
+  If you searched for Welltory alternatives, or for Welltory vs Harvee, the difference is how the reading happens. Harvee is free to download. It uses overnight HRV from the Apple Watch you already wear, then shows whether stress is building or easing across days. Welltory's best-known method is a camera measurement you take on purpose.
+
   You open the app. You see a number. Maybe an energy score, a stress score, a focus score.
   You nod. You close the app. And by mid-afternoon you've forgotten what any of it meant.
 

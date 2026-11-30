@@ -335,6 +335,21 @@
             <p class="pseo-device-note">Requires Apple Watch Series 4 or later. iPhone required.</p>
         </section>
 
+        {% if page.axis == "competitor" %}
+        <section class="pseo-related" aria-labelledby="pseo-comparisons-headline">
+            <h2 id="pseo-comparisons-headline">All comparisons</h2>
+            <ul>
+                <li><a href="{{ '/vs/' | relative_url }}">Harvee vs other Apple Watch apps</a></li>
+                {% assign comparisons = site.pseo | where: "axis", "competitor" | sort: "competitor" %}
+                {% for guide in comparisons %}
+                {% if guide.url != page.url %}
+                <li><a href="{{ guide.url | relative_url }}">{{ guide.competitor | escape }} vs Harvee</a></li>
+                {% endif %}
+                {% endfor %}
+            </ul>
+        </section>
+        {% endif %}
+
         {% if page.related_posts %}
         <section class="pseo-related" aria-labelledby="pseo-related-headline">
             <h2 id="pseo-related-headline">Further reading</h2>
