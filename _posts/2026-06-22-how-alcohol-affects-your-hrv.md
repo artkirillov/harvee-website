@@ -10,6 +10,10 @@ canonical_url: "https://harvee.app/blog/how-alcohol-affects-your-hrv"
 tags: ["HRV", "Alcohol", "Recovery", "Sleep", "Stress", "Health Monitoring"]
 show_reading_time: true
 published: true
+related_pseo:
+  - "sleep-stress-apple-watch"
+  - "recovery-tracking-apple-watch"
+  - "hrv-monitor-apple-watch"
 ---
 
 Here's something that surprises almost everyone who starts tracking recovery: you can have a couple of drinks, fall asleep easily, sleep a full eight hours — and wake up to an HRV reading that looks like you ran a marathon the day before.
@@ -90,6 +94,8 @@ The goal here isn't a lecture. It's turning an invisible cost into a visible one
 Alcohol doesn't have to wreck your sleep for it to quietly tax your recovery. The mechanism is consistent and dose-dependent: parasympathetic activity drops, heart rate rises, HRV falls, REM gets fragmented — and it can linger into the next day or two.
 
 None of this means you can never have a drink. It means the cost isn't hidden anymore. Your body has been keeping the receipt all along. Now you can actually read it — and decide whether tonight's drink is worth tomorrow's number.
+
+This post is the mechanism. To see that overnight dip next to your own sleep, the how-to is [sleep and stress on Apple Watch](/sleep-stress-apple-watch/). The rebound question is [recovery tracking](/recovery-tracking-apple-watch/).
 
 *Harvee is not a medical device and isn't a substitute for professional medical advice. If you have concerns about alcohol or your heart health, talk to a clinician.*
 

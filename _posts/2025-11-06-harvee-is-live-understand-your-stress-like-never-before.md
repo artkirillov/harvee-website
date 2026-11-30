@@ -10,6 +10,9 @@ canonical_url: "https://harvee.app/blog/harvee-is-live-understand-your-stress-li
 tags: ["Harvee", "HRV", "Stress", "Health Monitoring", "Recovery", "Wearables", "Mental Health", "Burnout"]
 show_reading_time: true
 published: true
+related_pseo:
+  - "stress-tracking-apple-watch"
+  - "hrv-monitor-apple-watch"
 ---
 
 You know that feeling when everything seems fine… until it isn't?

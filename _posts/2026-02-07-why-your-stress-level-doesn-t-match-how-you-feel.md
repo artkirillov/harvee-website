@@ -9,6 +9,8 @@ image: "/images/2026-02-07.jpg"
 canonical_url: "https://harvee.app/blog/why-your-stress-level-doesn-t-match-how-you-feel"
 show_reading_time: true
 tags: ["Stress", "HRV", "Recovery", "Mind-Body", "Harvee"]
+related_pseo:
+  - "stress-tracking-apple-watch"
 ---
 
 You've just wrapped up a relaxing yoga session. You feel zen. Centered. Like you could narrate a nature documentary in a whisper-voice. You open Harvee, expecting a gold star for your inner peace, and wait, what? Your stress level is elevated?

@@ -9,6 +9,9 @@ image: "/images/2026-02-01.jpg"
 canonical_url: "https://harvee.app/blog/glossary-of-hrv-wearables-and-stress-tracking"
 show_reading_time: true
 tags: ["hrv basics", "stress"]
+related_pseo:
+  - "hrv-monitor-apple-watch"
+  - "stress-tracking-apple-watch"
 ---
 
 ## A

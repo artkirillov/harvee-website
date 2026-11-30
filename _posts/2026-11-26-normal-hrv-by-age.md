@@ -10,6 +10,8 @@ canonical_url: "https://harvee.app/blog/normal-hrv-by-age"
 tags: ["HRV", "Heart Rate Variability", "Normal HRV", "Baselines", "Apple Watch", "Recovery"]
 show_reading_time: true
 published: true
+related_pseo:
+  - "hrv-monitor-apple-watch"
 ---
 
 Here's a strange fact about normal HRV by age. In one large Dutch cohort, the top of the "normal" range for people in their late 50s sat above the *average* for people in their early 20s ([Tegegne et al., 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7734556/)).
@@ -84,6 +86,8 @@ Once you have a baseline, the shapes matter. Here are [the five HRV trend shapes
 ## Where does Harvee fit in?
 
 Harvee keeps your HRV next to your sleep, activity and mindfulness, so your own normal takes shape and you can see what moves it. No age-chart verdict. Just your patterns, and the clues behind them.
+
+Age ranges are this post. The monitoring routine on Apple Watch is the [HRV monitor guide](/hrv-monitor-apple-watch/).
 
 ---
 

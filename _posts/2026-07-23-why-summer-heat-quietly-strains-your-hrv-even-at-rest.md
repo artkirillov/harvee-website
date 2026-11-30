@@ -10,6 +10,10 @@ canonical_url: "https://harvee.app/blog/why-summer-heat-quietly-strains-your-hrv
 tags: ["HRV", "Heat", "Recovery", "Sleep", "Summer Wellness"]
 show_reading_time: true
 published: true
+related_pseo:
+  - "recovery-tracking-apple-watch"
+  - "hrv-monitor-apple-watch"
+  - "sleep-stress-apple-watch"
 ---
 
 Sit in a 35°C room for ten minutes. Don't exercise. Don't even move much. Just sit.

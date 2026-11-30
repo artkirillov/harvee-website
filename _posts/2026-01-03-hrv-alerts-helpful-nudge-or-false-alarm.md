@@ -9,6 +9,10 @@ image: "/images/2026-01-03.jpg"
 canonical_url: "https://harvee.app/blog/hrv-alerts-helpful-nudge-or-false-alarm"
 show_reading_time: true
 tags: ["HRV", "Stress", "Apple Watch", "Health Monitoring", "Mindfulness"]
+related_pseo:
+  - "hrv-monitor-apple-watch"
+  - "stress-tracking-apple-watch"
+  - "whoop"
 ---
 
 If your watch buzzes and tells you you're stressed… should you believe it? Or breathe anyway?

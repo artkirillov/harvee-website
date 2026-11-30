@@ -118,6 +118,8 @@ Harvee uses Apple Watch data to do the part your watch doesn't: translation. Ins
 
 The tone matters. Harvee is designed to be informative without being alarmist. Supportive without pretending stress is optional. Stress awareness should make life easier, not louder.
 
+This post explains the signals Apple Watch can and cannot show. The routine inside Harvee — Today, the heat maps, and what not to conclude — is [stress tracking on Apple Watch](/stress-tracking-apple-watch/).
+
 ## The Big Picture
 
 Tracking stress with Apple Watch isn't about finding a perfect number or staying "calm" all the time. It's about learning:

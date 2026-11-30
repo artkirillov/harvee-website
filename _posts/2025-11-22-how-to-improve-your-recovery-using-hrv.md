@@ -101,6 +101,8 @@ HRV won't turn you into a superhero. It won't fix bad life decisions or replace 
 
 Improve recovery by listening better, not by doing more. These five levers are where the listening turns into action.
 
+Seeing whether overnight HRV actually rebounded is a different job. That how-to is [recovery tracking on Apple Watch](/recovery-tracking-apple-watch/).
+
 ---
 
 *Curious what your body has been trying to tell you? Download Harvee to spot stress patterns, understand recovery, and make calmer day-to-day decisions.*

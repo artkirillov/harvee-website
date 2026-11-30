@@ -10,6 +10,9 @@ canonical_url: "https://harvee.app/blog/why-i-built-harvee-understanding-stress-
 tags: ["Harvee", "Burnout", "Stress", "HRV", "Health Monitoring", "Recovery", "Mental Health", "Personal Story"]
 show_reading_time: true
 published: true
+related_pseo:
+  - "burnout-prevention-apple-watch"
+  - "stress-tracking-apple-watch"
 ---
 
 I didn't set out to build a stress app. I set out to understand why my body was short-circuiting while my brain kept insisting everything was fine.

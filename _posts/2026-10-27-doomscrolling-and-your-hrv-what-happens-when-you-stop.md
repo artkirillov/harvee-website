@@ -10,6 +10,9 @@ canonical_url: "https://harvee.app/blog/doomscrolling-and-your-hrv-what-happens-
 tags: ["HRV", "Doomscrolling", "Screen Time", "Nervous System", "Stress"]
 show_reading_time: true
 published: true
+related_pseo:
+  - "stress-tracking-apple-watch"
+  - "sleep-stress-apple-watch"
 ---
 
 Doomscrolling has a reputation as a villain for your nervous system. So here's an experiment that should have proved it.

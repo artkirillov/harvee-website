@@ -88,6 +88,8 @@ Eight hours isn't a guarantee. It's an invitation — for your hormones, heart, 
 
 If you're tired after eight hours, your body is giving you feedback. The question is whether the issue is quality, timing, accumulated debt, stress, or something else entirely. Once you know which, you can work with it — one good night at a time.
 
+Why the hours can fail is this post. How to put sleep duration next to overnight HRV in Harvee is [sleep and stress on Apple Watch](/sleep-stress-apple-watch/).
+
 ---
 
 *Curious what your body has been trying to tell you? Download Harvee to spot stress patterns, understand recovery, and make calmer day-to-day decisions.*

@@ -9,6 +9,10 @@ image: "/images/2025-11-29.jpg"
 canonical_url: "https://harvee.app/blog/5-habits-that-quiet-your-nervous-system"
 show_reading_time: true
 tags: ["Nervous System", "Stress", "HRV", "Sleep", "Mindfulness", "Recovery", "Health"]
+related_pseo:
+  - "stress-tracking-apple-watch"
+  - "recovery-tracking-apple-watch"
+  - "sleep-stress-apple-watch"
 ---
 
 Your nervous system doesn't announce stress with a siren. It whispers — a slightly elevated heart rate, shallower sleep, less patience for small inconveniences. Most of us push through until the body files a formal complaint.

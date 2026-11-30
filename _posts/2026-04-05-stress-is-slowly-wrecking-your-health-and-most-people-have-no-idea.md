@@ -9,6 +9,9 @@ image: "/images/2026-04-05.jpg"
 canonical_url: "https://harvee.app/blog/stress-is-slowly-wrecking-your-health-and-most-people-have-no-idea"
 show_reading_time: true
 tags: ["Stress", "HRV", "Recovery", "Health", "Harvee"]
+related_pseo:
+  - "stress-tracking-apple-watch"
+  - "sleep-stress-apple-watch"
 ---
 
 In 1936, a Hungarian endocrinologist named Hans Selye accidentally helped define what we now call the biological stress response.

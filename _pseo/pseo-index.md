@@ -1,6 +1,6 @@
 ---
 title: "Harvee Guides for Apple Watch | Stress, HRV & Recovery"
-description: "Guides for Apple Watch stress tracking, HRV monitoring, burnout prevention, device setup, and app comparisons — from the team behind Harvee."
+description: "Guides for Apple Watch stress tracking, HRV monitoring, burnout risk signals, device setup, and app comparisons — from the team behind Harvee."
 canonical_url: "https://harvee.app/guides/"
 permalink: /guides/
 layout: pseo
@@ -11,8 +11,8 @@ problem_headline: "Harvee guides for Apple Watch"
 problem_subheadline: "Stress, HRV, recovery, and honest comparisons — written for people who wear Apple Watch daily and want their health data to mean something."
 problem_body: |
   Your Apple Watch collects HRV, sleep, and heart rate every night. These guides explain how to read that
-  data — whether you're comparing stress apps, setting up a specific watch model, or trying to spot burnout
-  before it lands. Each page is written for a real question people search for, not a keyword spreadsheet.
+  data — whether you're comparing stress apps, setting up a specific watch model, or watching a strain
+  pattern through a hard season. Each page is written for a real question people search for, not a keyword spreadsheet.
 
 profile_bullets: []
 profile_exclusions: []
@@ -57,9 +57,9 @@ related_posts: []
 
 ## Use cases
 
-- [Stress tracking on Apple Watch](/stress-tracking-apple-watch/) — See stress patterns, not just heart rate spikes.
-- [HRV monitor for Apple Watch](/hrv-monitor-apple-watch/) — Personal baselines for the HRV numbers in Health.
-- [Burnout prevention](/burnout-prevention-apple-watch/) — Read HRV decline weeks before you hit the wall.
-- [Recovery tracking](/recovery-tracking-apple-watch/) — Know when your body absorbed training — or didn't.
-- [Sleep and stress](/sleep-stress-apple-watch/) — What overnight HRV reveals that sleep duration hides.
-- [Overtraining detection](/overtraining-apple-watch/) — Catch HRV suppression before injury forces the break.
+- [Stress tracking on Apple Watch](/stress-tracking-apple-watch/) — How to track stress from HRV, heart rate, and sleep in Harvee.
+- [HRV monitor for Apple Watch](/hrv-monitor-apple-watch/) — How to follow the HRV samples in Health against your own baseline.
+- [Burnout risk signals](/burnout-prevention-apple-watch/) — How to watch a sliding HRV and sleep pattern. Not a prevention tool.
+- [Recovery tracking](/recovery-tracking-apple-watch/) — How to see whether overnight HRV rebounded after hard days.
+- [Sleep and stress](/sleep-stress-apple-watch/) — How to read sleep duration and overnight HRV together.
+- [Training strain](/overtraining-apple-watch/) — How to watch a training block that does not rebound. Not overtraining detection.

@@ -9,6 +9,9 @@ image: "/images/2026-01-24.jpg"
 canonical_url: "https://harvee.app/blog/i-tracked-my-stress-for-90-days"
 show_reading_time: true
 tags: ["hrv", "stress tracking", "recovery", "self-experimentation", "data-driven health", "stress management", "heart rate variability", "wellness"]
+related_pseo:
+  - "stress-tracking-apple-watch"
+  - "hrv-monitor-apple-watch"
 ---
 
 I didn't start tracking my stress because I was burned out. That's important. I wasn't collapsing, snapping at everyone, or fantasizing about quitting my job to raise goats. I felt mostly fine. A bit tired, sure. A bit busy. But isn't everyone?
