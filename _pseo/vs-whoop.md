@@ -1,6 +1,6 @@
 ---
-title: "WHOOP Alternative for Apple Watch | Harvee"
-description: "WHOOP costs monthly and needs a second device. Your Apple Watch already has the HRV data Harvee turns into stress and recovery insight."
+title: "WHOOP Alternatives: Free Apple Watch HRV"
+description: "Looking for WHOOP alternatives? Harvee is free on Apple Watch and reads overnight HRV for stress and recovery. No second band or membership."
 canonical_url: "https://harvee.app/vs/whoop/"
 permalink: /vs/whoop/
 axis: competitor
@@ -8,14 +8,13 @@ competitor: WHOOP
 deep_dive_headline: "WHOOP vs Apple Watch HRV — what you're actually comparing"
 objections_headline: "Questions people ask before switching"
 
-problem_headline: "Whoop costs £30/month and requires a second device. Your Apple Watch already has the data."
-problem_subheadline: "Recovery scores are useful. So is not wearing two devices and paying for data your watch already collects."
+problem_headline: "WHOOP alternatives for Apple Watch"
+problem_subheadline: "Harvee is a free WHOOP alternative if you already wear Apple Watch. It reads overnight HRV for stress and recovery, with no second band and no WHOOP membership."
 problem_body: |
+  If you searched for WHOOP alternatives, or for WHOOP vs Harvee, the split is the hardware. Harvee is free to download and reads the Apple Watch you already wear. WHOOP is a membership that includes its own band. On WHOOP's US membership page, checked 30 November 2026, WHOOP One is shown at $199 a year, alongside a limited-time price. Prices move, and Apple sets what you pay for Harvee.
+
   WHOOP built a category: strap-based HRV, sleep staging, strain scores, and a recovery number that
   tells you how hard to push today. For people who live inside that ecosystem, it's coherent and polished.
-
-  The tradeoffs are structural. A monthly subscription. A second device on your wrist or bicep.
-  A data silo that doesn't always play nicely with the Apple Watch you already wear for everything else.
 
   Apple Watch Series 4 and later records HRV during sleep, tracks heart rate and activity, and syncs
   to Health. That is not a worse sensor array for everyone — it's a different business model. You paid
@@ -24,12 +23,13 @@ problem_body: |
 profile_bullets:
   - "You wear your Apple Watch daily and want recovery insight without a second wearable"
   - "You've been using WHOOP and are evaluating whether Apple Watch-native tracking covers your needs"
-  - "You want stress and HRV trends without another monthly hardware subscription"
+  - "You want stress and HRV trends without a second device or a WHOOP membership"
   - "You prefer keeping health data in Apple's ecosystem rather than a third-party strap platform"
 
 profile_exclusions:
   - "You don't own an Apple Watch. Harvee requires Apple Watch Series 4 or later."
   - "You want WHOOP's social teams, strain league, and bicep-strap form factor. Harvee does not replicate that community layer."
+  - "You want WHOOP Life features such as an ECG or blood pressure insights. Harvee does not offer those."
 
 solution_intro: "Harvee reads HRV, sleep, and activity from your Apple Watch via HealthKit — personal baselines, stress trends, and recovery guidance without a second device or WHOOP membership."
 
@@ -101,7 +101,7 @@ related_posts:
 
 WHOOP and Harvee both try to answer whether your body can handle today's load. They diverge on hardware, data path, and what "recovery" looks like on screen.
 
-WHOOP optimises for a dedicated strap: continuous HRV, strain score, sleep staging, recovery percentage, community features. You pay monthly for hardware access and cloud interpretation. The workflow is polished if you're all-in on the ecosystem.
+WHOOP optimises for a dedicated strap: continuous HRV, strain score, sleep staging, recovery percentage, community features. The membership includes the band and the interpretation. On the US page, checked 30 November 2026, WHOOP One is shown at $199 a year, alongside a limited-time price. The workflow is polished if you're all-in on the ecosystem.
 
 Harvee optimises for the Apple Watch already on your wrist: passive overnight HRV via HealthKit, personal baselines, stress-recovery trends across weeks. No second device. Today and Playbook free; Harvee+ for deep Patterns.
 
