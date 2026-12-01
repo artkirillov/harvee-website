@@ -7,11 +7,15 @@
     --pseo-ink: #1d1d1f;
     --pseo-body: #1d1d1f;
     --pseo-soft: #3a3a3c;
-    --pseo-bg: #f5f5f7;
+    --pseo-bg: #f7f7f9;
     --pseo-card: #ffffff;
-    --pseo-line: rgba(0, 0, 0, 0.1);
+    --pseo-line: rgba(0, 0, 0, 0.09);
     --pseo-link: #0057b8;
     --pseo-wrap: 1080px;
+    --pseo-readable: 68ch;
+    --pseo-section-space: clamp(2.75rem, 6vw, 5rem);
+    --pseo-radius: 18px;
+    --pseo-shadow: 0 12px 30px rgba(29, 29, 31, 0.05);
 }
 
 body.page-pseo {
@@ -59,7 +63,7 @@ body.page-pseo {
 }
 
 .pseo-block {
-    padding: 12px 0 36px;
+    padding: var(--pseo-section-space) 0 0;
 }
 
 .pseo-block-title {
@@ -69,7 +73,7 @@ body.page-pseo {
     font-weight: 700;
     color: var(--pseo-ink);
     max-width: 22em;
-    margin: 0 0 0.7rem;
+    margin: 0 0 1rem;
     text-wrap: balance;
 }
 
@@ -89,13 +93,13 @@ body.page-pseo {
 .pseo-device,
 .pseo-table-source {
     color: var(--pseo-body);
-    max-width: 68ch;
+    max-width: var(--pseo-readable);
 }
 
 .pseo-lede {
     font-size: 1.125rem;
     line-height: 1.5;
-    margin: 0 0 1.1rem;
+    margin: 0 0 1.35rem;
 }
 
 .pseo-note,
@@ -223,7 +227,7 @@ body.page-pseo {
 
 /* Breadcrumbs */
 .pseo-crumbs {
-    padding: 14px 0 0;
+    padding: 20px 0 0;
 }
 
 .pseo-crumbs ol {
@@ -259,7 +263,7 @@ body.page-pseo {
 
 /* Hero */
 .pseo-hero {
-    padding: 18px 0 28px;
+    padding: clamp(2.5rem, 6vw, 5.75rem) 0 clamp(2.5rem, 6vw, 5rem);
     background:
         radial-gradient(900px 420px at 100% 0%, rgba(109, 118, 230, 0.18), transparent 60%),
         radial-gradient(720px 380px at 0% 10%, rgba(138, 196, 0, 0.16), transparent 55%),
@@ -269,7 +273,7 @@ body.page-pseo {
 .pseo-hero-grid {
     display: grid;
     grid-template-columns: minmax(0, 1.2fr) minmax(220px, 0.7fr);
-    gap: 36px;
+    gap: clamp(3rem, 7vw, 7rem);
     align-items: center;
 }
 
@@ -278,13 +282,13 @@ body.page-pseo {
     height: 48px;
     border-radius: 12px;
     display: block;
-    margin-bottom: 12px;
+    margin-bottom: 18px;
 }
 
 .pseo-kicker {
     display: inline-flex;
     align-items: center;
-    margin: 0 0 12px;
+    margin: 0 0 18px;
     padding: 4px 10px;
     border-radius: 999px;
     background:
@@ -305,7 +309,7 @@ body.page-pseo {
     font-weight: 700;
     color: var(--pseo-ink);
     max-width: 16em;
-    margin: 0 0 0.45em;
+    margin: 0 0 0.55em;
     text-wrap: balance;
 }
 
@@ -324,8 +328,8 @@ body.page-pseo {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 6px;
-    margin-top: 4px;
+    gap: 8px;
+    margin-top: 10px;
 }
 
 .pseo-badge {
@@ -350,7 +354,7 @@ body.page-pseo {
     flex-wrap: wrap;
     gap: 8px;
     list-style: none;
-    padding: 14px 0 0;
+    padding: 20px 0 0;
     margin: 0;
     max-width: 42rem;
 }
@@ -369,23 +373,25 @@ body.page-pseo {
 .pseo-hero-visual {
     display: flex;
     justify-content: center;
+    align-self: stretch;
+    align-items: center;
 }
 
 .pseo-hero-visual img {
-    width: min(300px, 100%);
+    width: min(320px, 100%);
     height: auto;
     object-fit: contain;
-    filter: drop-shadow(0 18px 40px rgba(29, 29, 31, 0.16));
+    filter: drop-shadow(0 24px 44px rgba(29, 29, 31, 0.18));
 }
 
 /* Short answer, choices, table */
 .pseo-answer {
-    max-width: 68ch;
+    max-width: var(--pseo-readable);
     position: relative;
     background: #fff;
-    border-radius: 16px;
-    padding: 18px 20px 18px 22px;
-    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+    border-radius: var(--pseo-radius);
+    padding: 22px 24px 22px 27px;
+    box-shadow: var(--pseo-shadow);
 }
 
 .pseo-answer::before {
@@ -404,11 +410,11 @@ body.page-pseo {
     font-size: 1.05rem;
     line-height: 1.55;
     color: var(--pseo-body);
-    max-width: 68ch;
+    max-width: var(--pseo-readable);
 }
 
 .pseo-facts {
-    max-width: 68ch;
+    max-width: var(--pseo-readable);
 }
 
 .pseo-facts dl {
@@ -420,8 +426,9 @@ body.page-pseo {
 .pseo-fact {
     background: #fff;
     border: 1px solid var(--pseo-line);
-    border-radius: 16px;
-    padding: 14px 16px;
+    border-radius: var(--pseo-radius);
+    padding: 18px 20px;
+    box-shadow: var(--pseo-shadow);
 }
 
 .pseo-fact dt {
@@ -443,15 +450,16 @@ body.page-pseo {
 .pseo-choices {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 12px;
+    gap: 16px;
 }
 
 .pseo-choice {
     background: #fff;
-    border-radius: 16px;
-    padding: 18px 18px 8px;
+    border-radius: var(--pseo-radius);
+    padding: 22px 22px 12px;
     border: 1px solid var(--pseo-line);
     border-top: 4px solid var(--pseo-lime);
+    box-shadow: var(--pseo-shadow);
 }
 
 .pseo-choice-stay {
@@ -483,17 +491,18 @@ body.page-pseo {
     width: 100%;
     border-collapse: collapse;
     background: #fff;
-    border-radius: 16px;
+    border-radius: var(--pseo-radius);
     overflow: hidden;
     font-size: 0.95rem;
-    line-height: 1.45;
+    line-height: 1.5;
+    box-shadow: var(--pseo-shadow);
 }
 
 .pseo-comparison-table th,
 .pseo-comparison-table td {
     text-align: left;
     vertical-align: top;
-    padding: 14px 16px;
+    padding: 17px 20px;
     border-bottom: 1px solid var(--pseo-line);
     color: var(--pseo-body);
 }
@@ -532,8 +541,8 @@ body.page-pseo {
 }
 
 .pseo-prose p {
-    margin: 0 0 0.95rem;
-    max-width: 68ch;
+    margin: 0 0 1.25rem;
+    max-width: var(--pseo-readable);
 }
 
 .pseo-prose h2,
@@ -546,19 +555,19 @@ body.page-pseo {
 
 .pseo-prose h2 {
     font-size: 1.45rem;
-    margin: 1.6rem 0 0.55rem;
+    margin: 2.25rem 0 0.75rem;
 }
 
 .pseo-prose h3 {
     font-size: 1.15rem;
-    margin: 1.3rem 0 0.4rem;
+    margin: 1.75rem 0 0.55rem;
 }
 
 .pseo-prose ul,
 .pseo-prose ol {
     margin: 0 0 1rem;
     padding-left: 1.25rem;
-    max-width: 68ch;
+    max-width: var(--pseo-readable);
 }
 
 .pseo-prose li + li {
@@ -573,11 +582,11 @@ body.page-pseo {
     margin: 0 0 1rem;
     padding-left: 1rem;
     border-left: 3px solid var(--pseo-indigo);
-    max-width: 68ch;
+    max-width: var(--pseo-readable);
 }
 
 .pseo-list {
-    max-width: 68ch;
+    max-width: var(--pseo-readable);
     margin: 0;
     padding-left: 1.2rem;
 }
@@ -637,8 +646,9 @@ body.page-pseo {
 .pseo-feature {
     background: #fff;
     border: 1px solid var(--pseo-line);
-    border-radius: 16px;
-    padding: 16px 16px 14px;
+    border-radius: var(--pseo-radius);
+    padding: 20px 20px 18px;
+    box-shadow: var(--pseo-shadow);
 }
 
 .pseo-feature h3 {
@@ -655,11 +665,12 @@ body.page-pseo {
 }
 
 .pseo-trigger {
-    max-width: 68ch;
+    max-width: var(--pseo-readable);
     background: #fff;
-    border-radius: 16px;
-    padding: 16px 18px;
+    border-radius: var(--pseo-radius);
+    padding: 20px 22px;
     border-left: 4px solid var(--pseo-indigo);
+    box-shadow: var(--pseo-shadow);
 }
 
 .pseo-trigger p {
@@ -670,7 +681,7 @@ body.page-pseo {
 
 /* FAQ */
 .pseo-faq {
-    max-width: 68ch;
+    max-width: var(--pseo-readable);
     border-top: 1px solid var(--pseo-line);
 }
 
@@ -682,7 +693,7 @@ body.page-pseo {
     cursor: pointer;
     font-weight: 600;
     color: var(--pseo-ink);
-    padding: 14px 28px 14px 0;
+    padding: 18px 34px 18px 0;
     line-height: 1.4;
     list-style: none;
     position: relative;
@@ -710,12 +721,12 @@ body.page-pseo {
 }
 
 .pseo-faq-answer {
-    padding: 0 0 16px;
+    padding: 0 0 20px;
 }
 
 .pseo-faq-answer p {
     margin: 0;
-    max-width: 68ch;
+    max-width: var(--pseo-readable);
     color: var(--pseo-body);
     line-height: 1.6;
 }
@@ -724,15 +735,16 @@ body.page-pseo {
 .pseo-quotes {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-    gap: 12px;
-    margin-top: 12px;
+    gap: 16px;
+    margin-top: 18px;
 }
 
 .pseo-quote {
     background: #fff;
     border: 1px solid var(--pseo-line);
-    border-radius: 16px;
-    padding: 16px;
+    border-radius: var(--pseo-radius);
+    padding: 20px;
+    box-shadow: var(--pseo-shadow);
     display: flex;
     flex-direction: column;
     gap: 10px;
@@ -760,8 +772,8 @@ body.page-pseo {
 
 /* Closing CTA */
 .pseo-close {
-    margin-top: 12px;
-    padding: 48px 0 56px;
+    margin-top: var(--pseo-section-space);
+    padding: clamp(3.5rem, 8vw, 6rem) 0 clamp(4rem, 8vw, 6.5rem);
     background:
         radial-gradient(700px 280px at 0% 0%, rgba(138, 196, 0, 0.2), transparent 60%),
         radial-gradient(700px 280px at 100% 100%, rgba(109, 118, 230, 0.2), transparent 60%),
@@ -777,7 +789,7 @@ body.page-pseo {
 /* Related + index cards */
 .pseo-related h2 {
     font-size: 1.25rem;
-    margin: 0 0 0.7rem;
+    margin: 0 0 1rem;
 }
 
 .pseo-related ul {
@@ -786,11 +798,13 @@ body.page-pseo {
     margin: 0;
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-    gap: 8px 18px;
+    gap: 12px 20px;
 }
 
 .pseo-related li {
     margin: 0;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--pseo-line);
 }
 
 .pseo-related a {
@@ -803,8 +817,8 @@ body.page-pseo {
 }
 
 .pseo-index-content > p {
-    max-width: 68ch;
-    margin: 0 0 0.9rem;
+    max-width: var(--pseo-readable);
+    margin: 0 0 1.25rem;
     line-height: 1.6;
     color: var(--pseo-body);
 }
@@ -813,7 +827,7 @@ body.page-pseo {
     font-size: 1.35rem;
     letter-spacing: -0.02em;
     margin: 1.6rem 0 0.75rem;
-    max-width: 68ch;
+    max-width: var(--pseo-readable);
 }
 
 .pseo-index-content ul {
@@ -822,15 +836,16 @@ body.page-pseo {
     margin: 0 0 8px;
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-    gap: 12px;
+    gap: 16px;
 }
 
 .pseo-index-content li {
     margin: 0;
     background: #fff;
     border: 1px solid var(--pseo-line);
-    border-radius: 16px;
-    padding: 16px 16px 14px;
+    border-radius: var(--pseo-radius);
+    padding: 20px 20px 18px;
+    box-shadow: var(--pseo-shadow);
     line-height: 1.45;
     color: var(--pseo-body);
 }
@@ -974,9 +989,10 @@ body.page-pseo {
     .pseo-comparison-table tr {
         background: #fff;
         border: 1px solid var(--pseo-line);
-        border-radius: 16px;
-        margin: 0 0 12px;
-        padding: 12px 14px 14px;
+        border-radius: var(--pseo-radius);
+        margin: 0 0 18px;
+        padding: 18px 18px 20px;
+        box-shadow: var(--pseo-shadow);
     }
 
     .pseo-comparison-table tbody th,
