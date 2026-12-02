@@ -126,7 +126,6 @@
         <div class="pseo-block pseo-index-content">
             {{ content }}
         </div>
-        {% include pseo-close.html %}
         {% else %}
 
         {% assign choose_count = page.choose_harvee_if | size %}
@@ -363,8 +362,6 @@
             <p>Harvee compares your readings against rolling 7-day and 4-week baselines — so the first week establishes context, and the second week starts to show direction. If it's not useful, delete the app. Subscriptions and refunds are handled entirely through Apple; you can request a refund via Apple Support if needed.</p>
             {% endif %}
         </section>
-
-        {% include pseo-close.html %}
 
         {% if page.axis == "competitor" %}
         <section class="pseo-block pseo-related" aria-labelledby="pseo-comparisons-headline">
