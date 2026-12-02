@@ -2698,22 +2698,107 @@ html.ie .section-hero .wrapper {
 }
 
 .home-awards {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    list-style: none;
-    margin: 28px 0 8px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin: 32px 0 8px;
     padding: 0;
 }
 
-.home-awards li {
+.home-award {
+    position: relative;
+    display: flex;
+    min-height: 208px;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
     background: #fff;
-    border: 1px solid rgba(0, 0, 0, 0.08);
-    border-radius: 980px;
-    padding: 8px 14px;
-    font-size: 14px;
-    line-height: 1.3;
-    color: #6e6e73;
+    border: 1px solid rgba(0, 0, 0, 0.07);
+    border-radius: 24px;
+    color: #1d1d1f;
+    isolation: isolate;
+}
+
+.home-award-copy {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.home-award-copy h3,
+.home-award-copy p {
+    margin: 0;
+}
+
+.home-award-copy h3 {
+    font-size: clamp(17px, 1.45vw, 22px);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+}
+
+.home-award-copy p {
+    font-size: 16px;
+    line-height: 1.35;
+}
+
+.home-award-copy p:last-child {
+    font-size: 17px;
+}
+
+.home-award-apple {
+    width: 42px;
+    height: 48px;
+    margin-bottom: 12px;
+    fill: #1d1d1f;
+}
+
+.home-award-laurel {
+    position: absolute;
+    z-index: 0;
+    left: 3%;
+    width: 27%;
+    height: 82%;
+    color: #4656c8;
+}
+
+.home-award-laurel-right {
+    right: 3%;
+    left: auto;
+    transform: scaleX(-1);
+}
+
+.home-award-rating {
+    flex-direction: column;
+    gap: 10px;
+}
+
+.home-award-rating .home-award-copy strong {
+    font-size: clamp(48px, 4.5vw, 72px);
+    font-weight: 400;
+    letter-spacing: -0.07em;
+    line-height: 0.95;
+}
+
+.home-award-rating .home-award-copy h3 {
+    margin-top: 12px;
+    font-size: clamp(18px, 1.7vw, 25px);
+}
+
+.home-award-stars {
+    width: min(62%, 160px);
+    height: auto;
+    fill: #f28a2e;
+}
+
+.home-award-defs {
+    position: absolute;
+    width: 0;
+    height: 0;
+    overflow: hidden;
 }
 
 .home-explore-grid {
@@ -2786,6 +2871,14 @@ html.ie .section-hero .wrapper {
     .home-explore-grid {
         grid-template-columns: 1fr 1fr;
         gap: 24px 20px;
+    }
+
+    .home-awards {
+        grid-template-columns: 1fr;
+    }
+
+    .home-award {
+        min-height: 190px;
     }
 
     .not-found {

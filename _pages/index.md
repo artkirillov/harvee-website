@@ -12,12 +12,7 @@ canonical_url: "https://harvee.app/"
         <h1 class="typography-headline">When you understand your body, you stop guessing.</h1>
         <div class="wrapper">
             <p class="typography-intro-elevated">Harvee reads patterns in your Apple Watch data and translates them into plain-language insights. See when stress is building, understand what is driving it, and get practical next steps for sleep, movement, recovery, and calmer days.</p>
-            <ul class="home-awards" aria-label="Recognition">
-                {% for award in site.app_awards %}
-                <li>{{ award }}</li>
-                {% endfor %}
-                <li>{{ site.app_store_rating_value }} stars on the App Store{% if site.app_store_rating_count != blank %} · {{ site.app_store_rating_count }} ratings{% endif %}</li>
-            </ul>
+            {% include home-recognition.html %}
             <picture>
                 <source media="(max-width: 800px)" srcset="{{ '/images/main-small.webp' | relative_url }}" />
                 <source srcset="{{ '/images/main-large.webp' | relative_url }}" />
