@@ -12,6 +12,12 @@ canonical_url: "https://harvee.app/"
         <h1 class="typography-headline">When you understand your body, you stop guessing.</h1>
         <div class="wrapper">
             <p class="typography-intro-elevated">Harvee reads patterns in your Apple Watch data and translates them into plain-language insights. See when stress is building, understand what is driving it, and get practical next steps for sleep, movement, recovery, and calmer days.</p>
+            <ul class="home-awards" aria-label="Recognition">
+                {% for award in site.app_awards %}
+                <li>{{ award }}</li>
+                {% endfor %}
+                <li>{{ site.app_store_rating_value }} stars on the App Store{% if site.app_store_rating_count != blank %} · {{ site.app_store_rating_count }} ratings{% endif %}</li>
+            </ul>
             <picture>
                 <source media="(max-width: 800px)" srcset="{{ '/images/main-small.webp' | relative_url }}" />
                 <source srcset="{{ '/images/main-large.webp' | relative_url }}" />
@@ -61,54 +67,6 @@ canonical_url: "https://harvee.app/"
         </div>
         <div class="row-item large-5 small-12 large-offset-2 small-offset-0">
             <img class="image-example" src="{{ '/images/example-05.webp' | relative_url }}" alt="Harvee trends and patterns interface" width="500" height="1021" loading="lazy" decoding="async">
-        </div>
-    </div>
-</section>
-<section class="section home-explore" aria-labelledby="home-explore-heading">
-    <div class="section-content">
-        <h2 id="home-explore-heading" class="typography-headline">Find the page that matches your question</h2>
-        <p class="typography-intro intro">Guides for stress and recovery, honest comparisons, and the Apple Watch you already wear.</p>
-        <ul class="home-awards" aria-label="Recognition">
-            {% for award in site.app_awards %}
-            <li>{{ award }}</li>
-            {% endfor %}
-            <li>{{ site.app_store_rating_value }} stars on the App Store{% if site.app_store_rating_count != blank %} · {{ site.app_store_rating_count }} ratings{% endif %}</li>
-        </ul>
-        <div class="home-explore-grid">
-            <div>
-                <h3>Guides</h3>
-                <ul>
-                    <li><a href="{{ '/guides/' | relative_url }}">All Apple Watch guides</a></li>
-                </ul>
-            </div>
-            <div>
-                <h3>Comparisons</h3>
-                <ul>
-                    <li><a href="{{ '/vs/' | relative_url }}">Harvee vs other apps</a></li>
-                    <li><a href="{{ '/vs/whoop/' | relative_url }}">Harvee vs WHOOP</a></li>
-                    <li><a href="{{ '/vs/welltory/' | relative_url }}">Harvee vs Welltory</a></li>
-                    <li><a href="{{ '/vs/bevel/' | relative_url }}">Harvee vs Bevel</a></li>
-                </ul>
-            </div>
-            <div>
-                <h3>Use cases</h3>
-                <ul>
-                    <li><a href="{{ '/stress-tracking-apple-watch/' | relative_url }}">Stress tracking</a></li>
-                    <li><a href="{{ '/hrv-monitor-apple-watch/' | relative_url }}">HRV monitor</a></li>
-                    <li><a href="{{ '/burnout-prevention-apple-watch/' | relative_url }}">Burnout prevention</a></li>
-                    <li><a href="{{ '/recovery-tracking-apple-watch/' | relative_url }}">Recovery tracking</a></li>
-                    <li><a href="{{ '/sleep-stress-apple-watch/' | relative_url }}">Sleep and stress</a></li>
-                </ul>
-            </div>
-            <div>
-                <h3>Newest watches</h3>
-                <ul>
-                    <li><a href="{{ '/apple-watch-series-12/' | relative_url }}">Apple Watch Series 12</a></li>
-                    <li><a href="{{ '/apple-watch-ultra-4/' | relative_url }}">Apple Watch Ultra 4</a></li>
-                    <li><a href="{{ '/apple-watch-se-3/' | relative_url }}">Apple Watch SE 3</a></li>
-                    <li><a href="{{ '/watchos-27/' | relative_url }}">watchOS 27</a></li>
-                </ul>
-            </div>
         </div>
     </div>
 </section>
