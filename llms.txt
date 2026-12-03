@@ -28,6 +28,57 @@ Most stress apps show you a number. Harvee shows you the story behind it. Your A
 
 ---
 
+## Guides and comparisons
+
+Guides and comparisons for Apple Watch stress, HRV, and recovery. Harvee is a wellness app, not a medical device, and doesn't diagnose or treat any condition.
+
+### Hubs
+
+- [Harvee Guides for Apple Watch | Stress, HRV & Recovery](https://harvee.app/guides/): These guides answer specific questions about Apple Watch stress, HRV, and recovery with Harvee, which is free to download for iPhone and Apple Watch, with an optional Harvee+ subscription.
+- [Compare Apple Watch Stress Apps | Harvee](https://harvee.app/vs/): Harvee is a free iPhone and Apple Watch app that reads HRV the watch already records and shows stress and recovery over days, and these pages compare it with WHOOP, Bevel, Athlytic, Welltory, Livity, and other HRV apps, using prices and features checked on November 30, 2026.
+
+### Comparisons
+
+- [Welltory Alternatives: Free Apple Watch HRV](https://harvee.app/vs/welltory/): Harvee can be a Welltory alternative if you want stress and recovery from the HRV your Apple Watch already records, without a camera measurement, and it is free to download, with an optional Harvee+ subscription.
+- [Livity Alternatives: Free Apple Watch HRV](https://harvee.app/vs/livity/): Harvee is a free Apple Watch alternative to Livity if you want stress and recovery against your own HRV baseline, rather than a set of daily scores, and both apps can read Apple Watch data.
+- [WHOOP Alternatives: Free Apple Watch HRV](https://harvee.app/vs/whoop/): Harvee is a free alternative to a WHOOP membership if you already wear Apple Watch and do not want a second band; it reads HRV from Apple Health and shows stress and recovery over days, and it does not include WHOOP's Strain score.
+- [Bevel Alternatives: Free Apple Watch Stress](https://harvee.app/vs/bevel/): Harvee is a free, narrower alternative to Bevel for stress and recovery from Apple Watch HRV, without Bevel's food log or training plans, and Bevel Pro is $14.99 a month or $99.99 a year.
+- [Athlytic Alternatives: Free Apple Watch HRV](https://harvee.app/vs/athlytic/): Harvee is a free alternative to Athlytic if the question is stress and recovery across days, not a daily training target, and Athlytic Pro is $4.99 a month or $29.99 a year and turns overnight HRV into a recovery read and an exertion target.
+- [Elite HRV Alternative for Apple Watch | Harvee](https://harvee.app/vs/elite-hrv/): Harvee is a free Apple Watch alternative to Elite HRV if you do not want a chest-strap morning reading; Elite HRV's help pages say Apple Watch is not supported yet, and Harvee reads HRV from Apple Health.
+- [HRV4Training Alternative for Apple Watch | Harvee](https://harvee.app/vs/hrv4training/): Harvee is a free alternative to HRV4Training if you want everyday stress and recovery from Apple Watch HRV without a one-minute morning measurement, and HRV4Training is a paid iPhone app built around a camera or chest-strap reading.
+- [StressWatch Alternative for Apple Watch | Harvee](https://harvee.app/vs/stresswatch/): Harvee is a free alternative to StressWatch if you want the pattern across weeks, not only a stress reading in the moment, and both apps use Apple Watch heart data from Apple Health.
+
+### Apple Watch models
+
+- [Apple Watch Series 12 HRV & Readiness | Harvee](https://harvee.app/apple-watch-series-12/): Apple Watch Series 12 measures HRV as often as every five minutes and shows Recovery HRV plus a 0-10 readiness score, and Harvee reads that HRV from Apple Health for a longer stress and recovery pattern without replacing readiness.
+- [Apple Watch Ultra 4 HRV & Readiness | Harvee](https://harvee.app/apple-watch-ultra-4/): Apple Watch Ultra 4 measures HRV as often as every five minutes, shows Recovery HRV, and adds a 0-10 readiness score, with up to 50 hours of battery; Harvee reads the HRV in Apple Health across weeks, and readiness stays Apple's daily score.
+- [Apple Watch Series 11 HRV & Stress Tracking | Harvee](https://harvee.app/apple-watch-series-11/): Apple Watch Series 11 records heart rate with its optical sensor, without higher-frequency HRV, Recovery HRV, or readiness, which are on Series 12 and Ultra 4 only, and Harvee still reads the HRV Series 11 stores in Apple Health.
+- [Apple Watch Ultra 3 HRV & Stress Tracking | Harvee](https://harvee.app/apple-watch-ultra-3/): Apple Watch Ultra 3 can stay on for up to 42 hours, so fewer HRV nights go missing; it does not have Ultra 4's higher-frequency HRV, Recovery HRV, or readiness, and Harvee reads the HRV Ultra 3 already saves in Apple Health.
+- [Apple Watch SE 3 HRV & Stress Tracking | Harvee](https://harvee.app/apple-watch-se-3/): Apple Watch SE 3 can supply the HRV Harvee reads from Apple Health, and it does not have Recovery HRV or a readiness score, which are Series 12 and Ultra 4 only.
+- [Apple Watch Series 10 HRV & Stress Tracking | Harvee](https://harvee.app/apple-watch-series-10/): Apple Watch Series 10 records HRV while you are still and writes SDNN to Apple Health; Apple has not stated a sampling interval for this model, it does not have Recovery HRV or readiness, and Harvee uses the samples Health already has.
+- [Apple Watch Series 9 HRV & Stress Tracking | Harvee](https://harvee.app/apple-watch-series-9/): Apple Watch Series 9 records HRV in the background while you are still and stores SDNN in Apple Health, which Harvee reads for stress and recovery, and Recovery HRV and readiness are not on Series 9.
+- [Apple Watch Ultra 2 HRV & Stress Tracking | Harvee](https://harvee.app/apple-watch-ultra-2/): Apple Watch Ultra 2 records HRV while you are still; Apple has not stated a faster HRV rate for it, it does not have Ultra 4's higher-frequency HRV, Recovery HRV, or readiness, and Harvee reads the HRV already in Apple Health.
+- [Apple Watch Ultra HRV & Stress Tracking | Harvee](https://harvee.app/apple-watch-ultra/): The original Apple Watch Ultra still records HRV while you are still and saves SDNN to Apple Health, which Harvee can read for stress and recovery, and it does not have the higher-frequency HRV, Recovery HRV, or readiness that arrived on Ultra 4.
+- [Apple Watch Series 8 HRV & Stress Tracking | Harvee](https://harvee.app/apple-watch-series-8/): Apple Watch Series 8 records HRV while you are still and saves SDNN to Apple Health, which Harvee can use for stress and recovery patterns, and higher-frequency HRV, Recovery HRV, and readiness are not on Series 8.
+- [Apple Watch SE (2nd gen) HRV & Stress Tracking | Harvee](https://harvee.app/apple-watch-se-2/): Apple Watch SE (2nd generation) records HRV with the optical heart sensor while you are still and has no ECG app; Harvee reads those samples from Apple Health, and Recovery HRV and readiness are not on SE 2.
+- [Apple Watch SE HRV & Stress Tracking | Harvee](https://harvee.app/apple-watch-se/): The first Apple Watch SE records HRV with the optical heart sensor while you are still and has no ECG app; Harvee can read that HRV when the watch is on watchOS 10, and this model cannot update past watchOS 10.6.1.
+
+### Use cases
+
+- [Stress Tracking on Apple Watch | Harvee](https://harvee.app/stress-tracking-apple-watch/): Apple Watch has no stress sensor, and Harvee estimates stress from HRV, heart rate, and sleep the watch already records, compared with your own baseline.
+- [Apple Watch HRV Monitor | Harvee](https://harvee.app/hrv-monitor-apple-watch/): Harvee follows the HRV samples Apple Watch stores in Health, which are SDNN from short recordings while you are still, and compares them with your own baseline without turning that into a medical score.
+- [Burnout Risk Signals on Apple Watch | Harvee](https://harvee.app/burnout-prevention-apple-watch/): Harvee does not prevent or detect burnout; it shows when Apple Watch HRV and sleep have been below your own baseline, so a slide is visible while it is still a pattern.
+- [Recovery Tracking on Apple Watch | Harvee](https://harvee.app/recovery-tracking-apple-watch/): Harvee shows whether overnight HRV moves back toward your own baseline after hard days; it is not a daily readiness score, and it does not tell you that you have recovered.
+- [Sleep and Stress on Apple Watch | Harvee](https://harvee.app/sleep-stress-apple-watch/): A long night on Apple Watch can sit next to a low HRV, and Harvee shows sleep and overnight HRV together against your baseline without diagnosing a sleep disorder or telling you the night was good or bad.
+- [Overtraining Strain on Apple Watch | Harvee](https://harvee.app/overtraining-apple-watch/): Harvee does not detect overtraining; it shows when Apple Watch HRV stays below your baseline across a training block, next to sleep, and that pattern is information, not a diagnosis.
+
+### watchOS
+
+- [watchOS 27 HRV & Readiness with Harvee](https://harvee.app/watchos-27/): watchOS 27 is current Apple Watch software for SE 3, Series 9 and later, and Ultra 2 and later; higher-frequency HRV, Recovery HRV, and readiness run only on Series 12 and Ultra 4, and on the other watches Harvee still reads the HRV Apple Health already stores.
+- [watchOS 11 HRV & Stress Tracking with Harvee](https://harvee.app/watchos-11/): watchOS 11 did not add Recovery HRV or a readiness score, which came later and only on Series 12 and Ultra 4, and Harvee reads the HRV a watch on watchOS 11 already writes to Apple Health.
+
+---
+
 ## Getting Started
 
 Everything you need to know about Harvee and how it works.
