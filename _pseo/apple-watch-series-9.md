@@ -1,6 +1,6 @@
 ---
 title: "Apple Watch Series 9 HRV & Stress Tracking | Harvee"
-description: "Yes — Apple Watch Series 9 records background HRV while you are still. It added no new HRV sensor. Harvee turns it into stress and recovery trends, free."
+description: "Yes — Apple Watch Series 9 records background HRV while you are still and stores it as SDNN. Harvee turns it into stress and recovery trends, free."
 canonical_url: "https://harvee.app/apple-watch-series-9/"
 permalink: /apple-watch-series-9/
 axis: device

@@ -1,6 +1,6 @@
 ---
 title: "Apple Watch SE 3 HRV & Stress Tracking | Harvee"
-description: "Yes — Apple Watch SE 3 records HRV in Apple Health. It has no ECG and no readiness score. Harvee turns that into stress and recovery trends, free."
+description: "Yes — Apple Watch SE 3 records HRV and adds sleep score, wrist temperature, and up to 18 hours. Harvee turns it into stress and recovery trends, free."
 canonical_url: "https://harvee.app/apple-watch-se-3/"
 permalink: /apple-watch-se-3/
 axis: device

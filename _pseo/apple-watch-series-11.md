@@ -1,6 +1,6 @@
 ---
 title: "Apple Watch Series 11 HRV & Stress Tracking | Harvee"
-description: "Yes — Apple Watch Series 11 stores HRV in Apple Health, without higher-frequency HRV or readiness. Harvee turns that into stress and recovery trends, free."
+description: "Yes — Apple Watch Series 11 stores HRV in Apple Health, lasts up to 24 hours, and adds sleep score. Harvee turns it into stress and recovery trends, free."
 canonical_url: "https://harvee.app/apple-watch-series-11/"
 permalink: /apple-watch-series-11/
 axis: device

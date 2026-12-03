@@ -1,6 +1,6 @@
 ---
 title: "Apple Watch Series 8 HRV & Stress Tracking | Harvee"
-description: "Yes — Apple Watch Series 8 records HRV while you are still and saves SDNN. No higher-frequency HRV. Harvee turns it into stress and recovery trends, free."
+description: "Yes — Apple Watch Series 8 records HRV while you are still, saves SDNN, and has temperature sensing. Harvee turns it into stress and recovery trends, free."
 canonical_url: "https://harvee.app/apple-watch-series-8/"
 permalink: /apple-watch-series-8/
 axis: device

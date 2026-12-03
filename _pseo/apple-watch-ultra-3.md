@@ -1,6 +1,6 @@
 ---
 title: "Apple Watch Ultra 3 HRV & Stress Tracking | Harvee"
-description: "Yes — Apple Watch Ultra 3 saves HRV (no higher-frequency HRV) and lasts up to 42 hours. Harvee turns it into stress and recovery trends, free."
+description: "Yes — Apple Watch Ultra 3 saves HRV and lasts up to 42 hours, or up to 72 hours in Low Power Mode. Harvee turns it into stress and recovery trends, free."
 canonical_url: "https://harvee.app/apple-watch-ultra-3/"
 permalink: /apple-watch-ultra-3/
 axis: device

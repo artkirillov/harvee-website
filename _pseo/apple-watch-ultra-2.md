@@ -1,6 +1,6 @@
 ---
 title: "Apple Watch Ultra 2 HRV & Stress Tracking | Harvee"
-description: "Yes — Apple Watch Ultra 2 records HRV while you are still. Apple has not stated a faster HRV rate. Harvee turns it into stress and recovery trends, free."
+description: "Yes — Apple Watch Ultra 2 records HRV while you are still and lasts through sleep and travel. Harvee turns it into stress and recovery trends, free."
 canonical_url: "https://harvee.app/apple-watch-ultra-2/"
 permalink: /apple-watch-ultra-2/
 axis: device

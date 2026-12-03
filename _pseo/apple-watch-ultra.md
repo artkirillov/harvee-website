@@ -1,6 +1,6 @@
 ---
 title: "Apple Watch Ultra HRV & Stress Tracking | Harvee"
-description: "Yes — the original Apple Watch Ultra still records HRV while you are still. No higher-frequency HRV. Harvee turns it into stress and recovery trends, free."
+description: "Yes — the original Apple Watch Ultra still records HRV while you are still and saves SDNN. Harvee turns it into stress and recovery trends, free."
 canonical_url: "https://harvee.app/apple-watch-ultra/"
 permalink: /apple-watch-ultra/
 axis: device
