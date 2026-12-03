@@ -51,6 +51,8 @@ features:
 trigger: "You forgot to charge the WHOOP strap. Your Apple Watch still logged HRV while you were still. Harvee can show that Apple Health trend. It is not a copy of the WHOOP score."
 
 objections:
+  - question: "Is there a WHOOP alternative for Apple Watch?"
+    answer: "Yes. Harvee is a free app that uses the Apple Watch you already have, with no second band to wear. It reads HRV, sleep, and activity from Apple Health and shows stress and recovery over days. It does not include WHOOP's Strain score, and it is not a medical device."
   - question: "I've been using WHOOP for a while. Is it worth switching?"
     answer: "WHOOP fits if you want the strap, the Strain score, and the membership. Harvee fits if you want to stay on Apple Watch and read HRV stress and recovery there. The recovery percentage is a different screen. Try Harvee before you cancel anything."
   - question: "Is Apple Watch as accurate as WHOOP?"
@@ -106,7 +108,7 @@ related_posts:
   - "apple-watch-stress-monitoring-apps-what-actually-helps-and-what-just-adds-noise"
 short_answer: "Harvee is a free alternative to a WHOOP membership if you already wear Apple Watch and do not want a second band. It reads HRV from Apple Health and shows stress and recovery over days. It is not a medical device, and it does not include WHOOP's Strain score."
 table_source: "WHOOP One (https://www.whoop.com/us/en/one/), WHOOP US homepage (https://www.whoop.com/us/en/), WHOOP US App Store listing (https://apps.apple.com/us/app/whoop/id933944389), WHOOP on HRV (https://www.whoop.com/us/en/thelocker/heart-rate-variability-how-to-read-and-improve-your-hrv/), WHOOP on heart rate (https://www.whoop.com/us/en/thelocker/a-look-behind-the-data-how-whoop-measures-heart-rate/), and WHOOP data export (https://www.whoop.com/us/en/thelocker/access-your-whoop-data-with-new-integrations-data-export-options/). Harvee column: https://apps.apple.com/us/app/id6746194884. Checked November 30, 2026."
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-03
 choose_harvee_if:
   - "You forgot to charge the strap again."
   - "You want the data in Apple Health, and you care more about a ten-day HRV slide than today's percentage."

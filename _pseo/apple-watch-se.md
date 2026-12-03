@@ -52,6 +52,8 @@ features:
 trigger: "You bought SE to save money and assumed HRV was locked to Series. Health had months of data. Harvee showed a stress slide during finals week your grades already knew about."
 
 objections:
+  - question: "Does Apple Watch SE track HRV?"
+    answer: "Yes. The first Apple Watch SE records HRV with the optical heart sensor while you are still, and it has no ECG app. Apple saves that heart rate variability as SDNN automatically, including background readings and a Mindfulness Breathe session. Apple has not stated how often this model samples HRV, and higher-frequency HRV, as often as every five minutes, Recovery HRV, and readiness are Series 12 and Ultra 4 only."
   - question: "SE doesn't have ECG — can it still track HRV accurately?"
     answer: "Yes. ECG measures electrical rhythm; HRV uses optical beat-to-beat variation. SE records HRV during sleep without ECG, and that's the signal Harvee is built around."
   - question: "I have the first-gen SE — is that supported?"
@@ -91,8 +93,12 @@ fact_box:
       text: "With watchOS 10 or later, Harvee's daily stress view, HRV trend, sleep view, and Apple Watch breathing sessions work on this model. Harvee+ adds 7-day and 28-day stress maps. Harvee calculates RMSSD from heartbeat data here. It uses Apple's Recovery HRV only on Series 12 and Ultra 4."
     - label: "watchOS"
       text: "Apple lists this model from watchOS 7 through watchOS 10.6.1. It cannot install watchOS 11 or later. Harvee's listing requires watchOS 10 or later, so the watch has to be on watchOS 10 to 10.6.1."
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-03
 ---
+
+## Apple Watch SE HRV: what it records
+
+The first Apple Watch SE records HRV with the optical heart sensor while you are still, and it has no ECG app. Apple saves that heart rate variability as SDNN automatically, including background readings and a Mindfulness Breathe session. Apple has not stated how often this model samples HRV. Higher-frequency HRV, as often as every five minutes, Recovery HRV, and readiness are Series 12 and Ultra 4 only.
 
 ## The SE misconception: no ECG doesn't mean no HRV
 

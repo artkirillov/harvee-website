@@ -55,6 +55,10 @@ features:
 trigger: "You're three days into what feels like a manageable but heavy week. You check Harvee and see your HRV has been trending down for nine days — starting the week before this one. Your body wasn't just responding to this week's pressure. It was already compromised going in. That's why Thursday felt so much harder than it should have."
 
 objections:
+  - question: "Welltory vs Apple Health: what's the difference?"
+    answer: "Apple Health shows raw HRV numbers, and Welltory turns HRV into stress, energy, and recovery readings. Welltory can use Apple Watch beat-to-beat data recorded while you are calm, a Breathe session of at least 3 minutes, the phone camera, or a heart rate monitor. Its Today health indicator uses lnRMSSD, compared with your own 60-day average. Welltory says this is not an ECG and not a medical diagnosis."
+  - question: "What are apps like Welltory?"
+    answer: "Apps like Welltory read heart rate variability and show stress, energy, or recovery. Harvee is free to download and reads the HRV your Apple Watch already records, without a camera measurement. WHOOP uses its own band and a membership, and it includes Sleep, Strain, and Recovery scores. Athlytic turns overnight HRV into a recovery read and an exertion target, Bevel includes a food log and training plans, Livity shows daily scores and can read Apple Watch data, StressWatch shows a stress level from Apple Watch HRV and resting heart rate, Elite HRV uses a chest-strap morning reading and does not support Apple Watch, and HRV4Training is a paid app built around a camera or chest-strap reading."
   - question: "I've been using Welltory for a while. Is it worth switching?"
     answer: "Depends what you're looking for. Welltory is excellent at what it does — particularly the manual measurement protocol, which produces very clean readings, and the research integrations. If you value those specifically, Welltory is probably the right tool. Where Harvee differs: entirely passive, Apple Watch-native, focused on trends over time rather than daily scores. If the daily measurement ritual has stopped fitting your life, or you want patterns rather than snapshots, that's where Harvee tends to fit better."
   - question: "Welltory also reads from Apple Health. What's the difference?"
@@ -116,7 +120,7 @@ related_posts:
   - "how-to-interpret-apple-watch-heart-rate-variability"
 short_answer: "Harvee can be a Welltory alternative if you want stress and recovery from the HRV your Apple Watch already records, without a camera measurement. Harvee is free to download, with an optional Harvee+ subscription. It is not a medical device and does not diagnose or treat anything."
 table_source: "Welltory US App Store listing (https://apps.apple.com/us/app/welltory-stress-heart-rate/id1074367771), Welltory Help Center on Apple Watch measurements (https://help.welltory.com/en/articles/4241383-taking-measurements-with-your-apple-watch) and subscriptions (https://help.welltory.com/en/articles/11659476-welltory-subscription-which-one-to-choose-how-to-cancel-or-get-a-refund-and-how-to-delete-your-data), welltory.com/plans (https://welltory.com/plans/), and Welltory on Apple Watch metrics (https://welltory.com/blog/what-apple-watch-measures). Harvee column: https://apps.apple.com/us/app/id6746194884. Checked November 30, 2026."
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-03
 choose_harvee_if:
   - "The camera ritual stopped fitting, and you still want HRV to mean something."
   - "You want the pattern across days, from the Apple Watch you already wear."
