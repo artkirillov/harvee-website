@@ -1,6 +1,6 @@
 ---
 title: "Apple Watch Ultra 4 HRV & Readiness | Harvee"
-description: "Ultra 4 measures HRV much more often, adds readiness, and lasts up to 50 hours. Harvee reads the HRV in Apple Health."
+description: "Yes — Apple Watch Ultra 4 measures HRV as often as every five minutes and lasts up to 50 hours. Harvee reads it for stress and recovery trends, free."
 canonical_url: "https://harvee.app/apple-watch-ultra-4/"
 permalink: /apple-watch-ultra-4/
 axis: device
@@ -85,7 +85,7 @@ fact_box:
       text: "Harvee's daily stress view, HRV trend, sleep view, and Apple Watch breathing sessions work on this model. Harvee+ adds 7-day and 28-day stress maps. On Series 12 and Ultra 4, Harvee uses Apple's Recovery HRV instead of calculating RMSSD. Readiness stays Apple's 0-10 score."
     - label: "watchOS"
       text: "This model requires watchOS 27 or later, paired with iPhone 11 or later on iOS 27 or later."
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-03
 ---
 
 ## Same new sensor as Series 12, different job

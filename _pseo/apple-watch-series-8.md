@@ -1,6 +1,6 @@
 ---
 title: "Apple Watch Series 8 HRV & Stress Tracking | Harvee"
-description: "Series 8 improved overnight HRV tracking. Harvee turns that Apple Watch data into stress and recovery patterns."
+description: "Yes — Apple Watch Series 8 records HRV while you are still and saves SDNN. No higher-frequency HRV. Harvee turns it into stress and recovery trends, free."
 canonical_url: "https://harvee.app/apple-watch-series-8/"
 permalink: /apple-watch-series-8/
 axis: device
@@ -91,7 +91,7 @@ fact_box:
       text: "With watchOS 10 or later, Harvee's daily stress view, HRV trend, sleep view, and Apple Watch breathing sessions work on this model. Harvee+ adds 7-day and 28-day stress maps. Harvee calculates RMSSD from heartbeat data here. It uses Apple's Recovery HRV only on Series 12 and Ultra 4."
     - label: "watchOS"
       text: "This model requires watchOS 9 or later, with iPhone 8 or later on iOS 16 or later. Apple's watchOS 27 list starts at Series 9, so Series 8 is not on it. Apple's compatibility table does not name a final watchOS version for this model."
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-03
 ---
 
 ## Series 8 and the quiet HRV improvement

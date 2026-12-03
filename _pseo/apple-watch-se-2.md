@@ -1,6 +1,6 @@
 ---
 title: "Apple Watch SE (2nd gen) HRV & Stress Tracking | Harvee"
-description: "SE 2 is the best-value entry for Apple Watch HRV. Harvee turns that data into stress and recovery patterns."
+description: "Yes — Apple Watch SE (2nd gen) records HRV with its optical heart sensor. No ECG or Recovery HRV. Harvee turns that into stress and recovery trends, free."
 canonical_url: "https://harvee.app/apple-watch-se-2/"
 permalink: /apple-watch-se-2/
 axis: device
@@ -90,7 +90,7 @@ fact_box:
       text: "With watchOS 10 or later, Harvee's daily stress view, HRV trend, sleep view, and Apple Watch breathing sessions work on this model. Harvee+ adds 7-day and 28-day stress maps. Harvee calculates RMSSD from heartbeat data here. It uses Apple's Recovery HRV only on Series 12 and Ultra 4."
     - label: "watchOS"
       text: "This model requires watchOS 9 or later, with iPhone 8 or later on iOS 16 or later. watchOS 27 is listed for SE 3, not SE (2nd generation). Apple's compatibility table does not name a final watchOS version for this model."
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-03
 ---
 
 ## SE 2: the entry watch that already does HRV
