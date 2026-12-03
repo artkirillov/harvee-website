@@ -1,6 +1,6 @@
 ---
 title: "Apple Watch Series 12 HRV & Readiness | Harvee"
-description: "Series 12 measures HRV far more often and adds a readiness score. Harvee reads Apple Health HRV for multi-week stress patterns."
+description: "Yes — Apple Watch Series 12 measures HRV as often as every five minutes and shows Recovery HRV. Harvee reads that for stress and recovery trends, free."
 canonical_url: "https://harvee.app/apple-watch-series-12/"
 permalink: /apple-watch-series-12/
 axis: device
@@ -85,7 +85,7 @@ fact_box:
       text: "Harvee's daily stress view, HRV trend, sleep view, and Apple Watch breathing sessions work on this model. Harvee+ adds 7-day and 28-day stress maps. On Series 12 and Ultra 4, Harvee uses Apple's Recovery HRV instead of calculating RMSSD. Readiness stays Apple's 0-10 score."
     - label: "watchOS"
       text: "This model requires watchOS 27 or later, paired with iPhone 11 or later on iOS 27 or later."
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-03
 ---
 
 ## The Health Sensing System, in Apple's words

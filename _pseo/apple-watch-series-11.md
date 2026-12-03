@@ -1,6 +1,6 @@
 ---
 title: "Apple Watch Series 11 HRV & Stress Tracking | Harvee"
-description: "Series 11 lasts up to 24 hours and adds sleep score. Harvee reads its Apple Health HRV for stress and recovery patterns."
+description: "Yes — Apple Watch Series 11 stores HRV in Apple Health, without higher-frequency HRV or readiness. Harvee turns that into stress and recovery trends, free."
 canonical_url: "https://harvee.app/apple-watch-series-11/"
 permalink: /apple-watch-series-11/
 axis: device
@@ -83,7 +83,7 @@ fact_box:
       text: "With watchOS 10 or later, Harvee's daily stress view, HRV trend, sleep view, and Apple Watch breathing sessions work on this model. Harvee+ adds 7-day and 28-day stress maps. Harvee calculates RMSSD from heartbeat data here. It uses Apple's Recovery HRV only on Series 12 and Ultra 4."
     - label: "watchOS"
       text: "This model requires watchOS 26 or later, with iPhone 11 or later on iOS 26 or later. It can update to watchOS 27. That update does not add Series 12 HRV features."
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-03
 ---
 
 ## What Series 11 actually changed

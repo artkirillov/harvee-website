@@ -1,6 +1,6 @@
 ---
 title: "Apple Watch Series 10 HRV & Stress Tracking | Harvee"
-description: "Your Series 10 collects HRV every night. Harvee turns Apple Watch data into stress patterns and recovery insight you can act on."
+description: "Yes — Apple Watch Series 10 records HRV while you are still. Apple has not stated how often. Harvee turns it into stress and recovery trends, free."
 canonical_url: "https://harvee.app/apple-watch-series-10/"
 permalink: /apple-watch-series-10/
 axis: device
@@ -93,7 +93,7 @@ fact_box:
       text: "With watchOS 10 or later, Harvee's daily stress view, HRV trend, sleep view, and Apple Watch breathing sessions work on this model. Harvee+ adds 7-day and 28-day stress maps. Harvee calculates RMSSD from heartbeat data here. It uses Apple's Recovery HRV only on Series 12 and Ultra 4."
     - label: "watchOS"
       text: "This model requires watchOS 11 or later, with iPhone XS or later on iOS 18 or later. It is on the watchOS 27 list. watchOS 27 does not add Series 12 HRV features."
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-03
 ---
 
 ## Series 10: refinement without reinventing HRV

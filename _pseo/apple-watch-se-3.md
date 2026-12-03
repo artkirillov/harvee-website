@@ -1,6 +1,6 @@
 ---
 title: "Apple Watch SE 3 HRV & Stress Tracking | Harvee"
-description: "SE 3 adds sleep score, wrist temperature, and fast charging. Harvee reads the HRV Apple Health stores from the watch."
+description: "Yes — Apple Watch SE 3 records HRV in Apple Health. It has no ECG and no readiness score. Harvee turns that into stress and recovery trends, free."
 canonical_url: "https://harvee.app/apple-watch-se-3/"
 permalink: /apple-watch-se-3/
 axis: device
@@ -83,7 +83,7 @@ fact_box:
       text: "With watchOS 10 or later, Harvee's daily stress view, HRV trend, sleep view, and Apple Watch breathing sessions work on this model. Harvee+ adds 7-day and 28-day stress maps. Harvee calculates RMSSD from heartbeat data here. It uses Apple's Recovery HRV only on Series 12 and Ultra 4."
     - label: "watchOS"
       text: "This model requires watchOS 26 or later, with iPhone 11 or later on iOS 26 or later. It can update to watchOS 27. That update does not add Series 12 HRV features."
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-03
 ---
 
 ## The SE that can stay on for sleep
