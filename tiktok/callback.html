@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>TikTok Authorization — Harvee</title>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif;
+  background:#fff;color:#333;line-height:1.5;padding:48px 24px;
+  display:flex;justify-content:center}
+.card{max-width:480px;width:100%}
+h1{font-size:22px;font-weight:600;color:#111;margin-bottom:24px}
+.field{margin-bottom:20px}
+.label{font-size:12px;font-weight:600;letter-spacing:.04em;
+  text-transform:uppercase;color:#6e6e73;margin-bottom:6px}
+.value{font-size:15px;color:#111;word-break:break-all;
+  background:#f5f5f7;border-radius:8px;padding:10px 14px;
+  font-family:"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;
+  display:flex;align-items:center;gap:10px}
+.value span{flex:1;min-width:0}
+.copy-btn{flex-shrink:0;font-size:13px;font-weight:600;color:#0070c9;
+  background:none;border:1px solid #0070c9;border-radius:6px;
+  padding:4px 12px;cursor:pointer;white-space:nowrap}
+.copy-btn:hover{background:#0070c9;color:#fff}
+.copy-btn.copied{border-color:#34c759;color:#34c759;pointer-events:none}
+.copy-btn.copied:hover{background:none}
+.error-box{background:#fff3f3;border:1px solid #ff3b30;border-radius:8px;
+  padding:16px;color:#111}
+.error-box .error-title{font-weight:600;color:#ff3b30;margin-bottom:4px}
+.error-box .error-desc{font-size:14px;color:#333}
+.waiting{font-size:15px;color:#6e6e73}
+</style>
+</head>
+<body>
+<div class="card" id="root">
+  <h1>TikTok Authorization</h1>
+  <p class="waiting">Waiting for parameters…</p>
+</div>
+<script>
+(function(){
+  var p=new URLSearchParams(window.location.search);
+  var root=document.getElementById("root");
+  var error=p.get("error");
+  var code=p.get("code");
+
+  function esc(s){var d=document.createElement("div");d.textContent=s;return d.innerHTML}
+
+  function copyBtn(text){
+    return '<button class="copy-btn" onclick="copyText(this,\''+text.replace(/'/g,"\\'")+'\')">Copy</button>';
+  }
+
+  var html='<h1>TikTok Authorization</h1>';
+
+  if(error){
+    var desc=p.get("error_description")||"No details provided.";
+    html+='<div class="error-box"><div class="error-title">Error: '+esc(error)+'</div>'
+      +'<div class="error-desc">'+esc(desc)+'</div></div>';
+  } else if(code){
+    html+='<div class="field"><div class="label">Authorization Code</div>'
+      +'<div class="value"><span id="code-val">'+esc(code)+'</span>'
+      +copyBtn(code)+'</div></div>';
+    var state=p.get("state");
+    if(state){
+      html+='<div class="field"><div class="label">State</div>'
+        +'<div class="value"><span>'+esc(state)+'</span></div></div>';
+    }
+    var scopes=p.get("scopes");
+    if(scopes){
+      html+='<div class="field"><div class="label">Scopes</div>'
+        +'<div class="value"><span>'+esc(scopes)+'</span></div></div>';
+    }
+  } else {
+    html+='<p class="waiting">No authorization code or error received. '
+      +'This page is the TikTok Login Kit redirect URI for Harvee.</p>';
+  }
+
+  root.innerHTML=html;
+})();
+
+function copyText(btn,text){
+  if(navigator.clipboard){
+    navigator.clipboard.writeText(text).then(function(){
+      btn.textContent="Copied";btn.classList.add("copied");
+    });
+  } else {
+    var ta=document.createElement("textarea");
+    ta.value=text;ta.style.position="fixed";ta.style.left="-9999px";
+    document.body.appendChild(ta);ta.select();
+    document.execCommand("copy");document.body.removeChild(ta);
+    btn.textContent="Copied";btn.classList.add("copied");
+  }
+}
+</script>
+</body>
+</html>

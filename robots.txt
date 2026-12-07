@@ -8,3 +8,6 @@ Sitemap: https://harvee.app/sitemap.xml
 # Disallow admin or private areas (if any)
 # Disallow: /admin/
 # Disallow: /private/
+
+# TikTok developer integration (OAuth callback, media assets)
+Disallow: /tiktok/
