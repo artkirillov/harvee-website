@@ -11,3 +11,6 @@ Sitemap: https://harvee.app/sitemap.xml
 
 # TikTok developer integration (OAuth callback, media assets)
 Disallow: /tiktok/
+
+# Instagram carousel media assets
+Disallow: /instagram/
