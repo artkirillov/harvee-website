@@ -5,7 +5,8 @@ description: "Doomscrolling and HRV: what the studies show about scrolling, stop
 date: 2026-10-27
 author: "Artie"
 keywords: ["doomscrolling and HRV", "doomscrolling and your nervous system", "does doomscrolling lower HRV", "screen time and HRV", "social media and heart rate", "how to stop doomscrolling", "smartphone use and stress"]
-image: "/images/2026-10-27.jpg"
+image: "/images/harvee-doomscrolling.webp"
+image_alt: "Harvee scrolling in bed at night, face lit by a phone screen"
 canonical_url: "https://harvee.app/blog/doomscrolling-and-your-hrv-what-happens-when-you-stop"
 tags: ["HRV", "Doomscrolling", "Screen Time", "Nervous System", "Stress"]
 show_reading_time: true

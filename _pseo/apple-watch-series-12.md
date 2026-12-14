@@ -2,6 +2,8 @@
 title: "Apple Watch Series 12 HRV & Readiness | Harvee"
 description: "Yes — Apple Watch Series 12 measures HRV as often as every five minutes and shows Recovery HRV. Harvee reads that for stress and recovery trends, free."
 canonical_url: "https://harvee.app/apple-watch-series-12/"
+image: "/images/harvee-apple-watch.webp"
+image_alt: "Harvee checking a wrist reading on Apple Watch"
 permalink: /apple-watch-series-12/
 axis: device
 device_rank: 10

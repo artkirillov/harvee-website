@@ -2,6 +2,8 @@
 title: "Recovery Tracking on Apple Watch | Harvee"
 description: "See whether overnight HRV rebounds after hard days. Harvee tracks recovery from Apple Watch sleep and HRV. It is not a daily readiness score."
 canonical_url: "https://harvee.app/recovery-tracking-apple-watch/"
+image: "/images/harvee-recovery-run.webp"
+image_alt: "Harvee on a running track at sunrise"
 permalink: /recovery-tracking-apple-watch/
 axis: usecase
 deep_dive_headline: "Did you rebound, or did the dip stay?"

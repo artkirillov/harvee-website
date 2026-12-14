@@ -5,7 +5,8 @@ description: "Five HRV trend shapes — steady climb, sudden drop, slow decline,
 date: 2025-11-15
 author: "Artie"
 keywords: ["HRV patterns", "HRV trends", "heart rate variability guide", "HRV explained", "HRV and stress", "HRV recovery", "how to read HRV", "HRV baseline"]
-image: "/images/2025-11-15.jpg"
+image: "/images/harvee-hrv.webp"
+image_alt: "A magnifying glass over heart rhythm notes"
 canonical_url: "https://harvee.app/blog/how-to-read-between-the-beats-understanding-hrv-patterns"
 show_reading_time: true
 tags: ["HRV", "Stress", "Recovery", "Health Monitoring", "Nervous System", "Burnout"]

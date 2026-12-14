@@ -5,7 +5,8 @@ description: "Even one drink measurably lowers your overnight HRV and recovery â
 date: 2026-06-22
 author: "Artie"
 keywords: ["alcohol and HRV", "does alcohol lower HRV", "alcohol heart rate variability", "alcohol and recovery", "alcohol sleep HRV", "how long does alcohol affect HRV", "alcohol resting heart rate sleep", "drinking and recovery"]
-image: "/images/2026-06-22.jpg"
+image: "/images/harvee-wine.webp"
+image_alt: "Harvee at a candlelit dinner with pasta and a glass of red wine"
 canonical_url: "https://harvee.app/blog/how-alcohol-affects-your-hrv"
 tags: ["HRV", "Alcohol", "Recovery", "Sleep", "Stress", "Health Monitoring"]
 show_reading_time: true

@@ -2,6 +2,8 @@
 title: "Overtraining Strain on Apple Watch | Harvee"
 description: "Harvee does not detect overtraining. It shows when Apple Watch HRV stays below your baseline across a training block, next to sleep."
 canonical_url: "https://harvee.app/overtraining-apple-watch/"
+image: "/images/harvee-training.webp"
+image_alt: "Harvee running around a bend on a track"
 permalink: /overtraining-apple-watch/
 axis: usecase
 deep_dive_headline: "A training block that does not bounce back"

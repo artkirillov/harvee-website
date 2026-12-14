@@ -2,6 +2,8 @@
 title: "Bevel Alternatives: Free Apple Watch Stress"
 description: "Looking for Bevel alternatives? Harvee is a free Apple Watch app that turns overnight HRV into stress and recovery patterns. No food log or training plan."
 canonical_url: "https://harvee.app/vs/bevel/"
+image: "/images/harvee-body-clock.webp"
+image_alt: "Harvee greeting the morning sun at a bedroom window"
 permalink: /vs/bevel/
 axis: competitor
 competitor: Bevel

@@ -2,6 +2,8 @@
 title: "Athlytic Alternatives: Free Apple Watch HRV"
 description: "Looking for Athlytic alternatives? Harvee is free on Apple Watch and tracks stress and recovery from overnight HRV, not a daily training target."
 canonical_url: "https://harvee.app/vs/athlytic/"
+image: "/images/harvee-cycling.webp"
+image_alt: "Harvee cycling down a sunlit path"
 permalink: /vs/athlytic/
 axis: competitor
 competitor: Athlytic

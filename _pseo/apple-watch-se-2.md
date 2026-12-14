@@ -2,6 +2,8 @@
 title: "Apple Watch SE (2nd gen) HRV & Stress Tracking | Harvee"
 description: "Yes — Apple Watch SE (2nd gen) records HRV with the optical heart sensor and background readings. Harvee turns it into stress and recovery trends, free."
 canonical_url: "https://harvee.app/apple-watch-se-2/"
+image: "/images/harvee-watch-se.webp"
+image_alt: "Harvee checking a watch outside a bakery"
 permalink: /apple-watch-se-2/
 axis: device
 device_rank: 130

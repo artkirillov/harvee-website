@@ -5,7 +5,8 @@ description: "Harvee turns your body's signals into clear insights you can act o
 date: 2025-11-06
 author: "Artie"
 keywords: ["harvee app", "HRV tracking", "stress monitoring", "heart rate variability", "stress management app", "recovery tracking", "health monitoring", "burnout prevention", "body stress levels", "health data insights"]
-image: "/images/2025-11-06.jpg"
+image: "/images/harvee-birthday.webp"
+image_alt: "Harvee jumping on a bed surrounded by confetti"
 canonical_url: "https://harvee.app/blog/harvee-is-live-understand-your-stress-like-never-before"
 tags: ["Harvee", "HRV", "Stress", "Health Monitoring", "Recovery", "Wearables", "Mental Health", "Burnout"]
 show_reading_time: true

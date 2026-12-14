@@ -5,7 +5,8 @@ description: "Should you trust real-time HRV alerts from your Apple Watch? Learn
 date: 2026-01-03
 author: "Artie"
 keywords: ["HRV alerts", "heart rate variability notifications", "Apple Watch stress alerts", "Oura HRV", "Whoop stress", "HRV accuracy", "real-time stress monitoring", "HRV apps", "RMSSD vs SDNN", "HRV interpretation", "stress tracking", "health anxiety"]
-image: "/images/2026-01-03.jpg"
+image: "/images/harvee-hrv-alerts.webp"
+image_alt: "Harvee checking a heart alert on a smartwatch at breakfast"
 canonical_url: "https://harvee.app/blog/hrv-alerts-helpful-nudge-or-false-alarm"
 show_reading_time: true
 tags: ["HRV", "Stress", "Apple Watch", "Health Monitoring", "Mindfulness"]

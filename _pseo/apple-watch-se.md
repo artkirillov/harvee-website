@@ -2,6 +2,8 @@
 title: "Apple Watch SE HRV & Stress Tracking | Harvee"
 description: "Yes — Apple Watch SE records HRV with its optical heart sensor while you are still (no ECG). See how Harvee turns it into stress and recovery trends, free."
 canonical_url: "https://harvee.app/apple-watch-se/"
+image: "/images/harvee-watch-se.webp"
+image_alt: "Harvee checking a watch outside a bakery"
 permalink: /apple-watch-se/
 axis: device
 device_rank: 140

@@ -5,7 +5,8 @@ description: "Health tracking should empower, not worry you. Learn why more data
 date: 2026-01-17
 author: "Artie"
 keywords: ["health anxiety", "health tracking anxiety", "wearable anxiety", "health monitoring", "stress tracking", "HRV anxiety", "health data anxiety", "self-surveillance", "health apps", "smartwatch anxiety", "recovery score anxiety", "health metrics"]
-image: "/images/2026-01-17.jpg"
+image: "/images/harvee-tracking-anxiety.webp"
+image_alt: "A worried Harvee checking a smartwatch on the sofa"
 canonical_url: "https://harvee.app/blog/when-health-tracking-becomes-health-anxiety"
 show_reading_time: true
 tags: ["Health Anxiety", "Health Monitoring", "Stress", "Mindfulness", "HRV"]

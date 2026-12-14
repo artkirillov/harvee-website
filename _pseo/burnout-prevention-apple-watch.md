@@ -2,6 +2,8 @@
 title: "Burnout Risk Signals on Apple Watch | Harvee"
 description: "Harvee does not prevent burnout. It shows when Apple Watch HRV and sleep have been sliding against your baseline, so you can spot strain earlier."
 canonical_url: "https://harvee.app/burnout-prevention-apple-watch/"
+image: "/images/harvee-work-stress.webp"
+image_alt: "Harvee taking a break from work at a laptop"
 permalink: /burnout-prevention-apple-watch/
 axis: usecase
 deep_dive_headline: "What research supports, and what an app must not claim"

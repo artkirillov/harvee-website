@@ -5,7 +5,8 @@ description: "Recovery scores treat your body like a battery. Learn why single-n
 date: 2026-01-10
 author: "Artie"
 keywords: ["recovery scores", "HRV recovery", "body battery", "readiness score", "recovery metrics", "heart rate variability", "stress tracking", "training recovery", "HRV interpretation", "recovery apps", "Whoop recovery", "Oura readiness", "Garmin body battery"]
-image: "/images/2026-01-10.jpg"
+image: "/images/harvee-morning.webp"
+image_alt: "Harvee sitting up in bed as sunlight fills the room"
 canonical_url: "https://harvee.app/blog/the-problem-with-recovery-scores"
 show_reading_time: true
 tags: ["HRV", "Recovery", "Stress", "Health Monitoring", "Training"]

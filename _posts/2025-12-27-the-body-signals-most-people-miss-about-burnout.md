@@ -5,7 +5,8 @@ description: "Discover the subtle body signals that predict burnout before you f
 date: 2025-12-27
 author: "Artie"
 keywords: ["burnout signs", "burnout symptoms", "early burnout warning", "HRV burnout", "heart rate variability stress", "chronic stress signals", "resting heart rate stress", "sleep quality stress", "stress recovery", "burnout prevention", "body stress signals"]
-image: "/images/2025-12-27.jpg"
+image: "/images/harvee-burnout.webp"
+image_alt: "An exhausted Harvee resting on a desk surrounded by paperwork"
 canonical_url: "https://harvee.app/blog/the-body-signals-most-people-miss-about-burnout"
 show_reading_time: true
 tags: ["Burnout", "Stress", "HRV", "Recovery", "Sleep", "Health Monitoring"]

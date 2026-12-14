@@ -2,6 +2,8 @@
 title: "Apple Watch HRV Monitor | Harvee"
 description: "Monitor Apple Watch HRV against your own baseline. Harvee shows the trend in samples your watch already saves. Not a good-or-bad score."
 canonical_url: "https://harvee.app/hrv-monitor-apple-watch/"
+image: "/images/harvee-hrv.webp"
+image_alt: "A magnifying glass over heart rhythm notes"
 permalink: /hrv-monitor-apple-watch/
 axis: usecase
 deep_dive_headline: "What to open, and which readings to leave alone"

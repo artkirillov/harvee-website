@@ -5,7 +5,8 @@ description: "You've probably heard: wait 90 minutes before coffee for your cort
 date: 2026-08-23
 author: "Artie"
 keywords: ["caffeine and HRV", "caffeine cortisol timing", "90 minute coffee rule", "best time to drink coffee", "caffeine and sleep", "does caffeine affect HRV", "how long does caffeine last"]
-image: "/images/2026-08-23.jpg"
+image: "/images/harvee-caffeine.webp"
+image_alt: "Harvee pouring milk into a cup of coffee"
 canonical_url: "https://harvee.app/blog/caffeine-and-your-hrv-is-the-90-minute-rule-real"
 tags: ["HRV", "Caffeine", "Sleep", "Nervous System"]
 show_reading_time: true

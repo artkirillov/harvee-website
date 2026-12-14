@@ -6,6 +6,7 @@ date: 2026-05-18
 author: "Artie"
 keywords: ["Apple Design Awards", "Harvee", "WWDC26", "stress tracking", "social impact", "App Store", "HRV"]
 image: "/images/2026-05-18.jpg"
+image_alt: "Harvee’s Apple Design Awards finalist announcement"
 canonical_url: "https://harvee.app/blog/harvee-is-an-apple-design-awards-finalist-here-s-what-that-means-to-me"
 show_reading_time: true
 tags: ["Harvee", "Apple Design Awards", "WWDC26", "Stress", "Social Impact", "App Store"]

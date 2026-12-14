@@ -2,6 +2,8 @@
 title: "Welltory Alternatives: Free Apple Watch HRV"
 description: "Looking for Welltory alternatives? Harvee is free on Apple Watch and turns overnight HRV into stress and recovery patterns. No camera ritual."
 canonical_url: "https://harvee.app/vs/welltory/"
+image: "/images/harvee-research.webp"
+image_alt: "Harvee studying an open book in a sunlit classroom"
 permalink: /vs/welltory/
 axis: competitor
 competitor: Welltory

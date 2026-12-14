@@ -5,7 +5,8 @@ description: "Box breathing, 4-7-8, and resonance breathing all promise a calmer
 date: 2026-09-26
 author: "Artie"
 keywords: ["breathing exercises for HRV", "box breathing", "4-7-8 breathing", "resonance frequency breathing", "breathing exercises for stress", "how to increase HRV", "best breathing technique for HRV"]
-image: "/images/2026-09-26.jpg"
+image: "/images/harvee-breathing.webp"
+image_alt: "Harvee meditating in a sunlit wooden studio"
 canonical_url: "https://harvee.app/blog/box-breathing-vs-resonance-vs-4-7-8-which-helps-your-hrv"
 tags: ["HRV", "Breathing", "Nervous System", "Stress Relief"]
 show_reading_time: true

@@ -1,36 +1,29 @@
-<section class="pseo-hero" aria-labelledby="pseo-problem-headline">
-    <div class="pseo-wrap pseo-hero-grid">
-        <div class="pseo-hero-copy">
-            <p class="pseo-kicker">{{ axis_label | escape }} · Updated {{ updated_label | escape }}</p>
-            <h1 id="pseo-problem-headline">{{ headline_html }}</h1>
-            {% if page.problem_subheadline %}
-            <p class="pseo-lede">{{ page.problem_subheadline | escape }}</p>
+<section class="pseo-hero pseo-wrap" aria-labelledby="pseo-problem-headline">
+    <img class="pseo-cover" src="{{ hero_image | relative_url }}" alt="{{ page.image_alt | escape }}" fetchpriority="high">
+    <div class="pseo-hero-copy">
+        {% unless on_section_index %}
+        <nav class="pseo-crumbs" aria-label="Breadcrumb">
+            <a href="{{ '/' | relative_url }}">Home</a>
+            <span aria-hidden="true">›</span>
+            <a href="{{ crumb_url | relative_url }}">{{ crumb_name | escape }}</a>
+            <span aria-hidden="true">›</span>
+            <span aria-current="page">{{ axis_label | escape }}</span>
+        </nav>
+        {% endunless %}
+        <h1 id="pseo-problem-headline"{% if raw_headline.size > 50 %} class="pseo-long-title"{% endif %}>{{ raw_headline | escape }}</h1>
+        {% if page.problem_subheadline %}
+        <p class="pseo-intro">{{ page.problem_subheadline | escape }}</p>
+        {% endif %}
+        <div class="pseo-actions">
+            {% if on_section_index %}
+            <a href="#browse" class="pseo-button">
+                {% if page_path == '/vs/' %}Compare apps{% else %}Browse guides{% endif %}
+                <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3v14m-6-6 6 6 6-6"/></svg>
+            </a>
+            {% else %}
+            <a href="{{ site.app_store_url }}"><img src="{{ '/images/app_store.svg' | relative_url }}" alt="Download Harvee on the App Store" width="135" height="45"></a>
+            <span>Updated {{ updated_label | escape }}</span>
             {% endif %}
-            <div class="pseo-hero-actions">
-                <a class="pseo-badge" href="{{ site.app_store_url }}">
-                    <img src="{{ '/images/app_store.svg' | relative_url }}" alt="Download Harvee on the App Store" width="120" height="40">
-                </a>
-                {% if site.app_price_note %}
-                <p class="pseo-price">{{ site.app_price_note | escape }}</p>
-                {% endif %}
-                {% if site.app_device_requirement %}
-                <p class="pseo-device">{{ site.app_device_requirement | escape }}</p>
-                {% endif %}
-            </div>
-            <ul class="pseo-chips">
-                {% if site.app_store_rating_value != blank %}
-                <li>{{ site.app_store_rating_value | escape }} stars{% if site.app_store_rating_count != blank %} · {{ site.app_store_rating_count | escape }} ratings{% endif %}</li>
-                {% endif %}
-                {% for award in site.app_awards %}
-                <li>{{ award | escape }}</li>
-                {% endfor %}
-                {% if site.app_store_ranking != blank %}
-                <li>{{ site.app_store_ranking | escape }}</li>
-                {% endif %}
-            </ul>
-        </div>
-        <div class="pseo-hero-visual">
-            <img src="{{ '/images/example-01.webp' | relative_url }}" alt="Harvee stress map on iPhone" width="672" height="1372" fetchpriority="high" decoding="async">
         </div>
     </div>
 </section>

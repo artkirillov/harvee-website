@@ -2,6 +2,8 @@
 title: "Apple Watch Ultra 4 HRV & Readiness | Harvee"
 description: "Yes — Apple Watch Ultra 4 measures HRV as often as every five minutes and lasts up to 50 hours. Harvee reads it for stress and recovery trends, free."
 canonical_url: "https://harvee.app/apple-watch-ultra-4/"
+image: "/images/harvee-summit.webp"
+image_alt: "Harvee jumping above a rocky summit"
 permalink: /apple-watch-ultra-4/
 axis: device
 device_rank: 20

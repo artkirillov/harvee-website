@@ -5,7 +5,8 @@ description: "Compare Apple Watch stress apps: which types help you understand s
 date: 2025-12-13
 author: "Artie"
 keywords: ["apple watch stress apps", "stress monitoring", "HRV apps", "stress tracking", "heart rate variability", "stress management", "recovery apps", "apple watch health"]
-image: "/images/2025-12-13.jpg"
+image: "/images/harvee-health-sync.webp"
+image_alt: "Harvee and Apple Health connected on an iPhone screen"
 canonical_url: "https://harvee.app/blog/apple-watch-stress-monitoring-apps-what-actually-helps-and-what-just-adds-noise"
 show_reading_time: true
 tags: ["Apple Watch", "Stress", "HRV", "Health Apps", "Stress Management", "Recovery"]

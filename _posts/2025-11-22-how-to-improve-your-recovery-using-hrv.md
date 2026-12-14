@@ -5,7 +5,8 @@ description: "Five evidence-backed recovery levers — sleep timing, training lo
 date: 2025-11-22
 author: "Artie"
 keywords: ["HRV recovery", "improve recovery", "heart rate variability recovery", "HRV sleep", "recovery optimization", "stress recovery", "nervous system recovery", "recovery strategies", "HRV training"]
-image: "/images/2025-11-22.jpg"
+image: "/images/harvee-rest.webp"
+image_alt: "A chair overlooking calm water at sunset"
 canonical_url: "https://harvee.app/blog/how-to-improve-your-recovery-using-hrv"
 show_reading_time: true
 tags: ["HRV", "Recovery", "Stress", "Health Monitoring", "Training", "Sleep", "Nervous System"]

@@ -5,7 +5,8 @@ description: "Eight hours in bed doesn't guarantee eight hours of recovery. Lear
 date: 2025-11-01
 author: "Artie"
 keywords: ["why am i tired after 8 hours of sleep", "tired after sleeping 8 hours", "sleep quality vs sleep quantity", "sleep debt recovery", "circadian rhythm fatigue", "sleep and stress", "why do i wake up tired"]
-image: "/images/2025-11-01.jpg"
+image: "/images/harvee-tired.webp"
+image_alt: "Harvee sitting in bed in the morning light"
 canonical_url: "https://harvee.app/blog/why-youre-still-tired-after-8-hours-of-sleep"
 tags: ["Sleep", "Sleep Quality", "Circadian Rhythm", "Stress", "Recovery", "Fatigue"]
 related_pseo:

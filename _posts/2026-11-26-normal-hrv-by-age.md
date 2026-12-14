@@ -5,7 +5,8 @@ description: "What's a normal HRV by age? See how HRV falls across the decades, 
 date: 2026-11-26
 author: "Artie"
 keywords: ["normal HRV by age", "average HRV by age", "what is a good HRV for my age", "HRV chart by age", "HRV by age and gender", "normal RMSSD by age", "HRV baseline", "is my HRV low for my age"]
-image: "/images/2026-05-10.jpg"
+image: "/images/harvee-hrv-age.webp"
+image_alt: "Three generations of Harvee sitting together on a park bench"
 canonical_url: "https://harvee.app/blog/normal-hrv-by-age"
 tags: ["HRV", "Heart Rate Variability", "Normal HRV", "Baselines", "Apple Watch", "Recovery"]
 show_reading_time: true

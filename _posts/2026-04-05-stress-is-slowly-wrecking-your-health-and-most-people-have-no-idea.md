@@ -5,7 +5,8 @@ description: "Chronic stress is more than a bad mood, it's wear and tear on your
 date: 2026-04-05
 author: "Artie"
 keywords: ["chronic stress", "allostatic load", "HRV", "cortisol", "job strain", "stress and sleep", "heart rate variability", "physiological stress", "recovery", "Harvee"]
-image: "/images/2026-04-05.jpg"
+image: "/images/harvee-stress.webp"
+image_alt: "A pinboard of everyday activities and stressors"
 canonical_url: "https://harvee.app/blog/stress-is-slowly-wrecking-your-health-and-most-people-have-no-idea"
 show_reading_time: true
 tags: ["Stress", "HRV", "Recovery", "Health", "Harvee"]

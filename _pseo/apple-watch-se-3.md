@@ -2,6 +2,8 @@
 title: "Apple Watch SE 3 HRV & Stress Tracking | Harvee"
 description: "Yes — Apple Watch SE 3 records HRV and adds sleep score, wrist temperature, and up to 18 hours. Harvee turns it into stress and recovery trends, free."
 canonical_url: "https://harvee.app/apple-watch-se-3/"
+image: "/images/harvee-watch-se.webp"
+image_alt: "Harvee checking a watch outside a bakery"
 permalink: /apple-watch-se-3/
 axis: device
 device_rank: 60

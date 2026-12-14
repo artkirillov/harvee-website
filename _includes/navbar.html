@@ -32,9 +32,13 @@
                     </div>
                     {% endif %}
                     <div class="ln-action-button">
-                        <a class="ln-badge-link" href="{% if include.pseo_nav %}{{ site.app_store_url }}{% else %}https://apps.apple.com/us/app/id6746194884{% endif %}">
-                            <img class="{% if include.pseo_nav %}ln-badge{% endif %}" src="{{ '/images/app_store.svg' | relative_url }}" alt="Download on the App Store" width="120" height="40"{% unless include.pseo_nav %} style="height: 32px;"{% endunless %}>
+                        {% if include.pseo_nav %}
+                        <a class="ln-download" href="{{ site.app_store_url }}">Get Harvee</a>
+                        {% else %}
+                        <a class="ln-badge-link" href="https://apps.apple.com/us/app/id6746194884">
+                            <img src="{{ '/images/app_store.svg' | relative_url }}" alt="Download on the App Store" width="120" height="40" style="height: 32px;">
                         </a>
+                        {% endif %}
                     </div>
                 </div>
             </div>

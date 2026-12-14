@@ -10,7 +10,12 @@ permalink: /blog/
     <article class="post-preview">
         <header class="post-preview-header">
             <h2 class="post-preview-title">
-                <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+                <a href="{{ post.url | relative_url }}">
+                    {% if post.image %}
+                    <img class="post-preview-art" src="{{ post.image | relative_url }}" alt="" {% if forloop.first %}fetchpriority="high"{% else %}loading="lazy"{% endif %}>
+                    {% endif %}
+                    {{ post.title | escape }}
+                </a>
             </h2>
             <div class="post-preview-meta">
                 <time class="post-preview-date" datetime="{{ post.date | date_to_xmlschema }}">

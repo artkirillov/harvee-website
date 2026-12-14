@@ -5,7 +5,8 @@ description: "Learn how to track stress with Apple Watch using HRV, heart rate, 
 date: 2025-12-20
 author: "Artie"
 keywords: ["apple watch stress tracking", "track stress with apple watch", "HRV stress monitoring", "heart rate variability", "apple watch stress", "stress tracking", "stress management", "recovery tracking", "apple watch health", "stress patterns", "HRV tracking"]
-image: "/images/2025-12-20.jpg"
+image: "/images/harvee-apple-watch.webp"
+image_alt: "Harvee checking a wrist reading on Apple Watch"
 canonical_url: "https://harvee.app/blog/how-to-track-stress-with-apple-watch"
 show_reading_time: true
 tags: ["Apple Watch", "Stress", "HRV", "Stress Tracking", "Health Monitoring", "Recovery", "Stress Management"]

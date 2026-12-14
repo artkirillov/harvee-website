@@ -2,6 +2,8 @@
 title: "WHOOP Alternatives: Free Apple Watch HRV"
 description: "Looking for WHOOP alternatives? Harvee is free on Apple Watch and reads overnight HRV for stress and recovery. No second band or membership."
 canonical_url: "https://harvee.app/vs/whoop/"
+image: "/images/harvee-watch.webp"
+image_alt: "Harvee wearing an Apple Watch"
 permalink: /vs/whoop/
 axis: competitor
 competitor: WHOOP

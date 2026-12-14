@@ -5,7 +5,8 @@ description: "Why RMSSD and SDNN aren’t the same, how PPG compares to ECG, and
 date: 2026-05-10
 author: "Artie"
 keywords: ["HRV", "RMSSD", "SDNN", "Apple Health", "heart rate variability", "wearables", "Oura", "WHOOP", "Apple Watch", "PPG", "HRV baseline"]
-image: "/images/2026-05-10.jpg"
+image: "/images/harvee-hrv.webp"
+image_alt: "A magnifying glass over heart rhythm notes"
 canonical_url: "https://harvee.app/blog/what-your-wearable-s-hrv-number-actually-means"
 show_reading_time: true
 published: true

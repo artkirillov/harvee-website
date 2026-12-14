@@ -2,6 +2,8 @@
 title: "StressWatch Alternative for Apple Watch | Harvee"
 description: "StressWatch shows stress in the moment. Harvee shows what's been building on your Apple Watch over weeks."
 canonical_url: "https://harvee.app/vs/stresswatch/"
+image: "/images/harvee-apple-watch.webp"
+image_alt: "Harvee checking a wrist reading on Apple Watch"
 permalink: /vs/stresswatch/
 axis: competitor
 competitor: StressWatch

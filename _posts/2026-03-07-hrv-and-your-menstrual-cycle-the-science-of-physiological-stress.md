@@ -5,7 +5,8 @@ description: "Why your HRV drops before your period—and why that's not a failu
 date: 2026-03-07
 author: "Artie"
 keywords: ["HRV", "menstrual cycle", "physiological stress", "luteal phase", "progesterone", "estrogen", "cycle-synced training", "heart rate variability", "recovery", "PMS"]
-image: "/images/2026-03-07.jpg"
+image: "/images/harvee-menstrual-cycle.webp"
+image_alt: "Harvee holding pink flowers beside a cycle calendar in a sunny meadow"
 canonical_url: "https://harvee.app/blog/hrv-and-your-menstrual-cycle-the-science-of-physiological-stress"
 show_reading_time: true
 tags: ["HRV", "Menstrual Cycle", "Stress", "Recovery", "Physiology"]

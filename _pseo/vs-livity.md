@@ -2,6 +2,8 @@
 title: "Livity Alternatives: Free Apple Watch HRV"
 description: "Looking for Livity alternatives? Harvee is a free Apple Watch app that pairs stress with your own HRV baseline, so recovery is part of the picture."
 canonical_url: "https://harvee.app/vs/livity/"
+image: "/images/harvee-morning.webp"
+image_alt: "Harvee sitting up in bed as sunlight fills the room"
 permalink: /vs/livity/
 axis: competitor
 competitor: Livity

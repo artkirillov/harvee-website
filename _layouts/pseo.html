@@ -8,7 +8,7 @@
 {% assign updated_label = site.time | date: "%B %-d, %Y" %}
 {% endif %}
 {% assign raw_headline = page.problem_headline | default: page.title %}
-{% assign headline_html = raw_headline | escape | replace: "Harvee", '<span class="pseo-mark">Harvee</span>' %}
+{% assign hero_image = page.image | default: '/images/harvee-lake.webp' %}
 {% if page.axis == "competitor" or page_path == "/vs/" %}
 {% assign crumb_name = "Compare" %}
 {% assign crumb_url = "/vs/" %}
@@ -40,7 +40,7 @@
     <title>{{ page.title | escape }}</title>
     {% include analytics.html %}
     {% include seo.html %}
-    <link rel="preload" as="image" href="{{ '/images/example-01.webp' | relative_url }}">
+    <link rel="preload" as="image" href="{{ hero_image | relative_url }}">
     {% comment %}
       main.css is the shared Apple marketing sheet (~70KB). pSEO markup does not use it.
       Navbar and footer ship their own stylesheets.
@@ -94,39 +94,32 @@
     {% include navbar.html pseo_nav=true %}
 
     <main id="main" class="main pseo-main" role="main">
-        <nav class="pseo-crumbs" aria-label="Breadcrumb">
-            <ol class="pseo-wrap">
-                <li><a href="{{ '/' | relative_url }}">Home</a></li>
-                {% if on_section_index %}
-                <li aria-current="page">{{ crumb_name | escape }}</li>
-                {% else %}
-                <li><a href="{{ crumb_url | relative_url }}">{{ crumb_name | escape }}</a></li>
-                <li aria-current="page">{{ raw_headline | escape }}</li>
-                {% endif %}
-            </ol>
-        </nav>
-
         {% include pseo-hero.html %}
 
-        {% assign short_answer = page.short_answer | default: page.description %}
-        {% if short_answer != blank %}
-        <section class="pseo-block" aria-label="Short answer">
+        {% if page.axis == "index" %}
+        <div id="browse" class="pseo-block pseo-index-content">
+            {{ content }}
+            <p class="pseo-note">{{ page.short_answer | escape }} Updated {{ updated_label }}.</p>
+        </div>
+        {% else %}
+        <section class="pseo-block pseo-overview" aria-labelledby="answer-heading">
             <div class="pseo-answer">
-                <p class="pseo-answer-label">Short answer</p>
-                <p>{{ short_answer | escape }}</p>
+                <h2 id="answer-heading">Short answer</h2>
+                <p>{{ page.short_answer | default: page.description | escape }}</p>
             </div>
+            <nav aria-label="On this page">
+                <h2>On this page</h2>
+                {% if page.fact_box.items.size > 0 %}<a href="#pseo-fact-heading">Watch features</a>{% endif %}
+                {% if page.comparison_table.size > 0 %}<a href="#pseo-compare-heading">Comparison table</a>{% endif %}
+                {% if content != empty %}<a href="#pseo-deep-dive-headline">In depth</a>{% endif %}
+                <a href="#pseo-solution-headline">How Harvee helps</a>
+                {% if page.objections.size > 0 %}<a href="#pseo-objections-headline">Common questions</a>{% endif %}
+            </nav>
         </section>
-        {% endif %}
 
         {% if page.axis == "device" %}
         {% include pseo-fact-box.html %}
         {% endif %}
-
-        {% if page.axis == "index" %}
-        <div class="pseo-block pseo-index-content">
-            {{ content }}
-        </div>
-        {% else %}
 
         {% assign choose_count = page.choose_harvee_if | size %}
         {% assign stay_count = page.stay_with_if | size %}
@@ -450,6 +443,16 @@
             </ul>
         </section>
         {% endif %}
+        <aside class="pseo-download pseo-block" aria-label="Download Harvee">
+            <img src="{{ '/images/icon.webp' | relative_url }}" width="80" height="80" alt="">
+            <h2>Harvee</h2>
+            <p>{{ site.app_price_note | escape }}</p>
+            <a href="{{ site.app_store_url }}"><img src="{{ '/images/app_store.svg' | relative_url }}" alt="Download Harvee on the App Store" width="150" height="50"></a>
+            <p>{{ site.app_store_rating_value }} stars · {{ site.app_store_rating_count }} ratings</p>
+            <p>{{ site.app_awards | join: ' · ' | escape }}</p>
+            <p>{{ site.app_store_ranking | escape }}</p>
+            <p>{{ site.app_device_requirement | escape }}</p>
+        </aside>
     </main>
 
     {% include footer.html %}

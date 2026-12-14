@@ -2,6 +2,8 @@
 title: "Stress Tracking on Apple Watch | Harvee"
 description: "Apple Watch has no stress sensor. Harvee tracks stress from HRV, heart rate, and sleep against your own baseline, across the week rather than one pulse."
 canonical_url: "https://harvee.app/stress-tracking-apple-watch/"
+image: "/images/harvee-breathing.webp"
+image_alt: "Harvee meditating in a sunlit wooden studio"
 permalink: /stress-tracking-apple-watch/
 axis: usecase
 deep_dive_headline: "A stress-tracking routine that is not a heart-rate glance"

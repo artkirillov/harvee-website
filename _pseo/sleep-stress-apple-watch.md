@@ -2,6 +2,8 @@
 title: "Sleep and Stress on Apple Watch | Harvee"
 description: "A full night on Apple Watch can sit next to a low HRV. Harvee shows sleep and overnight HRV together. It does not diagnose sleep disorders."
 canonical_url: "https://harvee.app/sleep-stress-apple-watch/"
+image: "/images/harvee-sleep.webp"
+image_alt: "Harvee asleep under a blanket beside a bedside lamp"
 permalink: /sleep-stress-apple-watch/
 axis: usecase
 deep_dive_headline: "Time in bed and nervous-system recovery are different questions"

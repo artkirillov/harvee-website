@@ -5,7 +5,8 @@ description: "Harvee was born from burnout. Discover how personal struggle and n
 date: 2025-11-09
 author: "Artie"
 keywords: ["harvee app", "burnout prevention", "stress management", "HRV tracking", "heart rate variability", "stress monitoring", "recovery tracking", "health monitoring", "body awareness", "stress data", "burnout story", "personal health"]
-image: "/images/2025-11-09.jpg"
+image: "/images/harvee-health.webp"
+image_alt: "Harvee holding the Apple Health icon"
 canonical_url: "https://harvee.app/blog/why-i-built-harvee-understanding-stress-through-data"
 tags: ["Harvee", "Burnout", "Stress", "HRV", "Health Monitoring", "Recovery", "Mental Health", "Personal Story"]
 show_reading_time: true

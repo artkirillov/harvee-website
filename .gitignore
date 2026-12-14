@@ -55,3 +55,6 @@ out/
 # Temporary files
 *.tmp
 *.temp
+
+# Local iOS artwork source
+/Assets.xcassets/

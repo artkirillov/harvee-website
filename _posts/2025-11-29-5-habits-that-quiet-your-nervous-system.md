@@ -5,7 +5,8 @@ description: "Five evidence-backed habits — sleep timing, light movement, slow
 date: 2025-11-29
 author: "Artie"
 keywords: ["nervous system", "stress management", "HRV", "sleep hygiene", "mindfulness", "breathwork", "circadian rhythm", "hydration", "stress reduction", "nervous system regulation"]
-image: "/images/2025-11-29.jpg"
+image: "/images/harvee-calm.webp"
+image_alt: "Harvee meditating on a green mat"
 canonical_url: "https://harvee.app/blog/5-habits-that-quiet-your-nervous-system"
 show_reading_time: true
 tags: ["Nervous System", "Stress", "HRV", "Sleep", "Mindfulness", "Recovery", "Health"]

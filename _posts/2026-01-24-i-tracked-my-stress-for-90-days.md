@@ -5,7 +5,8 @@ description: "What 90 days of HRV tracking revealed about stress and recovery. L
 date: 2026-01-24
 author: "Artie"
 keywords: ["hrv", "stress", "recovery", "heart rate variability", "stress tracking"]
-image: "/images/2026-01-24.jpg"
+image: "/images/harvee-stress-journal.webp"
+image_alt: "Harvee reviewing a calendar of daily stress readings"
 canonical_url: "https://harvee.app/blog/i-tracked-my-stress-for-90-days"
 show_reading_time: true
 tags: ["hrv", "stress tracking", "recovery", "self-experimentation", "data-driven health", "stress management", "heart rate variability", "wellness"]

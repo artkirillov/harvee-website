@@ -5,7 +5,8 @@ description: "A plain-language glossary for understanding heart rate variability
 date: 2026-02-01
 author: "Artie"
 keywords: ["hrv", "heart rate variability", "stress tracking", "wearables", "recovery", "autonomic nervous system", "rmssd", "glossary"]
-image: "/images/2026-02-01.jpg"
+image: "/images/harvee-guide.webp"
+image_alt: "Harvee carrying a book along a sunny path"
 canonical_url: "https://harvee.app/blog/glossary-of-hrv-wearables-and-stress-tracking"
 show_reading_time: true
 tags: ["hrv basics", "stress"]

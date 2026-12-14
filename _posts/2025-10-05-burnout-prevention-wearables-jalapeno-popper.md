@@ -5,7 +5,8 @@ description: "HRV, sleep, and resting heart rate trends can reveal burnout weeks
 date: 2025-10-05
 author: "Artie"
 keywords: ["burnout prevention", "wearables", "HRV", "recovery", "stress", "sleep", "early burnout warning", "resting heart rate"]
-image: "/images/2025-10-05.jpg"
+image: "/images/harvee-mindfulness.webp"
+image_alt: "Harvee seated on a yoga mat in a quiet studio"
 canonical_url: "https://harvee.app/blog/burnout-prevention-wearables-jalapeno-popper"
 tags: ["Burnout", "Wearables", "HRV", "Recovery", "Stress"]
 show_reading_time: true

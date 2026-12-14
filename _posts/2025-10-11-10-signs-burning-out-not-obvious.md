@@ -5,7 +5,8 @@ description: "Burnout often looks like commitment or a busy season. These 10 beh
 date: 2025-10-11
 author: "Artie"
 keywords: ["burnout symptoms", "early signs of burnout", "emotional exhaustion", "work stress", "burnout recovery", "mental fatigue", "burnout prevention", "stress management"]
-image: "/images/2025-10-11.jpg"
+image: "/images/harvee-work-stress.webp"
+image_alt: "Harvee taking a break from work at a laptop"
 canonical_url: "https://harvee.app/blog/10-signs-burning-out-not-obvious"
 tags: ["Burnout", "Stress", "Mental Health", "Recovery"]
 related_pseo:

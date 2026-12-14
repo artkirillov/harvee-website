@@ -5,7 +5,8 @@ description: "Sleep scores don't tell the whole story. Learn what your sleep dat
 date: 2025-12-06
 author: "Artie"
 keywords: ["sleep data", "sleep and stress", "HRV sleep", "sleep tracking", "stress monitoring", "sleep patterns", "heart rate variability", "sleep stages", "stress recovery", "sleep metrics"]
-image: "/images/2025-12-06.jpg"
+image: "/images/harvee-sleep-quality.webp"
+image_alt: "A sleep mask resting on a bed at dusk"
 canonical_url: "https://harvee.app/blog/what-your-sleep-data-really-means-for-stress"
 show_reading_time: true
 tags: ["Sleep", "Stress", "HRV", "Health Monitoring", "Recovery", "Nervous System"]

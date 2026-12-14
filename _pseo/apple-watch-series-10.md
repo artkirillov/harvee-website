@@ -2,6 +2,8 @@
 title: "Apple Watch Series 10 HRV & Stress Tracking | Harvee"
 description: "Yes — Apple Watch Series 10 records HRV with its optical heart sensor during sleep and writes SDNN. Harvee turns it into stress and recovery trends, free."
 canonical_url: "https://harvee.app/apple-watch-series-10/"
+image: "/images/harvee-movement.webp"
+image_alt: "Harvee walking along a tree-lined path"
 permalink: /apple-watch-series-10/
 axis: device
 device_rank: 70

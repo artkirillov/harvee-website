@@ -47,6 +47,9 @@
                     <div class="post-author">
                         By <strong>{{ page.author | default: site.author.name | escape }}</strong>, Founder of Harvee
                     </div>
+                    {% if page.image %}
+                    <img class="post-cover" src="{{ page.image | relative_url }}" alt="{{ page.image_alt | escape }}" fetchpriority="high">
+                    {% endif %}
                 </div>
             </header>
             

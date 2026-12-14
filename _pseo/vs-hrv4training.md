@@ -2,6 +2,8 @@
 title: "HRV4Training Alternative for Apple Watch | Harvee"
 description: "HRV4Training is built for athletes. Harvee turns Apple Watch HRV into everyday stress insight — no morning ritual required."
 canonical_url: "https://harvee.app/vs/hrv4training/"
+image: "/images/harvee-workout.webp"
+image_alt: "Harvee lifting dumbbells in a gym"
 permalink: /vs/hrv4training/
 axis: competitor
 competitor: HRV4Training

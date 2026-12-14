@@ -2,6 +2,8 @@
 title: "watchOS 27 HRV & Readiness with Harvee"
 description: "watchOS 27 is current. Readiness and higher-frequency HRV need Series 12 or Ultra 4. Harvee reads Apple Health HRV on supported watches."
 canonical_url: "https://harvee.app/watchos-27/"
+image: "/images/harvee-watchos.webp"
+image_alt: "Harvee exploring colorful app icons on a smartwatch"
 permalink: /watchos-27/
 axis: device
 device_rank: 30

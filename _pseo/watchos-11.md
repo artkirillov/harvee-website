@@ -2,6 +2,8 @@
 title: "watchOS 11 HRV & Stress Tracking with Harvee"
 description: "watchOS 11 changed Apple Watch health data. Harvee was updated to match — stress and HRV insight from your watch."
 canonical_url: "https://harvee.app/watchos-11/"
+image: "/images/harvee-watchos.webp"
+image_alt: "Harvee exploring colorful app icons on a smartwatch"
 permalink: /watchos-11/
 axis: device
 device_rank: 80

@@ -569,3 +569,29 @@
         font-size: 1.25rem;
     }
 }
+
+/* The iOS illustrations are panoramic, with the subject in the middle. */
+.post-cover,
+.post-preview-title .post-preview-art {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+}
+.post-cover {
+    margin-top: 32px;
+    aspect-ratio: 3;
+}
+.post-preview-art {
+    margin-bottom: 24px;
+    aspect-ratio: 3;
+}
+.post-cover[src$=".jpg"],
+.post-preview-title .post-preview-art[src$=".jpg"] {
+    aspect-ratio: auto;
+    max-height: 440px;
+    object-fit: contain;
+}
+@media (max-width: 600px) {
+    .post-cover, .post-preview-title .post-preview-art { aspect-ratio: 1.85; }
+}

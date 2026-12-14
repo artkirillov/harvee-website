@@ -5,7 +5,8 @@ description: "Your stress level and how you feel can disagree. Learn why HRV mea
 date: 2026-02-07
 author: "Artie"
 keywords: ["stress score", "HRV stress", "physiological stress", "psychological stress", "heart rate variability", "autonomic nervous system", "Harvee stress", "stress tracking", "recovery", "yoga and HRV"]
-image: "/images/2026-02-07.jpg"
+image: "/images/harvee-stress-mismatch.webp"
+image_alt: "Harvee sitting calmly by a lake with a rising graph on a smartwatch"
 canonical_url: "https://harvee.app/blog/why-your-stress-level-doesn-t-match-how-you-feel"
 show_reading_time: true
 tags: ["Stress", "HRV", "Recovery", "Mind-Body", "Harvee"]

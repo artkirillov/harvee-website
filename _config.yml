@@ -101,6 +101,7 @@ jekyll-archives:
 
 # Exclude from processing
 exclude:
+  - Assets.xcassets/
   - Gemfile
   - Gemfile.lock
   - node_modules
@@ -116,4 +117,10 @@ exclude:
   - .jekyll-metadata
   - _site/
   - .bundle/
+  - BLOG_PROMPT.md
+  - build-jekyll.sh
+  - check-seo.sh
+  - new-post.sh
+  - pre-publish.sh
+  - run-jekyll-simple.sh
   - run-jekyll.sh
