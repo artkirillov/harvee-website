@@ -1,0 +1,43 @@
+.home-wrap {
+    width: min(1160px, 89%);
+    margin-inline: auto;
+}
+.home-honors {
+    margin: 24px auto 0;
+    padding: clamp(32px, 5vw, 32px) 0;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 24px;
+    list-style: none;
+    text-align: center;
+    border-top: 1px solid #dedee3;
+    border-bottom: 1px solid #dedee3;
+}
+.home-honors li {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: clamp(17px, 1.55vw, 22px);
+    font-weight: 650;
+    letter-spacing: -.028em;
+    line-height: 1.14;
+}
+.home-honors li > span { max-width: 12em; text-wrap: balance; }
+.home-honors li:nth-child(2) > span { max-width: 7em; }
+.home-laurel { flex: none; }
+.home-laurel:last-child { transform: scaleX(-1); }
+.home-rating { flex-direction: column; }
+.home-rating > span { letter-spacing: .08em; }
+.home-rating strong { font-size: .85em; white-space: nowrap; }
+.home-sr { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+
+@media (max-width: 760px) {
+    .home-honors { flex-wrap: wrap; gap: 32px 20px; width: 94%; }
+    .home-honors li { font-size: 15px; gap: 3px; }
+    .home-laurel { width: 19px; height: 44px; }
+    .home-rating { flex-basis: 100%; }
+    .home-rating > span { font-size: 20px; }
+    .home-rating strong { font-size: 15px; }
+}
