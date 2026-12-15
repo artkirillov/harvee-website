@@ -32,12 +32,12 @@ last_modified_at: 2026-11-30
 
 ## Explore by topic
 
-- <img src="/images/harvee-breathing.webp" alt="" loading="lazy" /> [Stress tracking on Apple Watch](/stress-tracking-apple-watch/) How to track stress from HRV, heart rate, and sleep in Harvee.
-- <img src="/images/harvee-hrv.webp" alt="" loading="lazy" /> [HRV monitor for Apple Watch](/hrv-monitor-apple-watch/) How to follow the HRV samples in Health against your own baseline.
-- <img src="/images/harvee-work-stress.webp" alt="" loading="lazy" /> [Burnout risk signals](/burnout-prevention-apple-watch/) How to watch a sliding HRV and sleep pattern. Not a prevention tool.
-- <img src="/images/harvee-recovery-run.webp" alt="" loading="lazy" /> [Recovery tracking](/recovery-tracking-apple-watch/) How to see whether overnight HRV rebounded after hard days.
-- <img src="/images/harvee-sleep.webp" alt="" loading="lazy" /> [Sleep and stress](/sleep-stress-apple-watch/) How to read sleep duration and overnight HRV together.
-- <img src="/images/harvee-training.webp" alt="" loading="lazy" /> [Training strain](/overtraining-apple-watch/) How to watch a training block that does not rebound. Not overtraining detection.
+- <img src="/images/harvee-breathing.webp" width="2250" height="750" alt="" loading="lazy" /> [Stress tracking on Apple Watch](/stress-tracking-apple-watch/) How to track stress from HRV, heart rate, and sleep in Harvee.
+- <img src="/images/harvee-hrv.webp" width="2250" height="750" alt="" loading="lazy" /> [HRV monitor for Apple Watch](/hrv-monitor-apple-watch/) How to follow the HRV samples in Health against your own baseline.
+- <img src="/images/harvee-work-stress.webp" width="2250" height="750" alt="" loading="lazy" /> [Burnout risk signals](/burnout-prevention-apple-watch/) How to watch a sliding HRV and sleep pattern. Not a prevention tool.
+- <img src="/images/harvee-recovery-run.webp" width="2250" height="750" alt="" loading="lazy" /> [Recovery tracking](/recovery-tracking-apple-watch/) How to see whether overnight HRV rebounded after hard days.
+- <img src="/images/harvee-sleep.webp" width="2250" height="750" alt="" loading="lazy" /> [Sleep and stress](/sleep-stress-apple-watch/) How to read sleep duration and overnight HRV together.
+- <img src="/images/harvee-training.webp" width="2250" height="750" alt="" loading="lazy" /> [Training strain](/overtraining-apple-watch/) How to watch a training block that does not rebound. Not overtraining detection.
 
 ## Apple Watch models
 

@@ -268,8 +268,12 @@ body.page-pseo {
     font-size: 14px;
     font-weight: 500;
 }
-.pseo-crumbs { margin-bottom: 24px; }
-.pseo-crumbs a { color: inherit; text-decoration: none; }
+.pseo-crumbs {
+    padding-top: 16px;
+    align-items: baseline;
+    color: var(--pseo-soft);
+}
+.pseo-crumbs a { flex: none; color: inherit; text-decoration: none; }
 .pseo-crumbs a:hover { text-decoration: underline; }
 .pseo-hero :focus-visible { outline-color: white; }
 .pseo-hero h1 {
@@ -307,6 +311,15 @@ body.page-pseo {
     grid-template-columns: 2fr 1fr;
     gap: 7%;
 }
+.pseo-overview.pseo-hub-answer {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding-top: 36px;
+}
+.pseo-hub-answer .pseo-answer { max-width: 78ch; }
+.pseo-hub-answer .pseo-answer h2 { font-size: 24px; margin-bottom: 12px; }
+.pseo-hub-answer .pseo-answer p { font-size: 18px; }
+.pseo-hub-answer + .pseo-index-content { padding-top: 36px; }
 .pseo-overview h2, .pseo-index-content > h2 {
     font-size: clamp(30px, 3vw, 42px);
     line-height: 1.12;
@@ -345,7 +358,7 @@ body.page-pseo {
     .pseo-hero .pseo-long-title { font-size: clamp(29px, 7vw, 38px); }
     .pseo-hero .pseo-intro { margin-top: 16px; }
     .pseo-actions { margin-top: 22px; font-size: 12px; gap: 12px; }
-    .pseo-crumbs { margin-bottom: 14px; }
+    .pseo-crumbs { gap: 6px; margin-bottom: 14px; font-size: 13px; }
     .pseo-overview { grid-template-columns: 1fr; gap: 28px; }
     .pseo-overview nav { border: none; padding: 0; }
     .pseo-overview a { border-bottom: 1px solid var(--pseo-line); padding: 11px 0; }

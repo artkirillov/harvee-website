@@ -3,7 +3,7 @@ title: "Elite HRV Alternative for Apple Watch | Harvee"
 description: "Elite HRV was built for serious athletes. Harvee turns Apple Watch HRV into everyday stress insight — no protocol required."
 canonical_url: "https://harvee.app/vs/elite-hrv/"
 image: "/images/harvee-heart.webp"
-image_alt: "A clinician listening to Harvee’s heartbeat"
+image_alt: "Harvee resting against a pillow with a stethoscope on its chest"
 permalink: /vs/elite-hrv/
 axis: competitor
 competitor: Elite HRV

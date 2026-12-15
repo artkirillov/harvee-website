@@ -1,15 +1,18 @@
+<nav class="pseo-wrap pseo-crumbs" aria-label="Breadcrumb">
+    <a href="{{ '/' | relative_url }}">Home</a>
+    <span aria-hidden="true">›</span>
+    {% if on_section_index %}
+    <span aria-current="page">{{ crumb_name | escape }}</span>
+    {% else %}
+    <a href="{{ crumb_url | relative_url }}">{{ crumb_name | escape }}</a>
+    <span aria-hidden="true">›</span>
+    <span aria-current="page">{{ raw_headline | escape }}</span>
+    {% endif %}
+</nav>
+{% assign cover_size = site.data.pseo_image_sizes[hero_image] | default: site.data.pseo_image_sizes.default %}
 <section class="pseo-hero pseo-wrap" aria-labelledby="pseo-problem-headline">
-    <img class="pseo-cover" src="{{ hero_image | relative_url }}" alt="{{ page.image_alt | escape }}" fetchpriority="high">
+    <img class="pseo-cover" src="{{ hero_image | relative_url }}" width="{{ cover_size.width }}" height="{{ cover_size.height }}" alt="{{ page.image_alt | escape }}" fetchpriority="high">
     <div class="pseo-hero-copy">
-        {% unless on_section_index %}
-        <nav class="pseo-crumbs" aria-label="Breadcrumb">
-            <a href="{{ '/' | relative_url }}">Home</a>
-            <span aria-hidden="true">›</span>
-            <a href="{{ crumb_url | relative_url }}">{{ crumb_name | escape }}</a>
-            <span aria-hidden="true">›</span>
-            <span aria-current="page">{{ axis_label | escape }}</span>
-        </nav>
-        {% endunless %}
         <h1 id="pseo-problem-headline"{% if raw_headline.size > 50 %} class="pseo-long-title"{% endif %}>{{ raw_headline | escape }}</h1>
         {% if page.problem_subheadline %}
         <p class="pseo-intro">{{ page.problem_subheadline | escape }}</p>

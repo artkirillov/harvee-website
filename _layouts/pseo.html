@@ -12,21 +12,9 @@
 {% if page.axis == "competitor" or page_path == "/vs/" %}
 {% assign crumb_name = "Compare" %}
 {% assign crumb_url = "/vs/" %}
-{% if page_path == "/vs/" %}
-{% assign axis_label = "Compare" %}
-{% else %}
-{% assign axis_label = "Comparison" %}
-{% endif %}
 {% else %}
 {% assign crumb_name = "Guides" %}
 {% assign crumb_url = "/guides/" %}
-{% if page.axis == "device" %}
-{% assign axis_label = "Device" %}
-{% elsif page_path == "/guides/" %}
-{% assign axis_label = "Guides" %}
-{% else %}
-{% assign axis_label = "Guide" %}
-{% endif %}
 {% endif %}
 {% assign on_section_index = false %}
 {% if page_path == crumb_url %}
@@ -96,17 +84,14 @@
     <main id="main" class="main pseo-main" role="main">
         {% include pseo-hero.html %}
 
-        {% if page.axis == "index" %}
-        <div id="browse" class="pseo-block pseo-index-content">
-            {{ content }}
-            <p class="pseo-note">{{ page.short_answer | escape }} Updated {{ updated_label }}.</p>
-        </div>
-        {% else %}
-        <section class="pseo-block pseo-overview" aria-labelledby="answer-heading">
+        <section class="pseo-block pseo-overview{% if on_section_index %} pseo-hub-answer{% endif %}" aria-labelledby="answer-heading">
             <div class="pseo-answer">
                 <h2 id="answer-heading">Short answer</h2>
                 <p>{{ page.short_answer | default: page.description | escape }}</p>
             </div>
+            {% if on_section_index %}
+            <p class="pseo-note">Updated {{ updated_label | escape }}</p>
+            {% else %}
             <nav aria-label="On this page">
                 <h2>On this page</h2>
                 {% if page.fact_box.items.size > 0 %}<a href="#pseo-fact-heading">Watch features</a>{% endif %}
@@ -115,8 +100,14 @@
                 <a href="#pseo-solution-headline">How Harvee helps</a>
                 {% if page.objections.size > 0 %}<a href="#pseo-objections-headline">Common questions</a>{% endif %}
             </nav>
+            {% endif %}
         </section>
 
+        {% if on_section_index %}
+        <div id="browse" class="pseo-block pseo-index-content">
+            {{ content }}
+        </div>
+        {% else %}
         {% if page.axis == "device" %}
         {% include pseo-fact-box.html %}
         {% endif %}

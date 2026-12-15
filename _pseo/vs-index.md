@@ -10,10 +10,12 @@ axis: index
 sitemap: true
 
 problem_headline: "Harvee vs other Apple Watch apps"
-problem_subheadline: "Harvee is a free Apple Watch app for stress and recovery. These pages compare it with WHOOP, Bevel, Athlytic, Welltory, Livity, and other HRV apps — what each one measures, and who it is for."
+problem_subheadline: "Harvee reads the HRV your Apple Watch already records and shows how stress and recovery move over days. It is free to download. It is not a medical device, and it does not diagnose or treat anything."
 short_answer: "Harvee is a free iPhone and Apple Watch app that reads HRV the watch already records and shows stress and recovery over days. The pages here compare it with WHOOP, Bevel, Athlytic, Welltory, Livity, and other HRV apps, using prices and features checked on November 30, 2026. Harvee is not a medical device."
 last_modified_at: 2026-11-30
 ---
+
+Each comparison starts with a short answer, then explains what the other app measures and what it costs. Prices include the date we checked them.
 
 ## Apple Watch HRV and stress apps
 

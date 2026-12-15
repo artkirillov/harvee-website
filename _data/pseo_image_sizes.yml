@@ -1,0 +1,6 @@
+# Most covers come from the 2250 × 750 app catalog. Record exceptions by source path.
+default: { width: 2250, height: 750 }
+/images/harvee-compare.webp: { width: 2172, height: 724 }
+/images/harvee-watch-se.webp: { width: 2172, height: 724 }
+/images/harvee-watchos.webp: { width: 2172, height: 724 }
+/images/harvee-summit.webp: { width: 2249, height: 749 }
