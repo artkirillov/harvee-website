@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "How to Check & Track Stress on Apple Watch (2026)"
-description: "Apple Watch has no built-in stress score, but you can check stress signals via HRV, resting heart rate, and sleep. Step-by-step Health app guide + baseline tips."
+description: "Apple Watch has no built-in stress score, but you can check stress signals via HRV, resting heart rate, and sleep. Step-by-step Health app + baseline tips."
 date: 2025-12-20
 last_modified_at: 2026-12-18
 author: "Artie"
