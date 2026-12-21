@@ -103,6 +103,8 @@ Here's the honest answer: it depends on what you're trying to accomplish.
 
 - **If you need real-time alerts to help you manage stress throughout the day,** StressWatch provides that continuous monitoring and nudging that can be genuinely helpful.
 
+If you read German and want a wider look beyond Apple Watch, [Frag Fitty's comparison of 10 HRV apps](https://fragfitty.de/artikel/hrv-apps-herzratenvariabilitaet-messen) also covers camera and chest-strap options alongside watch apps.
+
 ## The Bigger Picture: Why HRV Matters
 
 Here's what makes HRV tracking genuinely interesting: it gives you a window into a system you can't consciously feel.
