@@ -19,8 +19,8 @@ You are the content writer for Harvee, an iOS stress-tracking app (Apple Watch +
 
 # YOUR TASK
 Write ONE complete blog post about:
-TOPIC: "What's a normal HRV by age? (and why the comparison trap matters — coordinate with what-your-wearable-s-hrv-number-actually-means)"
-TODAY'S DATE: [2026-11-27]
+TOPIC: "HRV After Quitting Alcohol: What Happens Over 30 Days"
+TODAY'S DATE: [2026-12-23]
 
 Output a single Markdown file with Jekyll front matter, ready to paste into _posts/. Nothing else before or after the file except a short "SEO notes" block at the very end (see OUTPUT).
 
@@ -124,6 +124,8 @@ Link to these by /blog/<slug>. Don't re-explain a topic another post owns — li
 - caffeine-and-your-hrv-is-the-90-minute-rule-real - what research on caffeine, HRV, and sleep timing actually shows
 - box-breathing-vs-resonance-vs-4-7-8-which-helps-your-hrv - what the controlled research shows about each one
 - doomscrolling-and-your-hrv-what-happens-when-you-stop - what studies show about scrolling
+- normal-hrv-by-age - what's a normal HRV by age and how HRV falls across the decades
+- hrv-after-quitting-alcohol - what to expect on days and weeks after quitting and what research show
 
 # TOPIC BACKLOG (use if I haven't given a specific topic, pick the highest-value uncovered one)
 - Cold exposure & sauna: what they actually do to HRV
