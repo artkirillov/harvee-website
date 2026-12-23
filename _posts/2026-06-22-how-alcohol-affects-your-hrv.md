@@ -80,6 +80,8 @@ The autonomic effects are most intense while your body is actively metabolizing 
 
 The practical takeaway: a Friday night drink can still be visible in Sunday morning's data. One drink is usually a one-night dip; a big night can be a two-day shadow.
 
+*Thinking about taking a longer break? See [HRV After Quitting Alcohol: What Changes in 30 Days](/blog/hrv-after-quitting-alcohol).*
+
 ## How to Use This (Without Swearing Off Everything)
 
 The goal here isn't a lecture. It's turning an invisible cost into a visible one so you can make informed trade-offs.
