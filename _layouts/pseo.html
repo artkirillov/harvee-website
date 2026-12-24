@@ -107,6 +107,23 @@
         <div id="browse" class="pseo-block pseo-index-content">
             {{ content }}
         </div>
+        {% assign hub_faq_count = page.objections | size %}
+        {% if hub_faq_count > 0 %}
+        <section class="pseo-block" aria-labelledby="pseo-objections-headline">
+            <p class="pseo-eyebrow">Common questions</p>
+            <h2 id="pseo-objections-headline" class="pseo-block-title">{{ page.objections_headline | default: "Questions people ask before downloading" | escape }}</h2>
+            <div class="pseo-faq">
+                {% for objection in page.objections %}
+                <details>
+                    <summary>{{ objection.question | escape }}</summary>
+                    <div class="pseo-faq-answer">
+                        <p>{{ objection.answer | escape }}</p>
+                    </div>
+                </details>
+                {% endfor %}
+            </div>
+        </section>
+        {% endif %}
         {% else %}
         {% if page.axis == "device" %}
         {% include pseo-fact-box.html %}
