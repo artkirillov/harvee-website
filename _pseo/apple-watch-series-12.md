@@ -50,6 +50,8 @@ features:
 trigger: "Readiness said Pace Yourself on a Tuesday that felt normal. Recovery HRV had been the quiet part of Vitals for six mornings. Harvee showed the slide started the week travel stacked on top of training."
 
 objections:
+  - question: "Does Apple Watch Series 12 measure HRV?"
+    answer: "Yes. Apple Watch Series 12 measures HRV automatically while you are still, as often as every five minutes, and shows Recovery HRV, for daily stress and recovery, alongside overall HRV, for broader health, in the Heart Rate app. Harvee reads that HRV from Apple Health for free to track stress and recovery patterns across days and weeks. Harvee is not a medical device."
   - question: "How often does Series 12 measure HRV?"
     answer: "Apple says HRV is measured as often as every five minutes, up to 24 times more often than before, and that Recovery HRV is sampled while you are still. Heart rate is separate: green LEDs can measure it as often as every five seconds all day, including in motion. Fewer still moments means fewer HRV points."
   - question: "What is the difference between Recovery HRV and overall HRV?"
@@ -87,7 +89,7 @@ fact_box:
       text: "Harvee's daily stress view, HRV trend, sleep view, and Apple Watch breathing sessions work on this model. Harvee+ adds 7-day and 28-day stress maps. On Series 12 and Ultra 4, Harvee uses Apple's Recovery HRV instead of calculating RMSSD. Readiness stays Apple's 0-10 score."
     - label: "watchOS"
       text: "This model requires watchOS 27 or later, paired with iPhone 11 or later on iOS 27 or later."
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-24
 ---
 
 ## The Health Sensing System, in Apple's words

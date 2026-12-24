@@ -1,6 +1,6 @@
 ---
-title: "HRV4Training Alternative for Apple Watch | Harvee"
-description: "HRV4Training is built for athletes. Harvee turns Apple Watch HRV into everyday stress insight — no morning ritual required."
+title: "HRV4Training Alternatives: Free Apple Watch HRV"
+description: "Looking for HRV4Training alternatives? Harvee is free on Apple Watch and turns overnight HRV into everyday stress and recovery trends, no morning ritual."
 canonical_url: "https://harvee.app/vs/hrv4training/"
 image: "/images/harvee-workout.webp"
 image_alt: "Harvee lifting dumbbells in a gym"
@@ -111,7 +111,7 @@ related_posts:
   - "how-to-improve-your-recovery-using-hrv"
 short_answer: "Harvee is an alternative to HRV4Training if you want everyday stress and recovery from Apple Watch HRV without a one-minute morning measurement. HRV4Training is a paid iPhone app built around a camera or chest-strap reading. Harvee is free to download and is not a medical device."
 table_source: "HRV4Training US App Store listing (https://apps.apple.com/us/app/hrv4training/id686923970), HRV4Training homepage (https://www.hrv4training.com/), HRV4Training FAQ (https://www.hrv4training.com/faq.html), and HRV4Training Pro guide (https://www.hrv4training.com/pro--teams-guide.html). Harvee column: https://apps.apple.com/us/app/id6746194884. Checked November 30, 2026."
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-24
 choose_harvee_if:
   - "Training is no longer the organising principle of the week, and the morning measurement keeps getting skipped."
   - "You want passive Apple Watch trends for everyday stress and recovery."

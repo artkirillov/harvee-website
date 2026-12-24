@@ -50,6 +50,10 @@ features:
 trigger: "Max Extended got you through a long race with GPS still ticking. Readiness the next morning said Pace Yourself. Harvee showed the nights before the start were already below your range. The race did not begin the dip."
 
 objections:
+  - question: "Does Apple Watch Ultra 4 measure HRV?"
+    answer: "Yes. Apple Watch Ultra 4 measures heart rate variability automatically using Apple's Health Sensing System and records Recovery HRV, the daily stress and recovery view, and overall HRV, the broader health view, in Apple Health. Harvee reads that Apple Health HRV for free to show multi-week stress and recovery trends. Harvee is a wellness app, not a medical device."
+  - question: "How often does Apple Watch Ultra 4 measure HRV?"
+    answer: "Apple says Ultra 4 can measure HRV as often as every five minutes while you are still, 24 times more often than Ultra 3. Daytime heart rate is tracked separately as often as every five seconds, including in motion. More still periods produce more HRV readings in Apple Health."
   - question: "What HRV hardware is actually new on Ultra 4?"
     answer: "Apple's Health Sensing System: new optical and electrical heart sensors. Heart rate can be measured as often as every five seconds during the day. HRV can be measured as often as every five minutes, up to 24 times more often, while you are still. Recovery HRV is the daily stress and recovery view. Overall HRV is the broader health view. Ultra 3 did not get this system."
   - question: "Does the 45-hour workout mode keep recording heart rate?"
@@ -87,7 +91,7 @@ fact_box:
       text: "Harvee's daily stress view, HRV trend, sleep view, and Apple Watch breathing sessions work on this model. Harvee+ adds 7-day and 28-day stress maps. On Series 12 and Ultra 4, Harvee uses Apple's Recovery HRV instead of calculating RMSSD. Readiness stays Apple's 0-10 score."
     - label: "watchOS"
       text: "This model requires watchOS 27 or later, paired with iPhone 11 or later on iOS 27 or later."
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-24
 ---
 
 ## Same new sensor as Series 12, different job

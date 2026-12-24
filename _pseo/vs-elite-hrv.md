@@ -1,6 +1,6 @@
 ---
-title: "Elite HRV Alternative for Apple Watch | Harvee"
-description: "Elite HRV was built for serious athletes. Harvee turns Apple Watch HRV into everyday stress insight — no protocol required."
+title: "Elite HRV Alternatives: Free Apple Watch HRV"
+description: "Looking for Elite HRV alternatives? Harvee is free on Apple Watch and reads overnight HRV for stress and recovery patterns, no chest strap needed."
 canonical_url: "https://harvee.app/vs/elite-hrv/"
 image: "/images/harvee-heart.webp"
 image_alt: "Harvee resting against a pillow with a stethoscope on its chest"
@@ -107,7 +107,7 @@ related_posts:
   - "the-problem-with-recovery-scores"
 short_answer: "Harvee is an Apple Watch alternative to Elite HRV if you do not want a chest-strap morning reading. Elite HRV's help pages say Apple Watch is not supported yet. Harvee reads HRV from Apple Health, is free to download, and is not a medical device."
 table_source: "Elite HRV pricing (https://elitehrv.com/pricing), Elite HRV FAQ (https://elitehrv.com/faq), Elite HRV on Apple Watch compatibility (https://help.elitehrv.com/article/254-is-your-heart-rate-monitor-compatible-with-elite-hrv), Elite HRV app cost (https://help.elitehrv.com/article/45-how-much-does-the-elite-hrv-app-cost), and the Elite HRV US App Store listing (https://apps.apple.com/us/app/elite-hrv-wellness-fitness/id868829970). Harvee column: https://apps.apple.com/us/app/id6746194884. Checked November 30, 2026."
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-24
 choose_harvee_if:
   - "The morning protocol became the bottleneck."
   - "Your question is life stress, not session RPE."

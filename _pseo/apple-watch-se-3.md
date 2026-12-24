@@ -58,6 +58,8 @@ objections:
     answer: "Apple's current Vitals list for watches other than Series 12 and Ultra 4 is heart rate, respiratory rate, blood oxygen where available, wrist temperature, and sleep duration. HRV replaces sleep duration in Vitals on Series 12 and Ultra 4. On SE 3, wrist temperature is the new Vitals input. Harvee still reads HRV from Apple Health."
   - question: "Can I get hypertension notifications on SE 3?"
     answer: "No. Apple says the Hypertension Notifications Feature is not available with Apple Watch SE. It also is not a Harvee feature. Sleep apnea notifications are separate, and they are Apple's alert to discuss with a clinician, not a diagnosis from this app."
+  - question: "Does Apple Watch SE 3 track sleep and stress?"
+    answer: "Apple Watch SE 3 tracks sleep stages and offers Apple's sleep score and wrist temperature, and it records HRV that Apple Health stores. Apple does not give SE 3 a built-in stress score, a readiness score, or Recovery HRV. Harvee reads your SE 3 HRV and sleep data from Apple Health to show daily stress and recovery trends against your own baseline, free. Harvee is not a medical device."
 
 uniqueness_body: |
   SE 3 is the first SE that is genuinely easy to sleep in. Always-on was the headline. Fast charging is the reason the health data shows up.
@@ -85,7 +87,7 @@ fact_box:
       text: "With watchOS 10 or later, Harvee's daily stress view, HRV trend, sleep view, and Apple Watch breathing sessions work on this model. Harvee+ adds 7-day and 28-day stress maps. Harvee calculates RMSSD from heartbeat data here. It uses Apple's Recovery HRV only on Series 12 and Ultra 4."
     - label: "watchOS"
       text: "This model requires watchOS 26 or later, with iPhone 11 or later on iOS 26 or later. It can update to watchOS 27. That update does not add Series 12 HRV features."
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-24
 ---
 
 ## The SE that can stay on for sleep

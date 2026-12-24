@@ -105,6 +105,8 @@ Here's the honest answer: it depends on what you're trying to accomplish.
 
 If you read German and want a wider look beyond Apple Watch, [Frag Fitty's comparison of 10 HRV apps](https://fragfitty.de/artikel/hrv-apps-herzratenvariabilitaet-messen) also covers camera and chest-strap options alongside watch apps.
 
+Want to see Harvee next to WHOOP, Bevel, Athlytic, Welltory, and Livity as well? Our [Harvee comparisons](/vs/) put each app side by side, with prices and features checked on their own pages.
+
 ## The Bigger Picture: Why HRV Matters
 
 Here's what makes HRV tracking genuinely interesting: it gives you a window into a system you can't consciously feel.

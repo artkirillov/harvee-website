@@ -1,6 +1,6 @@
 ---
-title: "StressWatch Alternative for Apple Watch | Harvee"
-description: "StressWatch shows stress in the moment. Harvee shows what's been building on your Apple Watch over weeks."
+title: "StressWatch Alternatives: Free Apple Watch HRV"
+description: "Looking for StressWatch alternatives? Harvee is free on Apple Watch and turns overnight HRV into multi-week stress and recovery patterns."
 canonical_url: "https://harvee.app/vs/stresswatch/"
 image: "/images/harvee-apple-watch.webp"
 image_alt: "Harvee checking a wrist reading on Apple Watch"
@@ -108,7 +108,7 @@ related_posts:
   - "why-your-hrv-drops-before-you-feel-stressed"
 short_answer: "Harvee is an alternative to StressWatch if you want the pattern across weeks, not only a stress reading in the moment. Both apps use Apple Watch heart data from Apple Health. Harvee is free to download and does not diagnose or treat anything."
 table_source: "StressWatch US App Store listing (https://apps.apple.com/us/app/stresswatch-ai-stress-monitor/id6444737095), stresswatch.app (https://stresswatch.app/), StressWatch refresh modes (https://docs.ideation.love/stresswatch/en/guide/update-mode.html), and StressWatch measurement frequency (https://docs.ideation.love/stresswatch/en/guide/what-is-the-frequency-of-measurement.html). Harvee column: https://apps.apple.com/us/app/id6746194884. Checked November 30, 2026."
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-24
 choose_harvee_if:
   - "You get alerts, but you still cannot explain why some weeks flatten you."
   - "You want overnight HRV as the daily anchor, rather than intraday spikes alone."
